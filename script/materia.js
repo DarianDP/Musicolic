@@ -45,7 +45,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/53/fa/1a/53fa1a3f5b48ee3789f3587b24595b20.jpg",
         Year: "2022",
         cover: "/css/img/mr moreale.jpeg",
-        description: "A personal, introspective double album about therapy, family, fame and healing.",
+        description: "Kendrick Lamar Duckworth is an American rapper and songwriter. Rooted in West Coast hip-hop, his music features conscious, introspective lyrics, with political criticism and social commentary concerning African-American culture. Music journalists have listed Lamar among the greatest rappers of all time. In 2018, he became the first musician outside of the classical and jazz genres to receive the Pulitzer Prize for Music.",
         Tracks: "18 tracks",
         streamUrl: "https://music.apple.com/do/album/mr-morale-the-big-steppers/1626195790"
     },
@@ -85,7 +85,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/53/fa/1a/53fa1a3f5b48ee3789f3587b24595b20.jpg",
         Year: "2015",
         cover: "/css/img/to pinp.jpeg",
-        description: "A landmark album blending jazz, funk and hip-hop, dealing with race, fame and identity.",
+        description: "Kendrick Lamar Duckworth is an American rapper and songwriter. Rooted in West Coast hip-hop, his music features conscious, introspective lyrics, with political criticism and social commentary concerning African-American culture. Music journalists have listed Lamar among the greatest rappers of all time. In 2018, he became the first musician outside of the classical and jazz genres to receive the Pulitzer Prize for Music.A landmark album blending jazz, funk and hip-hop, dealing with race, fame and identity.",
         Tracks: "16 tracks",
         streamUrl: "https://music.apple.com/do/album/to-pimp-a-butterfly/1440828886"
     },
@@ -125,7 +125,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/ec/b7/12/ecb7121e83f7c30886f6cdd195eedcfd.jpg",
         Year: "2021",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/80/5b/07/805b070d-28f7-67ca-0c79-a91201a12737/21UMGIM70562.rgb.jpg/592x592bb.webp",
-        description: "Album by Puerto Rican artist Jhay Cortez.",
+        description: "Jesús Nieves Cortés, mejor conocido como Jhay Cortez o JHAYCO, es un cantante, compositor y productor puertorriqueño, actualmente firmado por House Of Haze y N&E Entertainment en unión con Universal Music Latino.",
         Tracks: "17 tracks",
         streamUrl: "https://music.apple.com/do/album/timelezz-apple-music-edition/1584218327"
     },
@@ -195,7 +195,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/53/fa/1a/53fa1a3f5b48ee3789f3587b24595b20.jpg",
         Year: "2012",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ba/c3/c5/bac3c531-dc7e-d0da-d785-fe9f17219950/12UMGIM52990.rgb.jpg/592x592bb.webp",
-        description: "A concept album telling a story of growing up in Compton.",
+        description: "Kendrick Lamar Duckworth is an American rapper and songwriter. Rooted in West Coast hip-hop, his music features conscious, introspective lyrics, with political criticism and social commentary concerning African-American culture. Music journalists have listed Lamar among the greatest rappers of all time. In 2018, he became the first musician outside of the classical and jazz genres to receive the Pulitzer Prize for Music.",
         Tracks: "12 tracks",
         streamUrl: "https://music.apple.com/do/album/good-kid-m-a-a-d-city-deluxe/1440873524"
     },
@@ -205,7 +205,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/9d/4a/10/9d4a10d7335d5ac09dcc1a74f7ef1acb.jpg",
         Year: "2010",
         cover: "https://upload.wikimedia.org/wikipedia/en/f/f0/My_Beautiful_Dark_Twisted_Fantasy.jpg",
-        description: "A maximalist hip-hop album about fame, excess and redemption.",
+        description: "Kanye West, born June 8, 1977, in Atlanta and raised in Chicago, is a defining figure in modern music and culture. A rapper, producer, fashion designer, and entrepreneur, he first gained prominence producing for major artists like Jay-Z, most notably contributing to The Blueprint (2001), before stepping into the spotlight with his debut album The College Dropout in 2004.",
         Tracks: "13 tracks",
         streamUrl: "https://music.apple.com/do/album/mr-morale-the-big-steppers/1626195790"
     },
@@ -225,7 +225,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/9d/4a/10/9d4a10d7335d5ac09dcc1a74f7ef1acb.jpg",
         Year: "2004",
         cover: "https://upload.wikimedia.org/wikipedia/en/a/a3/Kanyewest_collegedropout.jpg",
-        description: "Kanye West's debut album, mixing soul samples with honest, witty lyrics.",
+        description: "Kanye West, born June 8, 1977, in Atlanta and raised in Chicago, is a defining figure in modern music and culture. A rapper, producer, fashion designer, and entrepreneur, he first gained prominence producing for major artists like Jay-Z, most notably contributing to The Blueprint (2001), before stepping into the spotlight with his debut album The College Dropout in 2004.",
         Tracks: "21 tracks",
         streamUrl: "https://music.apple.com/do/album/the-college-dropout/1412872568"
     },
