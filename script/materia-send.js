@@ -49,3 +49,15 @@
             window.location.href = `artist.html?id=${id}`;
         }
     })
+
+       document.addEventListener("click",(t) =>{
+        const card = t.target.closest(".artist-redirect");
+        if(!card) return;
+        
+    const urlParams = new URLSearchParams(window.location.search);
+        const id = card.getAttribute("materia-id") || urlParams.get("id");
+
+        if (id !== null) {
+            window.location.href = `artist.html?id=${id}`;
+        }
+    })

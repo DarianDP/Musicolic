@@ -232,7 +232,7 @@ const albumsdata = {
     "trap-nema": {
         title: "Easter egg desbloqueado",
         artist: "Crazy Point",
-        artistImg: "https://i.pinimg.com/736x/08/3a/c1/083ac14227d37190f228eaa49ee642c3.jpg",
+        artistImg: "https://i.pinimg.com/originals/65/2c/6b/652c6b0e81d4f2c7c42c1ac2f1b92e95.gif",
         Year: "Sigue ahi pa",
         cover: "https://i.pinimg.com/originals/70/0a/37/700a375f4ccf6541331b8f435fafd314.gif",
         description: "Album by Crazy Point.",
