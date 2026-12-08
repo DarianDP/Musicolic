@@ -61,3 +61,4 @@
             window.location.href = `artist.html?id=${id}`;
         }
     })
+

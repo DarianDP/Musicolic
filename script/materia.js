@@ -5,7 +5,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/1200x/45/49/16/45491688ae914003f17bc360b76008d3.jpg",
         Year: "2026",
         cover: "/css/img/corsa.jpeg",
-        description: "Album by Eladio Carrión.",
+        description: "Eladio Carrión Morales[1] (born November 14, 1994) is an American rapper and songwriter of Latin trap and reggaeton. In 2023, he won the Latin Grammy for Best Rap/Hip Hop Song for Me Gustas Natural.",
         Tracks: "15 tracks",
         streamUrl: "https://music.apple.com/do/album/corsa/1895766650"
     },
@@ -15,7 +15,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/62/d8/b3/62d8b3c9e24bff60ab48046da8586851.jpg",
         Year: "2025",
         cover: "/css/img/atp.jpeg",
-        description: "Album by NSQK.",
+        description: "Nsqk (Rodrigo Torres de la Garza) is a Mexican rapper, singer‑songwriter, and producer born on 27 April 1998 in Monterrey, known for blending pop urbano, R&B, reggaeton, hip hop, and EDM.",
         Tracks: "17 tracks",
         streamUrl: ""
     },
@@ -25,7 +25,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/1200x/c8/06/ec/c806ecc752f724191688ce0a0c74390d.jpg",
         Year: "2023",
         cover: "/css/img/utopia.jpeg",
-        description: "Travis Scott's fourth studio album, with a dark, cinematic psychedelic trap sound and many guest features.",
+        description: "Jacques Bermon Webster II, known professionally as Travis Scott, is an American rapper, singer-songwriter, and record producer. Scott has had five number-one hits on the U.S. Billboard Hot 100 chart, along with a total of over one hundred charting songs. In addition to ten Grammy Award nominations, he has won a Latin Grammy Award, Billboard Music Award, MTV Video Music Award, and several BET Hip Hop Awards. Scott is known for his dynamic live performances, eclectic musical style and fashion, while taking influences from artists including Kanye West and Kid Cudi.",
         Tracks: "19 tracks",
         streamUrl: "https://music.apple.com/do/album/utopia/1699712635"
     },
@@ -35,7 +35,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/e0/e3/82/e0e3824527ce81f75e3eebd1a6ab25f8.jpg",
         Year: "2023",
         cover: "/css/img/data.jpeg",
-        description: "Debut studio album by producer Tainy, mixing reggaeton, electronic and Latin pop with many guest artists.",
+        description: "Marco Efraín Masís Fernández, known professionally as Tainy, is a Puerto Rican record producer, songwriter and recording engineer. Born and raised in San Juan, Puerto Rico, he entered the world of reggaeton with his work on Mas Flow 2 by Luny Tunes. A repeated Grammy and BMI Award winner, Tainy has produced for artists including Wisin & Yandel, Janet Jackson, and Jennifer Lopez. His debut EP, Neon16 Tape: The Kids That Grew Up on Reggaeton (2020), consists of tracks with several other artists.",
         Tracks: "22 tracks",
         streamUrl: "https://music.apple.com/do/album/data/1709197767"
     },
@@ -55,7 +55,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/0c/36/68/0c3668976e19196a3bace72a603bab31.jpg",
         Year: "2026",
         cover: "/css/img/taylor.jpeg",
-        description: "Expanded edition of Taylor Swift's pop album The Life of a Showgirl.",
+        description: "aylor Alison Swift is an American singer-songwriter and video director. An influential figure in popular culture, Swift is known for her autobiographical songwriting and artistic reinventions. She is the highest-grossing live music artist, the wealthiest female musician, and one of the best-selling music artists of all time.",
         Tracks: "12 tracks",
         streamUrl: ""
     },
@@ -65,7 +65,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/87/ff/b5/87ffb57a598143c40553136f0a25dfd4.jpg",
         Year: "2025",
         cover: "/css/img/dbtm.jpeg",
-        description: "A tribute to Puerto Rican culture, mixing reggaeton with plena, salsa and traditional island sounds.",
+        description: "Benito Antonio Martínez Ocasio, known professionally as Bad Bunny, is a Puerto Rican rapper, singer, and record producer. Dubbed the King of Latin Trap, he is widely credited with helping Spanish-language rap reach mainstream global popularity and is considered one of the greatest Latino rappers of all time. Music critics have also noted Bad Bunny's role in broadening the international appeal of Latin urban music by incorporating elements of salsa, rock, and other Latin genres into his recordings.A tribute to Puerto Rican culture, mixing reggaeton with plena, salsa and traditional island sounds.",
         Tracks: "17 tracks",
         streamUrl: ""
     },
@@ -75,7 +75,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/62/d8/b3/62d8b3c9e24bff60ab48046da8586851.jpg",
         Year: "2026",
         cover: "/css/img/mosca.jpeg",
-        description: "Album by NSQK.",
+        description: "Nsqk (Rodrigo Torres de la Garza) is a Mexican rapper, singer‑songwriter, and producer born on 27 April 1998 in Monterrey, known for blending pop urbano, R&B, reggaeton, hip hop, and EDM.",
         Tracks: "18 tracks",
         streamUrl: "https://music.apple.com/do/album/mosca/6813620396"
     },
@@ -95,7 +95,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/75/0d/2d/750d2da3f7291731bc79e8467aa502ea.jpg",
         Year: "2026",
         cover: "/css/img/omakase.jpeg",
-        description: "Album by Puerto Rican artist Alvaro Díaz.",
+        description: "Jorge Álvaro Díaz Rodríguez, known professionally as Álvaro Díaz, is a Puerto Rican rapper, singer, and songwriter blending Latin trap, reggaeton, and alternative influences. Emerging with Hato Rey (2015), he gained mainstream success with Felicilandia (2021) and the Latin Grammy-nominated Sayonara (2024). A Neon16 artist, he’s collaborated with Rauw Alejandro, Tainy, and Feid, earning accolades like Top New Artist (Male) at the 2022 Premios Tu Música Urbano.",
         Tracks: "16 tracks",
         streamUrl: "https://music.apple.com/do/album/omakase/6771082594"
     },
@@ -105,7 +105,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/0c/30/39/0c3039bd7f0c5218cc5f6f2d22150fcf.jpg",
         Year: "2021",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/22/be/4c/22be4cc5-a7f2-eadc-359b-e338fbe3d7ee/196292821857.jpg/592x592bb.webp",
-        description: "Anuel AA's album, a tribute to Latin trap legends.",
+        description: "Anuel AA is a Puerto Rican rapper and singer known as a pioneer of Latin trap. His breakthrough album Real Hasta la Muerte was released in 2018 after his imprisonment and achieved major commercial success. He later released Emmanuel and collaborated on hits including “China.” He won the 2019 Billboard Latin Music Award for New Artist of the Year and has faced legal troubles and public feuds.",
         Tracks: "16 tracks",
         streamUrl: ""
     },
@@ -115,7 +115,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/87/ff/b5/87ffb57a598143c40553136f0a25dfd4.jpg",
         Year: "2020",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/84/ed/02/84ed029b-6381-ccff-753e-12a125737f73/Job78daa6f5-9f28-4373-abbb-96eb4e16655c-108238557-PreviewImage_PreviewImageIntermediate_preview_image_nonvideo-Time1607901997890.png/592x592bb.webp",
-        description: "Bad Bunny's second solo album, a celebration of classic reggaeton and perreo (“Yo Hago Lo Que Me Da La Gana”).",
+        description: "Benito Antonio Martínez Ocasio, known professionally as Bad Bunny, is a Puerto Rican rapper, singer, and record producer. Dubbed the King of Latin Trap, he is widely credited with helping Spanish-language rap reach mainstream global popularity and is considered one of the greatest Latino rappers of all time. Music critics have also noted Bad Bunny's role in broadening the international appeal of Latin urban music by incorporating elements of salsa, rock, and other Latin genres into his recordings.",
         Tracks: "20 tracks",
         streamUrl: "https://music.apple.com/do/album/yhlqmdlg/1500776322"
     },
@@ -135,7 +135,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/1200x/45/49/16/45491688ae914003f17bc360b76008d3.jpg",
         Year: "2020",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f1/8e/86/f18e8699-3a9e-982f-3d89-56abda3c52f4/194491874995.jpg/592x592bb.webp",
-        description: "Eladio Carrión's album that established his Latin trap style.",
+        description: "Eladio Carrión Morales[1] (born November 14, 1994) is an American rapper and songwriter of Latin trap and reggaeton. In 2023, he won the Latin Grammy for Best Rap/Hip Hop Song for Me Gustas Natural.",
         Tracks: "16 tracks",
         streamUrl: ""
     },
@@ -145,7 +145,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/1200x/45/49/16/45491688ae914003f17bc360b76008d3.jpg",
         Year: "2022",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c8/0a/36/c80a3684-20c2-13e0-9b9c-c29e3ac0cebf/197187385300.jpg/592x592bb.webp",
-        description: "Second volume of Eladio Carrión's SEN2 KBRN series.",
+        description: "Eladio Carrión Morales[1] (born November 14, 1994) is an American rapper and songwriter of Latin trap and reggaeton. In 2023, he won the Latin Grammy for Best Rap/Hip Hop Song for Me Gustas Natural.",
         Tracks: "10 tracks",
         streamUrl: ""
     },
@@ -162,10 +162,10 @@ const albumsdata = {
     "revolver": {
         title: "Revolver",
         artist: "The Beatles",
-        artistImg: "",
+        artistImg: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/The_Beatles_1963_Dezo_Hoffman_Capitol_Records_press_photo_2.jpg/960px-The_Beatles_1963_Dezo_Hoffman_Capitol_Records_press_photo_2.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
         Year: "1966",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Video122/v4/e3/9e/0e/e39e0e04-8559-81ae-d59d-fc6bb9abe6a9/Job4258ed0c-a972-408f-a84c-fb3d2151f054-138242655-PreviewImage_preview_image_nonvideo_sdr-Time1666967630606.png/592x592bb.webp",
-        description: "The Beatles' seventh album, where they pushed into psychedelia and studio experimentation.",
+        description: "The Beatles were an English rock band formed in Liverpool in 1960. The band comprised John Lennon, Paul McCartney, George Harrison and Ringo Starr. They are regarded as the most influential band in popular music and were integral to the development of 1960s counterculture and the recognition of popular music as an art form",
         Tracks: "14 tracks",
         streamUrl: ""
     },
@@ -175,17 +175,17 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/1200x/18/84/67/188467b11cd571284267428d0d84e2df.jpg",
         Year: "1982",
         cover: "https://upload.wikimedia.org/wikipedia/en/5/55/Michael_Jackson_-_Thriller.png",
-        description: "The best-selling album of all time, mixing pop, rock, funk and R&B.",
+        description: "Michael Joseph Jackson was an American singer, songwriter, dancer, and philanthropist. Dubbed the King of Pop, he is widely regarded as one of the most significant cultural figures of the 20th century. His musical achievements broke American racial barriers and made him a dominant figure worldwide. Through his songs, music videos, concerts, and fashion, he transformed visual performance in popular music, popularizing street dance moves such as the moonwalk, the robot, and the anti-gravity lean. Jackson is often deemed the greatest entertainer of all time.",
         Tracks: "9 tracks",
         streamUrl: ""
     },
     "ok-computer": {
         title: "OK Computer",
         artist: "Radiohead",
-        artistImg: "",
+        artistImg: "https://th.bing.com/th/id/OIP.atAtU2mhuwh8sL8yVm5gRwHaE2?w=294&h=193&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
         Year: "1997",
         cover: "https://upload.wikimedia.org/wikipedia/en/b/ba/Radioheadokcomputer.png",
-        description: "An alternative rock classic about technology, alienation and modern life.",
+        description: "Radiohead are an English rock band formed in Abingdon, Oxfordshire, in 1985. The members are Thom Yorke (vocals, guitar, keyboards); brothers Jonny Greenwood (guitar, keyboards) and Colin Greenwood (bass); Ed O'Brien (guitar, backing vocals); and Philip Selway (drums). They have worked with the producer Nigel Godrich and the cover artist Stanley Donwood since 1994. Radiohead's experimental approach is credited with advancing the sound of alternative rock.",
         Tracks: "12 tracks",
         streamUrl: ""
     },
@@ -212,10 +212,10 @@ const albumsdata = {
     "dark-side-of-the-moon": {
         title: "The Dark Side of the Moon",
         artist: "Pink Floyd",
-        artistImg: "",
+        artistImg: "https://upload.wikimedia.org/wikipedia/en/d/d6/Pink_Floyd_-_all_members.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
         Year: "1973",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/20/54/81/20548113-2f45-d2a3-4642-05c9cf228923/OBJECT_PROXY6faf117b-eae5-42c5-85fd-771894503048_KEY_FRAME_OUTPUT_0_OBJECT_PROXY6faf117b-eae5-42c5-85fd-771894503048.png/592x592bb.webp",
-        description: "A progressive rock concept album about time, money, conflict and mental health.",
+        description: "Pink Floyd are an English rock band formed in London in 1965 by Syd Barrett (guitar, vocals), Nick Mason (drums), Roger Waters (bass guitar, vocals) and Richard Wright (keyboards, vocals). David Gilmour (guitar, vocals) joined in 1967. Gaining an early underground following as one of the first British psychedelic groups, Pink Floyd were distinguished by their extended compositions, sonic experiments, philosophical lyrics, and elaborate live performances, becoming a leading progressive rock band.",
         Tracks: "10 tracks",
         streamUrl: ""
     },
@@ -235,7 +235,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/originals/65/2c/6b/652c6b0e81d4f2c7c42c1ac2f1b92e95.gif",
         Year: "Sigue ahi pa",
         cover: "https://i.pinimg.com/originals/70/0a/37/700a375f4ccf6541331b8f435fafd314.gif",
-        description: "Album by Crazy Point.",
+        description: "Te tamo dando seguimiento",
         Tracks: "Proyectaso ",
         streamUrl: ""
     },
@@ -245,7 +245,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/1200x/f2/1a/87/f21a8757a4bd949bce43ab53d531f500.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2f/07/88/2f078833-2f0e-9066-1414-074c6bd6a7d0/885288786965.jpg/592x592bb.webp",
-        description: "Album by Dominican artist Dei V.",
+        description: "",
         Tracks: "17 tracks",
         streamUrl: ""
     },
@@ -255,7 +255,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/4f/61/d8/4f61d840b892f74ce2cf966d00bad10f.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/2a/a4/242aa4a9-808f-419f-289c-e7e6a1517c08/4593106.jpg/592x592bb.webp",
-        description: "Album by Daddy Yankee.",
+        description: "",
         Tracks: "15 tracks",
         streamUrl: ""
     },
@@ -265,7 +265,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/fd/12/a6/fd12a6dc26625fa751452117510cc0b7.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/ae/d4/67aed434-196a-9e39-7b2e-a5f2e5cd6e3b/823375530558_Cover.jpg/592x592bb.webp",
-        description: "Album by Easykid.",
+        description: "",
         Tracks: "8 tracks",
         streamUrl: ""
     },
@@ -275,7 +275,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/89/92/c6/8992c6599cd526efa74df4f7013331be.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cc/bf/6e/ccbf6ea0-00c9-462c-c091-81c844a6f9aa/711641152781.jpg/592x592bb.webp",
-        description: "Album by Argentine artist Duki.",
+        description: "",
         Tracks: "12 tracks",
         streamUrl: "https://music.apple.com/do/album/a-veces-solo-me-divierto/6830187889"
     },
@@ -285,7 +285,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/88/48/5a/88485a48b146a01635ad2e7a76a2b430.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3f/49/fa/3f49faa7-a786-972e-c1cf-dd4c8b9ef8eb/26UM1IM28204.rgb.jpg/592x592bb.webp",
-        description: "Album by Puerto Rican artist Brray.",
+        description: "",
         Tracks: "12 tracks",
         streamUrl: ""
     },
@@ -295,7 +295,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/d1/da/0e/d1da0e329563ebddf6c5cbca461b0f51.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/51/06/385106df-3b74-8fe1-8c74-91aa223747a9/711641083092.jpg/592x592bb.webp",
-        description: "Album by Yan Block.",
+        description: "",
         Tracks: "20 tracks",
         streamUrl: ""
     },
@@ -305,7 +305,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/19/90/6e/19906e2e9984955519f89fc714dfc765.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/84/16/14841629-3864-f3f2-5d43-58f11a71573c/196874932766.jpg/592x592bb.webp",
-        description: "Album by Wisin.",
+        description: "",
         Tracks: "12 tracks",
         streamUrl: ""
     },
@@ -315,7 +315,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/07/d7/cf/07d7cf31da582ec0d8f4cbf586336c89.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9d/f4/4e/9df44ed8-2e05-2da4-a4c4-e93be35104dc/1200220208883.jpg/592x592bb.webp",
-        description: "Album by Clarent.",
+        description: "",
         Tracks: "17 tracks",
         streamUrl: ""
     },
@@ -325,7 +325,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/aa/7a/cf/aa7acf73a5a28f274964ce41f96e7820.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/4e/24/484e240a-f693-8055-b877-c85d522610b6/888193352874-copy-6b543b94.png/592x592bb.webp",
-        description: "EP by ELIKAI.",
+        description: "",
         Tracks: "6 tracks",
         streamUrl: "https://music.apple.com/do/album/%C3%B1apa-ep/6807332924"
     },
@@ -335,7 +335,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/1200x/d2/c2/2d/d2c22da952a13ab3ff69ee81dc82bad6.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2f/56/47/2f564714-7494-bc02-495d-cdea5eafb43e/885288859911.jpg/592x592bb.webp",
-        description: "Album by Topboy TGR.",
+        description: "",
         Tracks: "11 tracks",
         streamUrl: "https://music.apple.com/do/album/b-t/6822874289"
     },
@@ -345,7 +345,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/1200x/d2/c2/2d/d2c22da952a13ab3ff69ee81dc82bad6.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/31/ac/5f/31ac5f8a-65a1-765c-6f6b-11f90b3406e8/711641153832.jpg/592x592bb.webp",
-        description: "Album by Topboy TGR.",
+        description: "",
         Tracks: "7 tracks",
         streamUrl: ""
     },
@@ -355,7 +355,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/c8/08/ba/c808baf8615cc11f904c5e677f190fae.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8f/d6/4c/8fd64cc6-e58c-2edc-1615-238b433a1170/26UM1IM12670.rgb.jpg/592x592bb.webp",
-        description: "Album by Colombian artist Feid.",
+        description: "",
         Tracks: "8 tracks",
         streamUrl: ""
     },
@@ -365,7 +365,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/5e/c4/60/5ec460fe15688d187b2ec2b51b5f4321.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/31/c6/9231c6ea-d822-7b2e-d894-f4af474d97c1/196874816622.jpg/592x592bb.webp",
-        description: "Album by Argentine artist Milo J.",
+        description: "",
         Tracks: "8 tracks",
         streamUrl: ""
     },
@@ -375,7 +375,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/2a/bf/ec/2abfec96c8f36b855227979be66baded.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f3/8a/b9/f38ab982-c8d9-8123-71e6-5eabc9fb9d97/196874265529.jpg/592x592bb.webp",
-        description: "Album by Argentine rapper Trueno.",
+        description: "",
         Tracks: "14 tracks",
         streamUrl: "https://music.apple.com/do/album/turr4zo/1889590760"
     },
@@ -385,7 +385,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/51/c4/aa/51c4aa14b7738785926933ac4d88cac4.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/40/8d/54/408d5431-2932-c4b1-9328-dd35770781f7/a3498bf4457b6a6459cf4d57f2864f05_Preview_Image_Intermediate_nonvideo_sdr_421701936_2536755511.png/592x592bb.webp",
-        description: "Album by Don Toliver.",
+        description: "",
         Tracks: "18 tracks",
         streamUrl: "https://music.apple.com/do/album/octane/1871258329"
     },
@@ -395,7 +395,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/1200x/c8/06/ec/c806ecc752f724191688ce0a0c74390d.jpg",
         Year: "2015",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/71/87/78/7187786f-70af-fd36-fc7f-a4ba61b65d98/886445454987.jpg/592x592bb.webp",
-        description: "Travis Scott's debut studio album, a dark, atmospheric trap record.",
+        description: "Jacques Bermon Webster II, known professionally as Travis Scott, is an American rapper, singer-songwriter, and record producer. Scott has had five number-one hits on the U.S. Billboard Hot 100 chart, along with a total of over one hundred charting songs. In addition to ten Grammy Award nominations, he has won a Latin Grammy Award, Billboard Music Award, MTV Video Music Award, and several BET Hip Hop Awards. Scott is known for his dynamic live performances, eclectic musical style and fashion, while taking influences from artists including Kanye West and Kid Cudi.",
         Tracks: "14 tracks",
         streamUrl: "https://music.apple.com/do/album/rodeo/1456176981"
     },
@@ -405,7 +405,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/c2/92/f7/c292f70343528ade3f2147879b5afa05.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/13/d6/0b13d6d1-d5b9-03f4-a7b8-29f00faad00f/820200317964.jpg/592x592bb.webp",
-        description: "Album by Puerto Rican artist Omar Courtz.",
+        description: "",
         Tracks: "18 tracks",
         streamUrl: "https://music.apple.com/do/album/por-si-ma%C3%B1ana-no-estoy/1877481995"
     },
@@ -415,8 +415,259 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/cd/2b/24/cd2b248cba35658afcca56fdeb4af09c.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/72/64/83/7264831d-f9bf-5314-ad8a-21830a085ed2/1200220344062.jpg/592x592bb.webp",
+        description: "",
         Tracks: "10 tracks",
         streamUrl: ""
+    },
+   "the-land-is-inhospitable-and-so-are-we": {
+        title: "The Land Is Inhospitable and So Are We",
+        artist: "Mitski",
+        artistImg: "https://i.pinimg.com/1200x/bb/ea/f1/bbeaf125f9f8fffbccb1f01ef7bfd754.jpg",
+        Year: "2023",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/07/cc/94/07cc9402-a8b3-8a88-149f-6218e1f848d1/Job7a798f36-074e-45f7-aaa2-2e707e33a695-153320601-PreviewImage_preview_image_nonvideo_sdr-Time1690308806681.png/592x592bb.webp",
+        description: "Mitsuki Laycock, known professionally as Mitski, is an American singer-songwriter born in Mie Prefecture, Japan. Known for her introspective lyricism and emotional vocal delivery across indie rock, art pop, and folk, she gained widespread acclaim with albums like Puberty 2, Be the Cowboy, and The Land Is Inhospitable and So Are We, which featured her breakout global hit 'My Love Mine All Mine'.",
+        Tracks: "11 tracks",
+        streamUrl: "https://music.apple.com/do/album/the-land-is-inhospitable-and-so-are-we/1697335341"
+    },
+    "real-hasta-la-muerte-2": {
+        title: "Real Hasta la Muerte 2",
+        artist: "Anuel AA",
+        artistImg: "https://i.pinimg.com/736x/0c/30/39/0c3039bd7f0c5218cc5f6f2d22150fcf.jpg",
+        Year: "2026",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/592x592bb.webp",
+        description: "Anuel AA is a Puerto Rican rapper and singer known as a pioneer of Latin trap. His breakthrough album Real Hasta la Muerte was released in 2018 after his imprisonment and achieved major commercial success. He later released Emmanuel and collaborated on hits including “China.” He won the 2019 Billboard Latin Music Award for New Artist of the Year and has faced legal troubles and public feuds.",
+        Tracks: "23 tracks",
+        streamUrl: ""
+    },
+    "madvillainy": {
+        title: "Madvillainy",
+        artist: "MF DOOM",
+        artistImg: "https://i.pinimg.com/1200x/71/af/8b/71af8bce78a46fbe0f1f09cd3baaa4b2.jpg",
+        Year: "2004",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/33/99/2d33992f-4550-269a-bab2-a2558996e5c3/816.jpg/592x592bb.webp",
+        description: "Madvillain was an American hip-hop duo formed by British-American rapper MF DOOM and American record producer Madlib. Released in 2004 through Stones Throw Records, their sole studio album Madvillainy is widely acclaimed as a landmark in underground and alternative hip-hop, celebrated for Madlib's sample-heavy production and MF DOOM's intricate rhyme schemes.",
+        Tracks: "22 tracks",
+        streamUrl: "https://music.apple.com/us/album/madvillainy/887699504"
+    },
+    "artpop": {
+        title: "ARTPOP",
+        artist: "Lady Gaga",
+        artistImg: "https://i.pinimg.com/736x/96/fe/69/96fe69527cfc773ed32c41675e9047d7.jpg",
+        Year: "2013",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0c/33/64/0c336478-aaa9-95dc-d373-f6fb8510b170/13UAAIM69752.rgb.jpg/592x592bb.webp",
+        description: "Stefani Joanne Angelina Germanotta, known professionally as Lady Gaga, is an American singer, songwriter, and actress. Renowned for her image reinventions, theatrical performances, and versatility across pop, dance, electronic, and jazz, she achieved global fame with The Fame (2008) and has won numerous Grammy Awards as well as an Academy Award.",
+        Tracks: "14 tracks",
+        streamUrl: ""
+    },
+    "after-hours": {
+        title: "After Hours",
+        artist: "The Weeknd",
+        artistImg: "https://i.pinimg.com/1200x/2b/b8/f3/2bb8f3750077d472cfa1466b7f6ed7a4.jpg",
+        Year: "2020",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/f3/38/fa/f338fa6e-e347-bdf3-2ac3-6ed3401bfa25/Job299f5cf8-54d0-4d72-874c-3b5d5ee7d593-114961634-PreviewImage_preview_image_nonvideo_sdr-Time1623163436305.png/592x592bb.webp",
+        description: "Abel Makkonen Tesfaye, known professionally as The Weeknd, is a Canadian singer, songwriter, and record producer. Known for his distinctive falsetto and dark, synth-driven R&B and pop sound, he rose to prominence with his 2011 mixtapes and became one of the world's best-selling music artists with chart-topping albums such as Beauty Behind the Madness, Starboy, and After Hours.",
+        Tracks: "14 tracks",
+        streamUrl: "https://music.apple.com/es/album/after-hours/1499378108"
+    },
+    "hurry-up-tomorrow": {
+        title: "Hurry Up Tomorrow",
+        artist: "The Weeknd",
+        artistImg: "https://i.pinimg.com/1200x/2b/b8/f3/2bb8f3750077d472cfa1466b7f6ed7a4.jpg",
+        Year: "2025",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ae/38/4e/ae384e45-faaf-ff61-c8b1-33987d6d9887/Jobfbf1de36-a3e7-4c06-a6b2-b00e2ca38cdf-198307793-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_388181999_2264306302-Time1753333827191.png/592x592bb.webp",
+        description: "Abel Makkonen Tesfaye, known professionally as The Weeknd, is a Canadian singer, songwriter, and record producer. Known for his distinctive falsetto and dark, synth-driven R&B and pop sound, he rose to prominence with his 2011 mixtapes and became one of the world's best-selling music artists with chart-topping albums such as Beauty Behind the Madness, Starboy, and After Hours.",
+        Tracks: "22 tracks",
+        streamUrl: ""
+    },
+    "x100pre": {
+        title: "X 100PRE",
+        artist: "Bad Bunny",
+        artistImg: "https://i.pinimg.com/736x/87/ff/b5/87ffb57a598143c40553136f0a25dfd4.jpg",
+        Year: "2018",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cf/3a/db/cf3adbe6-8ea1-f60f-60fd-713eefda3962/193483317984.jpg/592x592bb.webp",
+        description: "Benito Antonio Martínez Ocasio, known professionally as Bad Bunny, is a Puerto Rican rapper, singer, and record producer. Dubbed the King of Latin Trap, he is widely credited with helping Spanish-language rap reach mainstream global popularity and is considered one of the greatest Latino rappers of all time. Music critics have also noted Bad Bunny's role in broadening the international appeal of Latin urban music by incorporating elements of salsa, rock, and other Latin genres into his recordings.",
+        Tracks: "15 tracks",
+        streamUrl: ""
+    },
+    "real-hasta-la-muerte": {
+        title: "Real Hasta la Muerte",
+        artist: "Anuel AA",
+        artistImg: "https://i.pinimg.com/736x/0c/30/39/0c3039bd7f0c5218cc5f6f2d22150fcf.jpg",
+        Year: "2018",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ac/be/a9/acbea99c-c9ac-475b-774e-2fbfaa2aadea/193483488967.jpg/592x592bb.webp",
+        description: "Anuel AA is a Puerto Rican rapper and singer known as a pioneer of Latin trap. His breakthrough album Real Hasta la Muerte was released in 2018 after his imprisonment and achieved major commercial success. He later released Emmanuel and collaborated on hits including “China.” He won the 2019 Billboard Latin Music Award for New Artist of the Year and has faced legal troubles and public feuds.",
+        Tracks: "12 tracks",
+        streamUrl: "https://music.apple.com/do/album/real-hasta-la-muerte/1453888864"
+    },
+    "monarca": {
+        title: "Monarca",
+        artist: "Eladio Carrion",
+        artistImg: "https://i.pinimg.com/1200x/45/49/16/45491688ae914003f17bc360b76008d3.jpg",
+        Year: "2021",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/58/a4/82/58a482ec-68da-2690-8278-8d5eb533f20e/195497671281.jpg/592x592bb.webp",
+        description: "Eladio Carrión Morales[1] (born November 14, 1994) is an American rapper and songwriter of Latin trap and reggaeton. In 2023, he won the Latin Grammy for Best Rap/Hip Hop Song for Me Gustas Natural.",
+        Tracks: "14 tracks",
+        streamUrl: "https://music.apple.com/do/album/monarca/1545300465"
+    },
+    "nitrous": {
+        title: "Nitrous",
+        artist: "Don Toliver",
+        artistImg: "https://i.pinimg.com/736x/51/c4/aa/51c4aa14b7738785926933ac4d88cac4.jpg",
+        Year: "2026",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/592x592bb.webp",
+        description: "",
+        Tracks: "12 tracks",
+        streamUrl: ""
+    },
+    "el-ultimo-tour-del-mundo": {
+        title: "EL ÚLTIMO TOUR DEL MUNDO",
+        artist: "Bad Bunny",
+        artistImg: "https://i.pinimg.com/736x/87/ff/b5/87ffb57a598143c40553136f0a25dfd4.jpg",
+        Year: "2020",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/64/70/1c/64701cff-71ed-912f-ce62-71d409f5e6ad/195497640560.jpg/592x592bb.webp",
+        description: "Benito Antonio Martínez Ocasio, known professionally as Bad Bunny, is a Puerto Rican rapper, singer, and record producer. Dubbed the King of Latin Trap, he is widely credited with helping Spanish-language rap reach mainstream global popularity and is considered one of the greatest Latino rappers of all time. Music critics have also noted Bad Bunny's role in broadening the international appeal of Latin urban music by incorporating elements of salsa, rock, and other Latin genres into his recordings.",
+        Tracks: "16 tracks",
+        streamUrl: "https://music.apple.com/do/album/el-%C3%BAltimo-tour-del-mundo/1542317507"
+    },
+    "femme-fatale": {
+        title: "FEMME FATALE",
+        artist: "Mon Laferte",
+        artistImg: "",
+        Year: "2025",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2c/05/6f/2c056fde-c12f-7bd3-b93d-174980bb7793/196873398372.jpg/592x592bb.webp",
+        description: "Norma Monserrat Bustamante Laferte, known professionally as Mon Laferte, is a Chilean-Mexican singer-songwriter and visual artist. Celebrated for her powerful vocal range and theatrical songwriting blending indie rock, bolero, pop, and Latin alternative music, she has won multiple Latin Grammy Awards.",
+        Tracks: "14 tracks",
+        streamUrl: ""
+    },
+    "166-deluxe-retirada": {
+        title: "166 (DELUXE) retirada",
+        artist: "Milo j",
+        artistImg: "https://i.pinimg.com/1200x/5e/23/ae/5e23aecc3b2dce0aaf78b642567729e7.jpg",
+        Year: "2025",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/86/56/95/86569528-140b-f67b-9678-5451cd42226b/199066715604.jpg/592x592bb.webp",
+        description: "Camilo Joaquín Villarruel, known professionally as Milo j, is an Argentine rapper, singer, and songwriter from Morón, Buenos Aires. He gained international recognition in the Latin urban scene for his introspective lyrics and versatile blend of trap, R&B, and Argentine folklore.",
+        Tracks: "20 tracks",
+        streamUrl: ""
+    },
+    "la-vida-era-mas-corta": {
+        title: "La Vida Era Más Corta",
+        artist: "Milo j",
+        artistImg: "https://i.pinimg.com/1200x/5e/23/ae/5e23aecc3b2dce0aaf78b642567729e7.jpg",
+        Year: "2025",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/24/c6/0e/24c60e1f-65a8-6e6c-0a88-51c9064f06aa/Jobefdf7879-164a-44d0-bf88-4480e413140f-206142371-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_402695848_2384124126-Time1760568159246.png/592x592bb.webp",
+        description: "Camilo Joaquín Villarruel, known professionally as Milo j, is an Argentine rapper, singer, and songwriter from Morón, Buenos Aires. He gained international recognition in the Latin urban scene for his introspective lyrics and versatile blend of trap, R&B, and Argentine folklore.",
+        Tracks: "15 tracks",
+        streamUrl: ""
+    },
+    "111": {
+        title: "111",
+        artist: "Milo j",
+        artistImg: "https://i.pinimg.com/1200x/5e/23/ae/5e23aecc3b2dce0aaf78b642567729e7.jpg",
+        Year: "2023",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9b/e7/d3/9be7d3f5-b52b-bb88-331b-be62acf321d9/197190794755.jpg/592x592bb.webp",
+        description: "Camilo Joaquín Villarruel, known professionally as Milo j, is an Argentine rapper, singer, and songwriter from Morón, Buenos Aires. He gained international recognition in the Latin urban scene for his introspective lyrics and versatile blend of trap, R&B, and Argentine folklore.",
+        Tracks: "9 tracks",
+        streamUrl: "https://music.apple.com/do/album/111/1718563096"
+    },
+    "mi-carpe-diem": {
+        title: "Mi Carpe Diem",
+        artist: "De La Rose",
+        artistImg: "",
+        Year: "2026",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/56/12/ae/5612ae6e-34a4-786e-4a66-c3555e88eb72/1200214480226.jpg/592x592bb.webp",
+        description: "Yailenys De La Rosa, known professionally as De La Rose, is a Puerto Rican singer and songwriter who rose to prominence in the Latin urban and R&B scene with her melodic vocal style and collaborations across reggaeton and Latin trap.",
+        Tracks: "13 tracks",
+        streamUrl: ""
+    },
+    "lyke-miike": {
+        title: "LYKE MIIKE",
+        artist: "Myke Towers",
+        artistImg: "",
+        Year: "2024",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7a/63/86/7a63868c-95d0-9989-85ac-0a6f63567f40/5021732590794.jpg/592x592bb.webp",
+        description: "Michael Anthony Torres Monge, known professionally as Myke Towers, is a Puerto Rican rapper and singer recognized for his versatility across street rap, Latin trap, and commercial reggaeton.",
+        Tracks: "23 tracks",
+        streamUrl: ""
+    },
+    "amaterasu": {
+        title: "AMATERASU",
+        artist: "MIDNVGHT",
+        artistImg: "",
+        Year: "2025",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/fa/cb/ccfacbf0-b8c5-9bb7-eff1-e2e7fa70617b/711641365013.jpg/592x592bb.webp",
+        description: "",
+        Tracks: "14 tracks",
+        streamUrl: ""
+    },
+    "days-before-rodeo": {
+        title: "DAYS BEFORE RODEO",
+        artist: "Travis Scott",
+        artistImg: "https://i.pinimg.com/1200x/c8/06/ec/c806ecc752f724191688ce0a0c74390d.jpg",
+        Year: "2014",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/30/98/ed/3098ed0e-537d-4230-d893-2e7218a3bdf1/196871381420.jpg/592x592bb.webp",
+        description: "Jacques Bermon Webster II, known professionally as Travis Scott, is an American rapper, singer-songwriter, and record producer. Scott has had five number-one hits on the U.S. Billboard Hot 100 chart, along with a total of over one hundred charting songs. In addition to ten Grammy Award nominations, he has won a Latin Grammy Award, Billboard Music Award, MTV Video Music Award, and several BET Hip Hop Awards. Scott is known for his dynamic live performances, eclectic musical style and fashion, while taking influences from artists including Kanye West and Kid Cudi.",
+        Tracks: "12 tracks",
+        streamUrl: ""
+    },
+    "yeezus": {
+        title: "Yeezus",
+        artist: "Kanye West",
+        artistImg: "https://i.pinimg.com/736x/9d/4a/10/9d4a10d7335d5ac09dcc1a74f7ef1acb.jpg",
+        Year: "2013",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3c/56/e7/3c56e717-06a0-b67d-e694-9b6e6e43a5a8/13UAAIM08444.rgb.jpg/592x592bb.webp",
+        description: "Kanye West, born June 8, 1977, in Atlanta and raised in Chicago, is a defining figure in modern music and culture. A rapper, producer, fashion designer, and entrepreneur, he first gained prominence producing for major artists like Jay-Z, most notably contributing to The Blueprint (2001), before stepping into the spotlight with his debut album The College Dropout in 2004.",
+        Tracks: "10 tracks",
+        streamUrl: "https://music.apple.com/do/album/yeezus/1440873068"
+    },
+    "ye": {
+        title: "ye",
+        artist: "Kanye West",
+        artistImg: "https://i.pinimg.com/736x/9d/4a/10/9d4a10d7335d5ac09dcc1a74f7ef1acb.jpg",
+        Year: "2018",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/76/1b/36/761b368d-a267-4a99-9689-f5daf9bb1325/18UMGIM26291.rgb.jpg/592x592bb.webp",
+        description: "Kanye West, born June 8, 1977, in Atlanta and raised in Chicago, is a defining figure in modern music and culture. A rapper, producer, fashion designer, and entrepreneur, he first gained prominence producing for major artists like Jay-Z, most notably contributing to The Blueprint (2001), before stepping into the spotlight with his debut album The College Dropout in 2004.",
+        Tracks: "7 tracks",
+        streamUrl: "https://music.apple.com/do/album/ye/1441456689"
+    },
+    "astroworld": {
+        title: "ASTROWORLD",
+        artist: "Travis Scott",
+        artistImg: "https://i.pinimg.com/1200x/c8/06/ec/c806ecc752f724191688ce0a0c74390d.jpg",
+        Year: "2018",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/30/66/90/306690d4-2a29-402e-e406-6b319ce7731a/886447227169.jpg/592x592bb.webp",
+        description: "Jacques Bermon Webster II, known professionally as Travis Scott, is an American rapper, singer-songwriter, and record producer. Scott has had five number-one hits on the U.S. Billboard Hot 100 chart, along with a total of over one hundred charting songs. In addition to ten Grammy Award nominations, he has won a Latin Grammy Award, Billboard Music Award, MTV Video Music Award, and several BET Hip Hop Awards. Scott is known for his dynamic live performances, eclectic musical style and fashion, while taking influences from artists including Kanye West and Kid Cudi.",
+        Tracks: "17 tracks",
+        streamUrl: "https://music.apple.com/do/album/astroworld/1421241217"
+    },
+    "hardstone-psycho": {
+        title: "HARDSTONE PSYCHO",
+        artist: "Don Toliver",
+        artistImg: "https://i.pinimg.com/736x/51/c4/aa/51c4aa14b7738785926933ac4d88cac4.jpg",
+        Year: "2024",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/3c/5d/223c5d96-501e-040e-a34d-0608e6e5c4ff/075679638434.jpg/592x592bb.webp",
+        description: "",
+        Tracks: "16 tracks",
+        streamUrl: "https://music.apple.com/do/album/hardstone-psycho/1751332824"
+    },
+    "sayonara": {
+        title: "SAYONARA",
+        artist: "Alvaro Díaz",
+        artistImg: "https://i.pinimg.com/736x/75/0d/2d/750d2da3f7291731bc79e8467aa502ea.jpg",
+        Year: "2024",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/54/81/3a/54813a72-f4c9-a182-f392-03817d669fa1/Job84173ea9-e66e-4f35-90dc-4564ec6414b2-168117367-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_327032970_1769853616-Time1715833723327.png/592x592bb.webp",
+        description: "Jorge Álvaro Díaz Rodríguez, known professionally as Álvaro Díaz, is a Puerto Rican rapper, singer, and songwriter blending Latin trap, reggaeton, and alternative influences. Emerging with Hato Rey (2015), he gained mainstream success with Felicilandia (2021) and the Latin Grammy-nominated Sayonara (2024). A Neon16 artist, he’s collaborated with Rauw Alejandro, Tainy, and Feid, earning accolades like Top New Artist (Male) at the 2022 Premios Tu Música Urbano.",
+        Tracks: "20 tracks",
+        streamUrl: "https://music.apple.com/do/album/sayonara/1744465378"
+    },
+    "heroes-and-villains": {
+        title: "HEROES & VILLAINS",
+        artist: "Metro Boomin",
+        artistImg: "",
+        Year: "2022",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/78/54/7d/78547d0d-9e2e-5837-9df8-dcb3b55163b2/Job012659d4-f2ab-4391-8949-1f77f6458af4-151388436-PreviewImage_preview_image_nonvideo_sdr-Time1686671312023.png/592x592bb.webp",
+        description: "Leland Tyler Wayne, known professionally as Metro Boomin, is an American record producer and songwriter. Widely regarded as one of the most influential producers in modern trap and hip-hop, he has crafted hit albums and singles for Future, 21 Savage, Travis Scott, and The Weeknd.",
+        Tracks: "15 tracks",
+        streamUrl: "https://music.apple.com/do/album/heroes-villains/1657270671"
     }
 };
 
