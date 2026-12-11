@@ -1,0 +1,45 @@
+.user-profile-imagen{
+    height: 70px;
+    width: 70px;
+    border-radius: 45px;
+}
+
+
+
+#name-user{
+    display: flex;
+}
+
+#cretedby{
+    color: gray;
+    padding-right: 6px;
+}
+
+#name1{
+    color: white;
+}
+
+#list-title,
+#list-description{
+    color: white;
+    margin-top: 0px;
+}
+
+.data-container{
+    display: flex;
+    margin-left: 110px;
+    margin-top: 70px;
+}
+
+.user-information-img{
+    margin-right: 30px;
+}
+
+#name-user{
+    margin-bottom: 0px;
+}
+
+.reviews-container{
+    margin-left: 85px;
+    padding-top: 30px;
+}
