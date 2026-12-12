@@ -23,3 +23,58 @@
     height: 330px;
     width: 330px; 
 }
+
+.discography{
+    margin-left: 150px;
+    margin-top: 50px;
+}
+
+.discography h2{
+   color: white;
+}
+
+.albums-container{
+    background-color: rgb(37, 36, 36);
+    height: auto;
+    width: 750px;
+}
+
+.album-carta {
+   display: flex;
+    flex-direction: column;
+    align-items: center; /* Centers image, title, and year horizontally */
+    text-align: center;
+   padding: 0;
+    margin: 0;
+    transition: transform 0.2s ease;
+
+}
+
+#img-holder{
+    margin: 0px;
+    height: 140px;
+    width: 140px;
+}
+
+.extra{
+    display: flex;
+    
+    margin-left: 20px;
+      
+}
+
+#name-holder{
+    color: white;
+margin-left: 20px;
+}
+
+.extra h5{
+    margin-top: 0px;
+    padding-right: 5px;      
+}
+
+.actual-container{
+   display: grid;
+   grid-template-columns: repeat(4,1fr); /* para que se divida en 4 columnas */
+    margin-top: 20px;
+}
