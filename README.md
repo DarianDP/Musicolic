@@ -14,11 +14,15 @@ Musicolic was created as a hands-on practice project to build a music review and
 
 ## Screenshots
 
-<img width="1882" height="871" alt="Main Reviews Feed" src="[https://github.com/user-attachments/assets/f4a162df-b66b-4fbb-b99c-494e2d5df759](https://github.com/user-attachments/assets/f4a162df-b66b-4fbb-b99c-494e2d5df759)" />
+<img width="1882" height="871" alt="image" src="https://github.com/user-attachments/assets/f4a162df-b66b-4fbb-b99c-494e2d5df759" />
 
-<img width="1912" height="862" alt="Album and Artist View" src="[https://github.com/user-attachments/assets/f4e032a0-28c2-43be-87f6-3c9325eb97c1](https://github.com/user-attachments/assets/f4e032a0-28c2-43be-87f6-3c9325eb97c1)" />
 
-<img width="1887" height="867" alt="Lists and Search View" src="[https://github.com/user-attachments/assets/e9a40904-ce38-4539-a9c8-4764ea53e487](https://github.com/user-attachments/assets/e9a40904-ce38-4539-a9c8-4764ea53e487)" />
+
+<img width="1912" height="862" alt="image" src="https://github.com/user-attachments/assets/f4e032a0-28c2-43be-87f6-3c9325eb97c1" />
+
+
+
+<img width="1887" height="867" alt="image" src="https://github.com/user-attachments/assets/e9a40904-ce38-4539-a9c8-4764ea53e487" />
 
 ---
 
