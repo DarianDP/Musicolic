@@ -572,7 +572,7 @@ const albumsdata = {
     "mi-carpe-diem": {
         title: "Mi Carpe Diem",
         artist: "De La Rose",
-        artistImg: "",
+        artistImg: "https://i.pinimg.com/736x/9f/b5/c1/9fb5c11a356a2d5c2af2cd97136753df.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/56/12/ae/5612ae6e-34a4-786e-4a66-c3555e88eb72/1200214480226.jpg/592x592bb.webp",
         description: "Yailenys De La Rosa, known professionally as De La Rose, is a Puerto Rican singer and songwriter who rose to prominence in the Latin urban and R&B scene with her melodic vocal style and collaborations across reggaeton and Latin trap.",
@@ -668,6 +668,516 @@ const albumsdata = {
         description: "Leland Tyler Wayne, known professionally as Metro Boomin, is an American record producer and songwriter. Widely regarded as one of the most influential producers in modern trap and hip-hop, he has crafted hit albums and singles for Future, 21 Savage, Travis Scott, and The Weeknd.",
         Tracks: "15 tracks",
         streamUrl: "https://music.apple.com/do/album/heroes-villains/1657270671"
+    },
+     "un-verano-sin-ti": {
+        title: "Un Verano Sin Ti",
+        artist: "Bad Bunny",
+        artistImg: "https://i.pinimg.com/736x/87/ff/b5/87ffb57a598143c40553136f0a25dfd4.jpg",
+        Year: "2022",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/c9/e2/f8/c9e2f8ea-c2a2-49b9-eebf-66ea5f267790/Jobfc0d3061-1590-4be8-95f2-d8f3007a8605-131553921-PreviewImage_preview_image_nonvideo_sdr-Time1651765457160.png/592x592bb.webp",
+        description: "",
+        Tracks: "23 tracks",
+        streamUrl: "https://music.apple.com/do/album/un-verano-sin-ti/1622045624"
+    },
+    "bully-deluxe": {
+        title: "BULLY - DELUXE",
+        artist: "Kanye West",
+        artistImg: "https://i.pinimg.com/736x/9d/4a/10/9d4a10d7335d5ac09dcc1a74f7ef1acb.jpg",
+        Year: "2026",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a4/ef/33/a4ef3370-c56d-97bc-efbf-34f3684b0884/712132042055_cover.jpg/592x592bb.webp",
+        description: "Kanye West, born June 8, 1977, in Atlanta and raised in Chicago, is a defining figure in modern music and culture. A rapper, producer, fashion designer, and entrepreneur, he first gained prominence producing for major artists like Jay-Z, most notably contributing to The Blueprint (2001), before stepping into the spotlight with his debut album The College Dropout in 2004.",
+        Tracks: "20 tracks",
+        streamUrl: ""
+    },
+    "the-life-of-pablo": {
+        title: "The Life of Pablo",
+        artist: "Kanye West",
+        artistImg: "https://i.pinimg.com/736x/9d/4a/10/9d4a10d7335d5ac09dcc1a74f7ef1acb.jpg",
+        Year: "2016",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ab/74/4a/ab744ae9-235f-0a2f-9f8a-74ddee3c339e/16UMGIM37046.rgb.jpg/592x592bb.webp",
+        description: "Kanye West, born June 8, 1977, in Atlanta and raised in Chicago, is a defining figure in modern music and culture. A rapper, producer, fashion designer, and entrepreneur, he first gained prominence producing for major artists like Jay-Z, most notably contributing to The Blueprint (2001), before stepping into the spotlight with his debut album The College Dropout in 2004.",
+        Tracks: "20 tracks",
+        streamUrl: ""
+    },
+    "late-registration": {
+        title: "Late Registration",
+        artist: "Kanye West",
+        artistImg: "https://i.pinimg.com/736x/9d/4a/10/9d4a10d7335d5ac09dcc1a74f7ef1acb.jpg",
+        Year: "2005",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/00/68/13/006813b3-9ca1-2e6f-98df-4ef78cd6cb49/06UMGIM20452.rgb.jpg/592x592bf.webp",
+        description: "Kanye West, born June 8, 1977, in Atlanta and raised in Chicago, is a defining figure in modern music and culture. A rapper, producer, fashion designer, and entrepreneur, he first gained prominence producing for major artists like Jay-Z, most notably contributing to The Blueprint (2001), before stepping into the spotlight with his debut album The College Dropout in 2004.",
+        Tracks: "21 tracks",
+        streamUrl: ""
+    },
+    "graduation": {
+        title: "Graduation",
+        artist: "Kanye West",
+        artistImg: "https://i.pinimg.com/736x/9d/4a/10/9d4a10d7335d5ac09dcc1a74f7ef1acb.jpg",
+        Year: "2007",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video122/v4/27/7a/7d/277a7d16-af71-6411-31bb-40ddb5e0861b/Job906cdf5f-ec5f-4124-bdf1-fcd49e211a9d-136664272-PreviewImage_preview_image_nonvideo_sdr-Time1663689458985.png/592x592bb.webp",
+        description: "Kanye West, born June 8, 1977, in Atlanta and raised in Chicago, is a defining figure in modern music and culture. A rapper, producer, fashion designer, and entrepreneur, he first gained prominence producing for major artists like Jay-Z, most notably contributing to The Blueprint (2001), before stepping into the spotlight with his debut album The College Dropout in 2004.",
+        Tracks: "14 tracks",
+        streamUrl: ""
+    },
+    "808s-and-heartbreak": {
+        title: "808s & Heartbreak",
+        artist: "Kanye West",
+        artistImg: "https://i.pinimg.com/736x/9d/4a/10/9d4a10d7335d5ac09dcc1a74f7ef1acb.jpg",
+        Year: "2008",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f3/61/19/f36119b9-4d88-05eb-4306-2ae0e7decf88/08UMGIM26559.rgb.jpg/592x592bb.webp",
+        description: "Kanye West, born June 8, 1977, in Atlanta and raised in Chicago, is a defining figure in modern music and culture. A rapper, producer, fashion designer, and entrepreneur, he first gained prominence producing for major artists like Jay-Z, most notably contributing to The Blueprint (2001), before stepping into the spotlight with his debut album The College Dropout in 2004.",
+        Tracks: "12 tracks",
+        streamUrl: ""
+    },
+    "vultures-1": {
+        title: "VULTURES 1",
+        artist: "Kanye West",
+        artistImg: "https://i.pinimg.com/736x/9d/4a/10/9d4a10d7335d5ac09dcc1a74f7ef1acb.jpg",
+        Year: "2024",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c2/0c/a5/c20ca53d-ae1e-31eb-af1d-faffc0b1b286/354766.jpg/592x592bb.webp",
+        description: "Kanye West, born June 8, 1977, in Atlanta and raised in Chicago, is a defining figure in modern music and culture. A rapper, producer, fashion designer, and entrepreneur, he first gained prominence producing for major artists like Jay-Z, most notably contributing to The Blueprint (2001), before stepping into the spotlight with his debut album The College Dropout in 2004.",
+        Tracks: "16 tracks",
+        streamUrl: ""
+    },
+    "love-sick": {
+        title: "Love Sick",
+        artist: "Don Toliver",
+        artistImg: "https://i.pinimg.com/736x/51/c4/aa/51c4aa14b7738785926933ac4d88cac4.jpg",
+        Year: "2023",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/f3/fc/41/f3fc41a6-f868-8f34-28a8-4cd87e91d079/Job414d49fd-93e2-4d5a-a204-76c53b06d8e0-146337752-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_272899140_1376620732-Time1678421957244.png/592x592bb.webp",
+        description: "",
+        Tracks: "16 tracks",
+        streamUrl: ""
+    },
+    "life-of-a-don": {
+        title: "Life of a DON",
+        artist: "Don Toliver",
+        artistImg: "https://i.pinimg.com/736x/51/c4/aa/51c4aa14b7738785926933ac4d88cac4.jpg",
+        Year: "2021",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/0f/ee/ac/0feeac4a-7b43-49ab-dce6-cfb90cb98557/Jobaad6102f-71d8-49a2-abbe-d2a5a406e7e8-125010937-PreviewImage_preview_image_nonvideo_sdr-Time1634595252596.png/592x592bb.webp",
+        description: "",
+        Tracks: "16 tracks",
+        streamUrl: ""
+    },
+    "heaven-or-hell": {
+        title: "Heaven Or Hell",
+        artist: "Don Toliver",
+        artistImg: "https://i.pinimg.com/736x/51/c4/aa/51c4aa14b7738785926933ac4d88cac4.jpg",
+        Year: "2020",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a5/c2/a5/a5c2a541-9f56-7c98-eb01-3c3198267851/075679823908.jpg/592x592bb.webp",
+        description: "",
+        Tracks: "12 tracks",
+        streamUrl: ""
+    },
+    "nadie-sabe-lo-que-va-a-pasar-manana": {
+        title: "nadie sabe lo que va a pasar mañana",
+        artist: "Bad Bunny",
+        artistImg: "https://i.pinimg.com/736x/87/ff/b5/87ffb57a598143c40553136f0a25dfd4.jpg",
+        Year: "2023",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/a3/87/a1/a387a1e7-ec57-a97b-5161-6a29180fbcdb/Job9319765c-f2fa-4be5-8a9c-2f26ff99627e-157945606-PreviewImage_preview_image_nonvideo_sdr-Time1698718820409.png/592x592bb.webp",
+        description: "Benito Antonio Martínez Ocasio, known professionally as Bad Bunny, is a Puerto Rican rapper, singer, and record producer. Dubbed the King of Latin Trap, he is widely credited with helping Spanish-language rap reach mainstream global popularity and is considered one of the greatest Latino rappers of all time. Music critics have also noted Bad Bunny's role in broadening the international appeal of Latin urban music by incorporating elements of salsa, rock, and other Latin genres into his recordings.",
+        Tracks: "22 tracks",
+        streamUrl: ""
+    },
+    "el-nuevo-sonido": {
+        title: "EL NUEVO SONIDO",
+        artist: "Sinaka",
+        artistImg: "https://i.pinimg.com/736x/de/c4/d6/dec4d6e1d875876f364ebe9f8c6091c0.jpg",
+        Year: "2025",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/da/7c/2b/da7c2b83-b364-17f9-ddd5-98e1e796f974/199538459074.jpg/592x592bb.webp",
+        description: "Matías Ignacio Muñoz Alvarado (born January 15, 2002), known professionally as Sinaka, is a Chilean singer-songwriter and urban music producer recognized for his Y2K aesthetic and style that revives early-2000s reggaeton.",
+        Tracks: "13 tracks",
+        streamUrl: ""
+    },
+    "cosa-nuestra-capitulo-0": {
+        title: "Cosa Nuestra: Capítulo 0",
+        artist: "Rauw Alejandro",
+        artistImg: "https://i.pinimg.com/736x/a9/e2/e8/a9e2e88b87447100de568fb206fc5b87.jpg",
+        Year: "2025",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/2a/0f/9e/2a0f9e86-c60b-7b97-0fd9-2f85d5258890/Jobf4d67c65-75d3-4f7c-abd1-3aaec50df4a2-204275835-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_399276086_2356012462-Time1758903953986.png/592x592bb.webp",
+        description: "Raúl Alejandro Ocasio Ruiz (born January 10, 1993), known professionally as Rauw Alejandro, is a Puerto Rican singer, songwriter, and dancer. Part of the new generation of Puerto Rican urban musicians, he is known for blending reggaeton, Latin R&B, and dance-pop, and has won two Latin Grammy Awards.",
+        Tracks: "14 tracks",
+        streamUrl: ""
+    },
+    "cosa-nuestra": {
+        title: "Cosa Nuestra",
+        artist: "Rauw Alejandro",
+        artistImg: "https://i.pinimg.com/736x/a9/e2/e8/a9e2e88b87447100de568fb206fc5b87.jpg",
+        Year: "2024",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/c4/1c/73/c41c736c-741d-ed8a-ca62-7a279284bad0/Job71781987-daa6-4f26-a988-b17ba6f17e00-180095073-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_351911174_1965594652-Time1732113172855.png/592x592bb.webp",
+        description: "Raúl Alejandro Ocasio Ruiz (born January 10, 1993), known professionally as Rauw Alejandro, is a Puerto Rican singer, songwriter, and dancer. Part of the new generation of Puerto Rican urban musicians, he is known for blending reggaeton, Latin R&B, and dance-pop, and has won two Latin Grammy Awards.",
+        Tracks: "18 tracks",
+        streamUrl: ""
+    },
+    "playa-saturno": {
+        title: "PLAYA SATURNO",
+        artist: "Rauw Alejandro",
+        artistImg: "https://i.pinimg.com/736x/a9/e2/e8/a9e2e88b87447100de568fb206fc5b87.jpg",
+        Year: "2023",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/cc/77/1a/cc771a55-bec3-40a7-d47c-1c2eba55e44e/Job8f5222dd-04f4-4566-a770-100e396c434b-157422467-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_302385518_1586706060-Time1697732802143.png/592x592bb.webp",
+        description: "Raúl Alejandro Ocasio Ruiz (born January 10, 1993), known professionally as Rauw Alejandro, is a Puerto Rican singer, songwriter, and dancer. Part of the new generation of Puerto Rican urban musicians, he is known for blending reggaeton, Latin R&B, and dance-pop, and has won two Latin Grammy Awards.",
+        Tracks: "14 tracks",
+        streamUrl: ""
+    },
+    "saturno": {
+        title: "SATURNO",
+        artist: "Rauw Alejandro",
+        artistImg: "https://i.pinimg.com/736x/a9/e2/e8/a9e2e88b87447100de568fb206fc5b87.jpg",
+        Year: "2022",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/99/0f/ef/990fefcb-db12-0cf0-90f9-44115c095c73/196589764720.jpg/592x592bb.webp",
+        description: "Raúl Alejandro Ocasio Ruiz (born January 10, 1993), known professionally as Rauw Alejandro, is a Puerto Rican singer, songwriter, and dancer. Part of the new generation of Puerto Rican urban musicians, he is known for blending reggaeton, Latin R&B, and dance-pop, and has won two Latin Grammy Awards.",
+        Tracks: "18 tracks",
+        streamUrl: ""
+    },
+    "vice-versa": {
+        title: "VICE VERSA",
+        artist: "Rauw Alejandro",
+        artistImg: "https://i.pinimg.com/736x/a9/e2/e8/a9e2e88b87447100de568fb206fc5b87.jpg",
+        Year: "2021",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/58/13/c3/5813c326-a7fa-f792-77e1-8310d9c80742/886449738724.jpg/592x592bb.webp",
+        description: "Raúl Alejandro Ocasio Ruiz (born January 10, 1993), known professionally as Rauw Alejandro, is a Puerto Rican singer, songwriter, and dancer. Part of the new generation of Puerto Rican urban musicians, he is known for blending reggaeton, Latin R&B, and dance-pop, and has won two Latin Grammy Awards.",
+        Tracks: "14 tracks",
+        streamUrl: ""
+    },
+    "afrodisiaco": {
+        title: "Afrodisíaco",
+        artist: "Rauw Alejandro",
+        artistImg: "https://i.pinimg.com/736x/a9/e2/e8/a9e2e88b87447100de568fb206fc5b87.jpg",
+        Year: "2020",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/44/1b/04/441b0463-3bf4-45b3-43b8-b04e8eaca6d7/886448841388.jpg/592x592bb.webp",
+        description: "Raúl Alejandro Ocasio Ruiz (born January 10, 1993), known professionally as Rauw Alejandro, is a Puerto Rican singer, songwriter, and dancer. Part of the new generation of Puerto Rican urban musicians, he is known for blending reggaeton, Latin R&B, and dance-pop, and has won two Latin Grammy Awards.",
+        Tracks: "16 tracks",
+        streamUrl: ""
+    },
+    "don-kbrn": {
+        title: "DON KBRN",
+        artist: "Eladio Carrion",
+        artistImg: "https://i.pinimg.com/1200x/45/49/16/45491688ae914003f17bc360b76008d3.jpg",
+        Year: "2025",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/85/16/9685167b-62a2-ef69-a139-72ae0b9b5d43/dj.uluxnuza.jpg/592x592bb.webp",
+        description: "Eladio Carrión Morales[1] (born November 14, 1994) is an American rapper and songwriter of Latin trap and reggaeton. In 2023, he won the Latin Grammy for Best Rap/Hip Hop Song for Me Gustas Natural.",
+        Tracks: "22 tracks",
+        streamUrl: ""
+    },
+    "sol-maria": {
+        title: "Sol María",
+        artist: "Eladio Carrion",
+        artistImg: "https://i.pinimg.com/1200x/45/49/16/45491688ae914003f17bc360b76008d3.jpg",
+        Year: "2024",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/bf/84/40/bf84403c-6978-f1ae-201f-7c20139b54e7/Jobb8ea7de4-c65d-470e-a1f0-7c726256fbd3-161746551-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_312690806_1664643024-Time1705821380470.png/592x592bb.webp",
+        description: "Eladio Carrión Morales[1] (born November 14, 1994) is an American rapper and songwriter of Latin trap and reggaeton. In 2023, he won the Latin Grammy for Best Rap/Hip Hop Song for Me Gustas Natural.",
+        Tracks: "17 tracks",
+        streamUrl: ""
+    },
+    "3men2-kbrn": {
+        title: "3MEN2 KBRN",
+        artist: "Eladio Carrion",
+        artistImg: "https://i.pinimg.com/1200x/45/49/16/45491688ae914003f17bc360b76008d3.jpg",
+        Year: "2023",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/89/93/39/89933969-4314-7dd2-c598-54f957401fa9/Job5f4a523f-3b7d-45f1-9b3f-55bd735c8326-146747720-PreviewImage_Preview_Image_Intermediate_nonvideo_273697798_1382940895-Time1679075281294.png/592x592bb.webp",
+        description: "Eladio Carrión Morales[1] (born November 14, 1994) is an American rapper and songwriter of Latin trap and reggaeton. In 2023, he won the Latin Grammy for Best Rap/Hip Hop Song for Me Gustas Natural.",
+        Tracks: "18 tracks",
+        streamUrl: ""
+    },
+    "birds-in-the-trap-sing-mcknight": {
+        title: "Birds In The Trap Sing McKnight",
+        artist: "Travis Scott",
+        artistImg: "https://i.pinimg.com/1200x/c8/06/ec/c806ecc752f724191688ce0a0c74390d.jpg",
+        Year: "2016",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/50/f7/a3/50f7a39d-3bd5-28e9-0264-532f08b5b810/886446074726.jpg/592x592bb.webp",
+        description: "Jacques Bermon Webster II, known professionally as Travis Scott, is an American rapper, singer-songwriter, and record producer. Scott has had five number-one hits on the U.S. Billboard Hot 100 chart, along with a total of over one hundred charting songs. In addition to ten Grammy Award nominations, he has won a Latin Grammy Award, Billboard Music Award, MTV Video Music Award, and several BET Hip Hop Awards. Scott is known for his dynamic live performances, eclectic musical style and fashion, while taking influences from artists including Kanye West and Kid Cudi.",
+        Tracks: "14 tracks",
+        streamUrl: ""
+    },
+    "seis": {
+        title: "SEIS",
+        artist: "Mon Laferte",
+        artistImg: "",
+        Year: "2021",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/8a/e3/14/8ae314ab-2416-9fa6-3590-d32d07fafa85/Job5d46e802-cc5c-4666-8a52-bf0437998e43-110937107-PreviewImage_PreviewImageIntermediate_preview_image_nonvideo_vfcs119781599-Time1617916727334.png/592x592bb.webp",
+        description: "Norma Monserrat Bustamante Laferte, known professionally as Mon Laferte, is a Chilean-Mexican singer-songwriter and visual artist. Celebrated for her powerful vocal range and theatrical songwriting blending indie rock, bolero, pop, and Latin alternative music, she has won multiple Latin Grammy Awards.",
+        Tracks: "14 tracks",
+        streamUrl: ""
+    },
+    "lux": {
+        title: "LUX",
+        artist: "Rosalía",
+        artistImg: "https://i.pinimg.com/736x/ed/09/79/ed097951b6b9765730af46dfdbd32c53.jpg",
+        Year: "2025",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/56/aa/b3/56aab351-4067-0344-6394-8e0918d10608/Job9ec0c9d0-4c2e-4b56-aeb4-609abcaf2253-207743633-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_405932372_2409212547-Time1762203291789.png/592x592bb.webp",
+        description: "Rosalía Vila Tobella (born September 25, 1992), known mononymously as Rosalía, is a Spanish singer, songwriter, and producer from Catalonia. Acclaimed for her genre-bending fusion of flamenco with pop, urban, and experimental music, she has won multiple Grammy and Latin Grammy Awards.",
+        Tracks: "15 tracks",
+        streamUrl: ""
+    },
+    "planet-her": {
+        title: "Planet Her",
+        artist: "Doja Cat",
+        artistImg: "https://i.pinimg.com/736x/69/11/ff/6911ff2a333f0982be9c535af444606b.jpg",
+        Year: "2021",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/8e/3c/0b/8e3c0b1e-9d8d-a2b0-de9b-0d8b1829165e/Jobd5e8c98e-4dc8-4578-9f27-21097ebaa991-156966599-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_301258582_1578486645-Time1696965856367.png/592x592bb.webp",
+        description: "Amala Ratna Zandile Dlamini (born October 21, 1995), known professionally as Doja Cat, is an American rapper, singer, songwriter, and record producer from Los Angeles. Known for her versatility across pop, hip-hop, and R&B, she has earned a Grammy Award and multiple Billboard Hot 100 number-one hits.",
+        Tracks: "14 tracks",
+        streamUrl: ""
+    },
+    "we-dont-trust-you": {
+        title: "WE DON'T TRUST YOU",
+        artist: "Metro Boomin",
+        artistImg: "https://i.pinimg.com/1200x/73/b7/34/73b7347efc61a9dc72d423388df63e8a.jpg",
+        Year: "2024",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4e/9f/7b/4e9f7b71-28ad-a8dc-9b34-da532feb82f6/196871937382.jpg/592x592bb.webp",
+        description: "Leland Tyler Wayne, known professionally as Metro Boomin, is an American record producer and songwriter. Widely regarded as one of the most influential producers in modern trap and hip-hop, he has crafted hit albums and singles for Future, 21 Savage, Travis Scott, and The Weeknd.",
+        Tracks: "17 tracks",
+        streamUrl: ""
+    },
+    "we-still-dont-trust-you": {
+        title: "WE STILL DON'T TRUST YOU",
+        artist: "Metro Boomin",
+        artistImg: "https://i.pinimg.com/1200x/73/b7/34/73b7347efc61a9dc72d423388df63e8a.jpg",
+        Year: "2024",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/55/f3/4855f346-fd74-fe8c-d75d-890b52213884/196871990844.jpg/592x592bb.webp",
+        description: "Leland Tyler Wayne, known professionally as Metro Boomin, is an American record producer and songwriter. Widely regarded as one of the most influential producers in modern trap and hip-hop, he has crafted hit albums and singles for Future, 21 Savage, Travis Scott, and The Weeknd.",
+        Tracks: "25 tracks",
+        streamUrl: ""
+    },
+    "not-all-heroes-wear-capes": {
+        title: "NOT ALL HEROES WEAR CAPES",
+        artist: "Metro Boomin",
+        artistImg: "https://i.pinimg.com/1200x/73/b7/34/73b7347efc61a9dc72d423388df63e8a.jpg",
+        Year: "2018",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0a/ba/f7/0abaf78a-42ac-aaa5-a1d8-2b2890a16f97/18UMGIM75545.rgb.jpg/592x592bb.webp",
+        description: "Leland Tyler Wayne, known professionally as Metro Boomin, is an American record producer and songwriter. Widely regarded as one of the most influential producers in modern trap and hip-hop, he has crafted hit albums and singles for Future, 21 Savage, Travis Scott, and The Weeknd.",
+        Tracks: "13 tracks",
+        streamUrl: ""
+    },
+    "le-clique-vida-rockstar": {
+        title: "Le Clique: Vida Rockstar",
+        artist: "Jhayco",
+        artistImg: "https://i.pinimg.com/736x/ec/b7/12/ecb7121e83f7c30886f6cdd195eedcfd.jpg",
+        Year: "2024",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/71/52/c2/7152c2be-c671-0e16-9afd-79a26669ea87/Job43dec4f7-8fe0-45f5-b1e9-76dc2625cd89-173362366-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_337953301_1857361895-Time1723157979535.png/592x592bb.webp",
+        description: "Jesús Nieves Cortés, mejor conocido como Jhay Cortez o JHAYCO, es un cantante, compositor y productor puertorriqueño, actualmente firmado por House Of Haze y N&E Entertainment en unión con Universal Music Latino.",
+        Tracks: "29 tracks",
+        streamUrl: ""
+    },
+    "famouz-reloaded": {
+        title: "Famouz Reloaded",
+        artist: "Jhayco",
+        artistImg: "https://i.pinimg.com/736x/ec/b7/12/ecb7121e83f7c30886f6cdd195eedcfd.jpg",
+        Year: "2020",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b5/d0/46/b5d046cd-aea0-723f-1556-feb241301860/20UMGIM00589.rgb.jpg/592x592bb.webp",
+        description: "Jesús Nieves Cortés, mejor conocido como Jhay Cortez o JHAYCO, es un cantante, compositor y productor puertorriqueño, actualmente firmado por House Of Haze y N&E Entertainment en unión con Universal Music Latino.",
+        Tracks: "18 tracks",
+        streamUrl: ""
+    },
+    "roy": {
+        title: "ROY",
+        artist: "NSQK",
+        artistImg: "https://i.pinimg.com/736x/62/d8/b3/62d8b3c9e24bff60ab48046da8586851.jpg",
+        Year: "2022",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/49/b6/08/49b60819-8c38-57e3-3042-a7acf8f0da2a/190296021039_Cover.jpg/592x592bb.webp",
+        description: "Nsqk (Rodrigo Torres de la Garza) is a Mexican rapper, singer‑songwriter, and producer born on 27 April 1998 in Monterrey, known for blending pop urbano, R&B, reggaeton, hip hop, and EDM.",
+        Tracks: "12 tracks",
+        streamUrl: ""
+    },
+    "braille": {
+        title: "Braille",
+        artist: "NSQK",
+        artistImg: "https://i.pinimg.com/736x/62/d8/b3/62d8b3c9e24bff60ab48046da8586851.jpg",
+        Year: "2021",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/48/3c/90483c55-538d-5ff0-3a6e-59af668aa1d5/190296538568_Cover.jpg/592x592bb.webp",
+        description: "Nsqk (Rodrigo Torres de la Garza) is a Mexican rapper, singer‑songwriter, and producer born on 27 April 1998 in Monterrey, known for blending pop urbano, R&B, reggaeton, hip hop, and EDM.",
+        Tracks: "7 tracks",
+        streamUrl: ""
+    },
+    "botanica-ep": {
+        title: "Botánica - EP",
+        artist: "NSQK",
+        artistImg: "https://i.pinimg.com/736x/62/d8/b3/62d8b3c9e24bff60ab48046da8586851.jpg",
+        Year: "2020",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/da/dc/f3/dadcf3ea-2d72-1bc9-d73c-fd68a7bacee7/artwork.jpg/592x592bb.webp",
+        description: "Nsqk (Rodrigo Torres de la Garza) is a Mexican rapper, singer‑songwriter, and producer born on 27 April 1998 in Monterrey, known for blending pop urbano, R&B, reggaeton, hip hop, and EDM.",
+        Tracks: "5 tracks",
+        streamUrl: ""
+    },
+    "llnm2": {
+        title: "LLNM2",
+        artist: "Anuel AA",
+        artistImg: "https://i.pinimg.com/736x/0c/30/39/0c3039bd7f0c5218cc5f6f2d22150fcf.jpg",
+        Year: "2022",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1d/2e/11/1d2e11eb-8ce0-55b5-4fdc-40d1a100b295/197187477456.jpg/592x592bb.webp",
+        description: "Anuel AA is a Puerto Rican rapper and singer known as a pioneer of Latin trap. His breakthrough album Real Hasta la Muerte was released in 2018 after his imprisonment and achieved major commercial success. He later released Emmanuel and collaborated on hits including “China.” He won the 2019 Billboard Latin Music Award for New Artist of the Year and has faced legal troubles and public feuds.",
+        Tracks: "33 tracks",
+        streamUrl: ""
+    },
+    "emmanuel": {
+        title: "Emmanuel",
+        artist: "Anuel AA",
+        artistImg: "https://i.pinimg.com/736x/0c/30/39/0c3039bd7f0c5218cc5f6f2d22150fcf.jpg",
+        Year: "2020",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/50/95/c7/5095c702-2159-c3ac-be67-9a1c16cc0ed9/195081694399.jpg/592x592bb.webp",
+        description: "Anuel AA is a Puerto Rican rapper and singer known as a pioneer of Latin trap. His breakthrough album Real Hasta la Muerte was released in 2018 after his imprisonment and achieved major commercial success. He later released Emmanuel and collaborated on hits including “China.” He won the 2019 Billboard Latin Music Award for New Artist of the Year and has faced legal troubles and public feuds.",
+        Tracks: "22 tracks",
+        streamUrl: ""
+    },
+    "gnx": {
+        title: "GNX",
+        artist: "Kendrick Lamar",
+        artistImg: "https://i.pinimg.com/736x/53/fa/1a/53fa1a3f5b48ee3789f3587b24595b20.jpg",
+        Year: "2024",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/c2/cc/50c2cc95-3658-9417-0d4b-831abde44ba1/24UM1IM28978.rgb.jpg/592x592bb.webp",
+        description: "Kendrick Lamar Duckworth is an American rapper and songwriter. Rooted in West Coast hip-hop, his music features conscious, introspective lyrics, with political criticism and social commentary concerning African-American culture. Music journalists have listed Lamar among the greatest rappers of all time. In 2018, he became the first musician outside of the classical and jazz genres to receive the Pulitzer Prize for Music.",
+        Tracks: "12 tracks",
+        streamUrl: ""
+    },
+    "damn": {
+        title: "DAMN.",
+        artist: "Kendrick Lamar",
+        artistImg: "https://i.pinimg.com/736x/53/fa/1a/53fa1a3f5b48ee3789f3587b24595b20.jpg",
+        Year: "2017",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/86/c9/bb/86c9bb30-fe3d-442e-33c1-c106c4d23705/17UMGIM88776.rgb.jpg/592x592bb.webp",
+        description: "Kendrick Lamar Duckworth is an American rapper and songwriter. Rooted in West Coast hip-hop, his music features conscious, introspective lyrics, with political criticism and social commentary concerning African-American culture. Music journalists have listed Lamar among the greatest rappers of all time. In 2018, he became the first musician outside of the classical and jazz genres to receive the Pulitzer Prize for Music.",
+        Tracks: "14 tracks",
+        streamUrl: ""
+    },
+    "section-80": {
+        title: "Section.80",
+        artist: "Kendrick Lamar",
+        artistImg: "https://i.pinimg.com/736x/53/fa/1a/53fa1a3f5b48ee3789f3587b24595b20.jpg",
+        Year: "2011",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d7/d3/37/d7d33750-6d28-6e73-4913-7139ebd80906/888915968772_cover.jpg/592x592bb.webp",
+        description: "Kendrick Lamar Duckworth is an American rapper and songwriter. Rooted in West Coast hip-hop, his music features conscious, introspective lyrics, with political criticism and social commentary concerning African-American culture. Music journalists have listed Lamar among the greatest rappers of all time. In 2018, he became the first musician outside of the classical and jazz genres to receive the Pulitzer Prize for Music.",
+        Tracks: "15 tracks",
+        streamUrl: ""
+    },
+    "habibti-fomo": {
+        title: "HABIBTI (FOMO)",
+        artist: "Drake",
+        artistImg: "https://i.pinimg.com/1200x/5b/34/5b/5b345b2449b39a47264a1a20ac55c8ff.jpg",
+        Year: "2026",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/45/62/bb4562a3-45a2-539c-b557-a18ea060a476/26UMGIM63616.rgb.jpg/592x592bb.webp",
+        description: "Aubrey Drake Graham (born October 24, 1986), known mononymously as Drake, is a Canadian rapper, singer, songwriter, and entrepreneur. Rising to fame after the teen drama Degrassi: The Next Generation, he became one of the best-selling artists in history with a record-tying run of Billboard 200 number-one albums and Hot 100 hits.",
+        Tracks: "15 tracks",
+        streamUrl: ""
+    },
+    "iceman": {
+        title: "ICEMAN",
+        artist: "Drake",
+        artistImg: "https://i.pinimg.com/1200x/5b/34/5b/5b345b2449b39a47264a1a20ac55c8ff.jpg",
+        Year: "2026",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b9/06/35b90629-a873-14f8-4789-ffc324960038/26UMGIM63614.rgb.jpg/592x592bb.webp",
+        description: "Aubrey Drake Graham (born October 24, 1986), known mononymously as Drake, is a Canadian rapper, singer, songwriter, and entrepreneur. Rising to fame after the teen drama Degrassi: The Next Generation, he became one of the best-selling artists in history with a record-tying run of Billboard 200 number-one albums and Hot 100 hits.",
+        Tracks: "18 tracks",
+        streamUrl: ""
+    },
+    "dark-lane-demo-tapes": {
+        title: "Dark Lane Demo Tapes",
+        artist: "Drake",
+        artistImg: "https://i.pinimg.com/1200x/5b/34/5b/5b345b2449b39a47264a1a20ac55c8ff.jpg",
+        Year: "2020",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/b1/7e/08/b17e0871-be2c-10a3-5d76-9bc06ebed29d/Job96fb075f-1573-4d96-b5fe-12fef7905f56-108298015-PreviewImage_PreviewImageIntermediate_preview_image_nonvideo-Time1608348884364.png/592x592bb.webp",
+        description: "Aubrey Drake Graham (born October 24, 1986), known mononymously as Drake, is a Canadian rapper, singer, songwriter, and entrepreneur. Rising to fame after the teen drama Degrassi: The Next Generation, he became one of the best-selling artists in history with a record-tying run of Billboard 200 number-one albums and Hot 100 hits.",
+        Tracks: "14 tracks",
+        streamUrl: ""
+    },
+    "scorpion": {
+        title: "Scorpion",
+        artist: "Drake",
+        artistImg: "https://i.pinimg.com/1200x/5b/34/5b/5b345b2449b39a47264a1a20ac55c8ff.jpg",
+        Year: "2018",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1f/37/43/1f374304-2e04-2be3-53ea-41dd6f0b6fb8/00602567892410.rgb.jpg/592x592bb.webp",
+        description: "Aubrey Drake Graham (born October 24, 1986), known mononymously as Drake, is a Canadian rapper, singer, songwriter, and entrepreneur. Rising to fame after the teen drama Degrassi: The Next Generation, he became one of the best-selling artists in history with a record-tying run of Billboard 200 number-one albums and Hot 100 hits.",
+        Tracks: "25 tracks",
+        streamUrl: ""
+    },
+    "primera-musa": {
+        title: "PRIMERA MUSA",
+        artist: "Omar Courtz",
+        artistImg: "https://i.pinimg.com/736x/c2/92/f7/c292f70343528ade3f2147879b5afa05.jpg",
+        Year: "2024",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/9e/a7/f2/9ea7f293-83a2-5c2f-b6a9-4abf9339ce66/Job71e126c4-34d4-45f7-bacf-dcc6fb811f8f-173522201-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_338253093_1859700723-Time1723446694789.png/592x592bb.webp",
+        description: "",
+        Tracks: "17 tracks",
+        streamUrl: ""
+    },
+    "el-ultimo-baile-deluxe": {
+        title: "EL ÚLTIMO BAILE (DELUXE)",
+        artist: "Trueno",
+        artistImg: "https://i.pinimg.com/736x/2a/bf/ec/2abfec96c8f36b855227979be66baded.jpg",
+        Year: "2025",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f6/5e/da/f65eda18-0b1b-1905-04fe-d85ca8df0926/196873151014.jpg/592x592bb.webp",
+        description: "",
+        Tracks: "20 tracks",
+        streamUrl: ""
+    },
+    "bien-o-mal": {
+        title: "BIEN O MAL",
+        artist: "Trueno",
+        artistImg: "https://i.pinimg.com/736x/2a/bf/ec/2abfec96c8f36b855227979be66baded.jpg",
+        Year: "2022",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/84/91/51849141-960a-9f89-66cd-e2dc4988a69f/196626936974.jpg/592x592bb.webp",
+        description: "",
+        Tracks: "13 tracks",
+        streamUrl: ""
+    },
+    "atrevido": {
+        title: "Atrevido",
+        artist: "Trueno",
+        artistImg: "https://i.pinimg.com/736x/2a/bf/ec/2abfec96c8f36b855227979be66baded.jpg",
+        Year: "2020",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/fc/85/86/fc8586c8-bc00-130f-6f75-818797148ce2/195497279401.jpg/592x592bb.webp",
+        description: "",
+        Tracks: "10 tracks",
+        streamUrl: ""
+    },
+    "los-angelitos": {
+        title: "LOS ANGELITOS",
+        artist: "Saiko",
+        artistImg: "https://i.pinimg.com/736x/0d/2b/d9/0d2bd95dbeea3a4dcead31307ea3b826.jpg",
+        Year: "2026",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/d0/f5/fcd0f5fc-040f-6f57-5a20-3c82b49d4d72/196874513590.jpg/592x592bb.webp",
+        description: "Miguel Cantos Gómez (born May 25, 2002), known professionally as Saiko, is a Spanish singer and songwriter from Granada specializing in reggaeton, pop, and Latin trap.",
+        Tracks: "13 tracks",
+        streamUrl: ""
+    },
+    "natsukashii-yoru": {
+        title: "NATSUKASHII YORU",
+        artist: "Saiko",
+        artistImg: "https://i.pinimg.com/736x/0d/2b/d9/0d2bd95dbeea3a4dcead31307ea3b826.jpg",
+        Year: "2025",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/08/7f/42/087f42a6-c5f4-692b-15f5-de6b59163c9a/Job763d55a1-13c7-4e43-a62b-a189588b40da-195146247-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_382388385_2211569408-Time1750267291199.png/592x592bb.webp",
+        description: "Miguel Cantos Gómez (born May 25, 2002), known professionally as Saiko, is a Spanish singer and songwriter from Granada specializing in reggaeton, pop, and Latin trap.",
+        Tracks: "13 tracks",
+        streamUrl: ""
+    },
+    "sakura": {
+        title: "SAKURA",
+        artist: "Saiko",
+        artistImg: "https://i.pinimg.com/736x/0d/2b/d9/0d2bd95dbeea3a4dcead31307ea3b826.jpg",
+        Year: "2024",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/0b/11/33/0b1133c8-78a4-0ac6-4a3f-89a84cfc8f62/Job702bc83a-e2d0-4d43-bf53-4e68c613e269-166786168-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_324293669_1749176919-Time1713910030913.png/592x592bb.webp",
+        description: "Miguel Cantos Gómez (born May 25, 2002), known professionally as Saiko, is a Spanish singer and songwriter from Granada specializing in reggaeton, pop, and Latin trap.",
+        Tracks: "16 tracks",
+        streamUrl: ""
+    },
+    "dawn-fm": {
+        title: "Dawn FM",
+        artist: "The Weeknd",
+        artistImg: "https://i.pinimg.com/1200x/2b/b8/f3/2bb8f3750077d472cfa1466b7f6ed7a4.jpg",
+        Year: "2022",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/bd/47/c8/bd47c8df-88aa-e56b-da25-f3eca7eb9e7f/Jobd24bacb4-0d6b-4de7-bea7-737e0c071112-131636306-PreviewImage_preview_image_nonvideo_sdr-Time1652031518583.png/592x592bb.webp",
+        description: "Abel Makkonen Tesfaye, known professionally as The Weeknd, is a Canadian singer, songwriter, and record producer. Known for his distinctive falsetto and dark, synth-driven R&B and pop sound, he rose to prominence with his 2011 mixtapes and became one of the world's best-selling music artists with chart-topping albums such as Beauty Behind the Madness, Starboy, and After Hours.",
+        Tracks: "16 tracks",
+        streamUrl: ""
+    },
+    "starboy": {
+        title: "Starboy",
+        artist: "The Weeknd",
+        artistImg: "https://i.pinimg.com/1200x/2b/b8/f3/2bb8f3750077d472cfa1466b7f6ed7a4.jpg",
+        Year: "2016",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e2/61/f8/e261f8c1-73db-9a7a-c89e-1068f19970e0/16UMGIM67863.rgb.jpg/592x592bb.webp",
+        description: "Abel Makkonen Tesfaye, known professionally as The Weeknd, is a Canadian singer, songwriter, and record producer. Known for his distinctive falsetto and dark, synth-driven R&B and pop sound, he rose to prominence with his 2011 mixtapes and became one of the world's best-selling music artists with chart-topping albums such as Beauty Behind the Madness, Starboy, and After Hours.",
+        Tracks: "18 tracks",
+        streamUrl: ""
     }
 };
 

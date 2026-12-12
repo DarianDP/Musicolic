@@ -5,10 +5,12 @@ const currenID = send.get("id");
 const artistAlbums = albumsdata[currenID]; //toma el valor del array de los albumes
 
 if (artistAlbums){
-    const artistAlbumes = Object.entries(albumsdata).filter(
-    ([id,album]) => album.artist == artistAlbums.artist
-)//toma los valores del array y los filtra
+    const artistAlbumes = Object.entries(albumsdata)
+    .filter(([id,album]) => album.artist == artistAlbums.artist)
+    //toma los valores del array y los filtra
 //solo tomando el valor de artist como valor a filtrar,que es lo unico que conecta la informacion de los albumes
+    .sort((a,b) => Number(b[1].Year) - Number(a[1].Year))
+    //el sistema funciona con una comparacion con el valor de los anos,si la resta de los anos es negativa entonces a va antes que b
 
 
 const containerAlbums = document.getElementById("actual-container");//toma el container vacio del html

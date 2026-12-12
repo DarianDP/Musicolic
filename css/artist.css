@@ -26,7 +26,7 @@
 
 .discography{
     margin-left: 150px;
-    margin-top: 50px;
+    margin-top: 30px;
 }
 
 .discography h2{
@@ -51,7 +51,9 @@
 }
 
 #img-holder{
+   
     margin: 0px;
+     margin-top: 20px;
     height: 140px;
     width: 140px;
 }
@@ -73,8 +75,10 @@ margin-left: 20px;
     padding-right: 5px;      
 }
 
-.actual-container{
+#actual-container{
+    border-radius: 10px;
    display: grid;
    grid-template-columns: repeat(4,1fr); /* para que se divida en 4 columnas */
     margin-top: 20px;
+    margin-bottom: 30px;
 }
