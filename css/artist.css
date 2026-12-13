@@ -82,3 +82,71 @@ margin-left: 20px;
     margin-top: 20px;
     margin-bottom: 30px;
 }
+
+.right-button{
+    background-color: rgb(37, 36, 36);
+    cursor: pointer;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-bottom-style:groove;
+    border-bottom-color: rgba(128, 128, 128, 0.062);
+    border-radius: 5px;
+    display: block;
+    height: 50px;
+    width: 400px;
+}
+
+.right-button h3{
+    color: white;
+}
+
+.colum-buttons{
+    position: absolute;
+    left: 950px;
+    top: 660px;
+}
+
+.right-button:hover{
+    background-color: rgba(128, 128, 128, 0.242);
+
+}
+
+.personal{
+    background-color: rgb(37, 36, 36);
+    width: 380px;
+    padding: 10px;
+    padding-left: 15px;
+    border-radius: 5px;
+    border-bottom-color: rgba(128, 128, 128, 0.073);
+    border-bottom-style:groove ;
+    
+}
+
+.personal h3{
+    color: white;
+    margin: 0px;
+    margin-bottom: 5px;
+     
+}
+
+.personal p{
+    margin: 0px;
+    margin-bottom: 5px;
+}
+
+.infromation-artist h2{
+    margin-bottom: 10px;
+}
+
+.infromation-artist{
+    position: absolute;
+    left: 950px;
+    top: 820px;
+    
+}
+
+#artist-link {
+margin: 0px;
+padding: 0px;
+}

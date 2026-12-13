@@ -3,6 +3,7 @@ const currenID = send.get("id");
 //toma el valor de id del buscador
 
 const artistAlbums = albumsdata[currenID]; //toma el valor del array de los albumes
+const information = artistData[currenID];//toma el valor del array de artistas
 
 if (artistAlbums){
     const artistAlbumes = Object.entries(albumsdata)
@@ -30,4 +31,8 @@ containerAlbums.innerHTML = artistAlbumes.map(([id,album]) => `
 
 `
 ).join("");
+}
+
+if(information){
+  
 }
