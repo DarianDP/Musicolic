@@ -1,6 +1,6 @@
 const send = new URLSearchParams(window.location.search);
-const currenID = send.get("id");
-//toma el valor de id del buscador
+const currenID = send.get("id");//toma el valor de id del buscador
+const buttonBio = document.getElementById("read-more"); //boton readmore
 
 const artistAlbums = albumsdata[currenID]; //toma el valor del array de los albumes
 const information = artistData[currenID];//toma el valor del array de artistas
@@ -30,15 +30,50 @@ containerAlbums.innerHTML = artistAlbumes.map(([id,album]) => `
   </a>
 
 `
-).join("");
+).join(""); //inserta esa nueva estructura html dependiendo de los albumes y el id
 }
 
 
 
-if(artistAlbums){
+if(artistAlbums){ //pone la informacion extra de los artistas
+                  //toma el id del artista y rellena la informacion
   document.getElementById("artist-link").href = artistAlbums.artistUrl;
   document.getElementById("born").textContent = artistAlbums.born;
   document.getElementById("origin").textContent = artistAlbums.origin;
   document.getElementById("socials").href = artistAlbums.socials;
   document.getElementById("socials").textContent = artistAlbums.socials;
 }
+
+//esta seccion es sobre el container de la descripcion
+ const readMoreContainer = document.querySelector(".read-more-container");
+ const quitarButon = document.getElementById("eki");
+ const blurEffect = document.getElementById("shadow-background"); //blur effect
+
+buttonBio.addEventListener("click",(Event) =>{//cuando read more is clicked aparece el bio container
+ Event.stopPropagation(); //evita que la informacion llegue a document y permite que funcione la verificacion de abajo
+  blurEffect.style.display = "flex";
+ readMoreContainer.style.display = "flex"
+
+  if(artistAlbums){//cuando se cumple el id llama el nombre y la descripcion
+    document.getElementById("name-artist").textContent = artistAlbums.artist;
+    document.getElementById("readmore-description").textContent = artistAlbums.description;
+  }
+})
+
+quitarButon.addEventListener("click",() =>{
+  blurEffect.style.display = "none"
+    readMoreContainer.style.display = "none"
+    
+})  //toma el x boton y si es clickeado desaparece el Bio container
+
+  
+document.addEventListener("click",(Event) =>{ //verificacion,si es clickeado afuera del container desaparece
+      const topao =
+      readMoreContainer.contains(Event.target)
+      ;
+
+      if(!topao){
+        readMoreContainer.style.display = "none"
+        blurEffect.style.display = "none"
+      }
+ })

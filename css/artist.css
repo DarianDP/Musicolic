@@ -181,7 +181,13 @@ padding: 0px;
 }
 
 #artist-read-more{
-    align-content: center;
+    display: flex;
+    /* justify-content: center; */
+    justify-content:space-between ;
+   
+
+    /* align-content: center; */
+    align-items: center;
     text-align: center;
     z-index: 1000;
     position: absolute;
@@ -197,3 +203,48 @@ padding: 0px;
     color: white;
 }
 
+#readmore-description{
+    color: white;
+    padding-left: 15px;
+    width: 570px;
+    overflow-wrap:break-word;
+}
+
+#description-read-more{
+    height: auto;
+    white-space: pre-line;
+}
+
+#eki{
+    border: none;
+    background-color: transparent;
+    color: white;
+    font-size: 18px;
+    margin: 15px;
+    height: fit-content;
+    border-radius: 5px;
+    cursor: pointer;
+    
+    
+}
+
+#eki:hover{
+    background-color: rgba(128, 128, 128, 0.192);
+}
+
+.read-more-container{
+z-index: 1000;
+}
+
+#shadow-background{
+    
+    top: 0px;
+    left: 0px;
+    position: fixed;
+     width: 100vw;
+    height: 100vh;   
+    background-color: rgba(0, 0, 0, 0.65);
+     backdrop-filter: blur(2px);            
+    -webkit-backdrop-filter: blur(6px);  
+    z-index: 999;
+}
