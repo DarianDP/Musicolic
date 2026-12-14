@@ -33,6 +33,12 @@ containerAlbums.innerHTML = artistAlbumes.map(([id,album]) => `
 ).join("");
 }
 
-if(information){
-  
+
+
+if(artistAlbums){
+  document.getElementById("artist-link").href = artistAlbums.artistUrl;
+  document.getElementById("born").textContent = artistAlbums.born;
+  document.getElementById("origin").textContent = artistAlbums.origin;
+  document.getElementById("socials").href = artistAlbums.socials;
+  document.getElementById("socials").textContent = artistAlbums.socials;
 }

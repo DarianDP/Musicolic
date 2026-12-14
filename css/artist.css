@@ -1,11 +1,11 @@
 #tracks-cantidad2{
     width: 350px;
-    height: 200px;
+    height: 70px;
     line-height: 20px;
+    margin-bottom: 2px;
    
-    display: -webkit-box;
-    -webkit-line-clamp: 10;   /* 200px height ÷ 20px line-height = 10 lines */
-    -webkit-box-orient: vertical;
+   -webkit-mask-image: linear-gradient(to bottom, black 45%, transparent 100%);
+    mask-image: linear-gradient(to bottom, black 45%, transparent 100%);
     overflow: hidden;
 }
 
@@ -150,3 +150,50 @@ margin-left: 20px;
 margin: 0px;
 padding: 0px;
 }
+
+#separation{
+    margin-bottom: 20px;
+}
+
+#read-more{
+    padding: 0px;
+    margin: 0px;
+    color: white;
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+#read-more:hover{
+    color: yellow;
+}
+
+.readmore{
+    position: absolute;
+    top: 250px;
+   z-index: 999;
+    left: 470px;
+    /* background-color: rgb(37, 36, 36); */
+    background-color: rgb(0, 0, 0);
+    height: 200px;
+    width: 600px;
+    border-radius: 5px;
+}
+
+#artist-read-more{
+    align-content: center;
+    text-align: center;
+    z-index: 1000;
+    position: absolute;
+    top: 200px;
+     height: 50px;
+    /* background-color: rgb(37, 36, 36); */
+    background-color: rgb(0, 0, 0);
+    border-bottom: 1px solid gray;
+    
+}
+
+#name-artist{
+    color: white;
+}
+
