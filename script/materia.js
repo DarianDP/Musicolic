@@ -10,7 +10,7 @@ const albumsdata = {
         streamUrl: "https://music.apple.com/do/album/corsa/1895766650",
         born: "November 14, 1994",
         origin: "Kansas City, Kansas, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/eladio-carrión/1024801206"
     },
     "atp": {
@@ -24,7 +24,7 @@ const albumsdata = {
         streamUrl: "",
         born: "April 27, 1998",
         origin: "Monterrey, Mexico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/nsqk/1480741185"
     },
     "utopia": {
@@ -38,7 +38,7 @@ const albumsdata = {
         streamUrl: "https://music.apple.com/do/album/utopia/1699712635",
         born: "April 30, 1991",
         origin: "Houston, Texas, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/travis-scott/549236696"
     },
     "data": {
@@ -52,7 +52,7 @@ const albumsdata = {
         streamUrl: "https://music.apple.com/do/album/data/1709197767",
         born: "August 9, 1989",
         origin: "San Juan, Puerto Rico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/tainy/193167653"
     },
     "mr-morale": {
@@ -80,7 +80,7 @@ const albumsdata = {
         streamUrl: "",
         born: "December 13, 1989",
         origin: "West Reading, Pennsylvania, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/taylor-swift/159260351"
     },
     "debi-tirar-mas-fotos": {
@@ -94,7 +94,7 @@ const albumsdata = {
         streamUrl: "",
         born: "March 10, 1994",
         origin: "Vega Baja, Puerto Rico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/bad-bunny/1126808565"
     },
     "mosca": {
@@ -108,7 +108,7 @@ const albumsdata = {
         streamUrl: "https://music.apple.com/do/album/mosca/6813620396",
         born: "April 27, 1998",
         origin: "Monterrey, Mexico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/nsqk/1480741185"
     },
     "to-pimp-a-butterfly": {
@@ -136,7 +136,7 @@ const albumsdata = {
         streamUrl: "https://music.apple.com/do/album/omakase/6771082594",
         born: "July 25, 1995",
         origin: "San Juan, Puerto Rico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/%C3%A1lvaro-d%C3%ADaz/7044841"
     },
     "las-leyendas-nunca-mueren": {
@@ -150,7 +150,7 @@ const albumsdata = {
         streamUrl: "",
         born: "November 26, 1992",
         origin: "Carolina, Puerto Rico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/anuel-aa/996166916"
     },
     "yhlqmdlg": {
@@ -164,7 +164,7 @@ const albumsdata = {
         streamUrl: "https://music.apple.com/do/album/yhlqmdlg/1500776322",
         born: "March 10, 1994",
         origin: "Vega Baja, Puerto Rico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/bad-bunny/1126808565"
     },
     "timelezz": {
@@ -178,7 +178,7 @@ const albumsdata = {
         streamUrl: "https://music.apple.com/do/album/timelezz-apple-music-edition/1584218327",
         born: "April 9, 1993",
         origin: "Río Piedras, San Juan, Puerto Rico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/jhayco/1275242928"
     },
     "sauce-boyz": {
@@ -192,7 +192,7 @@ const albumsdata = {
         streamUrl: "",
         born: "November 14, 1994",
         origin: "Kansas City, Kansas, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/eladio-carrión/1024801206"
     },
     "sen2-kbrn-vol-2": {
@@ -206,7 +206,7 @@ const albumsdata = {
         streamUrl: "",
         born: "November 14, 1994",
         origin: "Kansas City, Kansas, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/eladio-carrión/1024801206"
     },
     "blonde": {
@@ -215,12 +215,12 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/1200x/88/a9/f4/88a9f4715d57628afb17d122372c1cf8.jpg",
         Year: "2016",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/45/68/bb4568f3-68cd-619d-fbcb-4e179916545d/BlondCover-Final.jpg/592x592bb.webp",
-        description: "An experimental R&B album about love, memory and identity.",
+        description: "Frank Ocean, born Christopher Edwin Breaux on October 28, 1987, in Long Beach, California, is an American singer, songwriter, and record producer. He initially gained recognition as a songwriter before becoming associated with the hip-hop collective Odd Future. His 2011 mixtape \"nostalgia, ULTRA\" introduced his distinctive approach to songwriting and alternative R&B. He received widespread critical acclaim with his debut studio album \"Channel Orange\" in 2012, followed by \"Blonde\" in 2016. His music is known for its introspective lyrics, unconventional song structures, and combination of R&B, soul, and experimental pop.",
         Tracks: "17 tracks",
         streamUrl: "",
         born: "October 28, 1987",
         origin: "Long Beach, California, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/frank-ocean/442122051"
     },
     "revolver": {
@@ -229,12 +229,12 @@ const albumsdata = {
         artistImg: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/The_Beatles_1963_Dezo_Hoffman_Capitol_Records_press_photo_2.jpg/960px-The_Beatles_1963_Dezo_Hoffman_Capitol_Records_press_photo_2.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
         Year: "1966",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Video122/v4/e3/9e/0e/e39e0e04-8559-81ae-d59d-fc6bb9abe6a9/Job4258ed0c-a972-408f-a84c-fb3d2151f054-138242655-PreviewImage_preview_image_nonvideo_sdr-Time1666967630606.png/592x592bb.webp",
-        description: "The Beatles were an English rock band formed in Liverpool in 1960. The band comprised John Lennon, Paul McCartney, George Harrison and Ringo Starr. They are regarded as the most influential band in popular music and were integral to the development of 1960s counterculture and the recognition of popular music as an art form",
+        description: "The Beatles were a British rock band formed in Liverpool, England, in 1960. The group consisted of John Lennon, Paul McCartney, George Harrison, and Ringo Starr. They became one of the most influential and commercially successful bands in music history, transforming popular music through their songwriting, musical experimentation, and cultural impact. Their discography includes internationally recognized albums such as \"Rubber Soul,\" \"Revolver,\" \"Sgt. Pepper's Lonely Hearts Club Band,\" and \"Abbey Road.\" Their influence extended beyond music, helping shape popular culture during the 1960s.",
         Tracks: "14 tracks",
         streamUrl: "",
         born: "1960",
         origin: "Liverpool, England",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/the-beatles/136975"
     },
     "thriller": {
@@ -248,7 +248,7 @@ const albumsdata = {
         streamUrl: "",
         born: "August 29, 1958",
         origin: "Gary, Indiana, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/michael-jackson/32940"
     },
     "ok-computer": {
@@ -257,12 +257,12 @@ const albumsdata = {
         artistImg: "https://th.bing.com/th/id/OIP.atAtU2mhuwh8sL8yVm5gRwHaE2?w=294&h=193&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
         Year: "1997",
         cover: "https://upload.wikimedia.org/wikipedia/en/b/ba/Radioheadokcomputer.png",
-        description: "Radiohead are an English rock band formed in Abingdon, Oxfordshire, in 1985. The members are Thom Yorke (vocals, guitar, keyboards); brothers Jonny Greenwood (guitar, keyboards) and Colin Greenwood (bass); Ed O'Brien (guitar, backing vocals); and Philip Selway (drums). They have worked with the producer Nigel Godrich and the cover artist Stanley Donwood since 1994. Radiohead's experimental approach is credited with advancing the sound of alternative rock.",
+        description: "Radiohead are an English rock band formed in Abingdon, Oxfordshire, in 1985. The group consists of Thom Yorke, Jonny Greenwood, Colin Greenwood, Ed O'Brien, and Philip Selway. They first achieved international success with their 1992 single \"Creep\" and later developed a distinctive musical identity through experimentation with alternative rock, electronic music, and other genres. Their albums \"OK Computer,\" \"Kid A,\" and \"In Rainbows\" received widespread critical recognition and helped establish them as one of the most influential alternative rock bands of their generation.",
         Tracks: "12 tracks",
         streamUrl: "",
         born: "1985",
         origin: "Abingdon, Oxfordshire, England",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/radiohead/657515"
     },
     "good-kid-maad-city": {
@@ -290,7 +290,7 @@ const albumsdata = {
         streamUrl: "https://music.apple.com/do/album/mr-morale-the-big-steppers/1626195790",
         born: "June 8, 1977",
         origin: "Atlanta, Georgia, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/kanye-west/2715720"
     },
     "dark-side-of-the-moon": {
@@ -304,7 +304,7 @@ const albumsdata = {
         streamUrl: "",
         born: "1965",
         origin: "London, England",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/pink-floyd/487143"
     },
     "the-college-dropout": {
@@ -318,7 +318,7 @@ const albumsdata = {
         streamUrl: "https://music.apple.com/do/album/the-college-dropout/1412872568",
         born: "June 8, 1977",
         origin: "Atlanta, Georgia, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/kanye-west/2715720"
     },
     "trap-nema": {
@@ -332,7 +332,7 @@ const albumsdata = {
         streamUrl: "",
         born: "No information added yet",
         origin: "No information added yet",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "No information added yet"
     },
     "flavorz-pack": {
@@ -341,12 +341,12 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/1200x/f2/1a/87/f21a8757a4bd949bce43ab53d531f500.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2f/07/88/2f078833-2f0e-9066-1414-074c6bd6a7d0/885288786965.jpg/592x592bb.webp",
-        description: "",
+        description: "Dei V, whose real name is David Gerardo Rivera Juarbe, is a Puerto Rican rapper, singer, and songwriter born in Carolina, Puerto Rico, in 1995. He began developing his musical career around 2020 and released his debut EP, \"Yin Yang,\" in 2021. He gained wider recognition in 2023 with the release of \"¿Quién es Dei V?\" and continued expanding his audience through collaborations with artists such as Anuel AA, Karol G, Bryant Myers, and Myke Towers. His musical style combines Latin trap and reggaeton, characterized by melodic vocals and contemporary urban influences.",
         Tracks: "17 tracks",
         streamUrl: "",
         born: "December 27, 1995",
         origin: "Carolina, Puerto Rico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/dei-v/1515317241"
     },
     "la-postal": {
@@ -355,12 +355,12 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/4f/61/d8/4f61d840b892f74ce2cf966d00bad10f.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/2a/a4/242aa4a9-808f-419f-289c-e7e6a1517c08/4593106.jpg/592x592bb.webp",
-        description: "",
+        description: "Daddy Yankee, born Ramón Luis Ayala Rodríguez on February 3, 1976, in San Juan, Puerto Rico, is a rapper, singer, songwriter, and record producer widely recognized as one of the pioneers and most influential figures in reggaeton. He played a major role in bringing the genre to international audiences, particularly through his 2004 album \"Barrio Fino\" and its worldwide hit \"Gasolina.\" Throughout his career, he has released numerous successful songs, including \"Rompe,\" \"Lo Que Pasó, Pasó,\" and \"Despacito,\" featuring Luis Fonsi. His influence helped establish reggaeton as a major international music genre.",
         Tracks: "15 tracks",
         streamUrl: "",
         born: "February 3, 1976",
         origin: "San Juan, Puerto Rico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/daddy-yankee/25514958"
     },
     "soy-un-fatalista": {
@@ -374,7 +374,7 @@ const albumsdata = {
         streamUrl: "",
         born: "August 16, 1995",
         origin: "Antofagasta, Chile",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/easykid/1259120125"
     },
     "a-veces-solo-me-divierto": {
@@ -383,12 +383,12 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/89/92/c6/8992c6599cd526efa74df4f7013331be.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cc/bf/6e/ccbf6ea0-00c9-462c-c091-81c844a6f9aa/711641152781.jpg/592x592bb.webp",
-        description: "",
+        description: "Duki, whose real name is Mauro Ezequiel Lombardo Quiroga, is an Argentine rapper and songwriter born on June 24, 1996, in Buenos Aires, Argentina. He began gaining recognition through freestyle battles, particularly in the underground competition El Quinto Escalón, which played an important role in the development of Argentina's urban music scene. He became widely recognized with songs such as \"She Don't Give a FO\" and \"Rockstar,\" helping popularize Latin trap across Latin America. His discography includes albums such as \"Súper Sangre Joven,\" \"Desde el Fin del Mundo,\" and \"Antes de Ameri.\"",
         Tracks: "12 tracks",
         streamUrl: "https://music.apple.com/do/album/a-veces-solo-me-divierto/6830187889",
         born: "June 24, 1996",
         origin: "Almagro, Buenos Aires, Argentina",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/duki/408527217"
     },
     "kobe-brray-8": {
@@ -402,7 +402,7 @@ const albumsdata = {
         streamUrl: "",
         born: "September 19, 1992",
         origin: "San Juan, Puerto Rico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/brray/1103506647"
     },
     "individual": {
@@ -411,7 +411,7 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/d1/da/0e/d1da0e329563ebddf6c5cbca461b0f51.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/51/06/385106df-3b74-8fe1-8c74-91aa223747a9/711641083092.jpg/592x592bb.webp",
-        description: "",
+        description: "Yan Block, whose real name is Carlos Yandre Martín Marrero, is a Puerto Rican rapper, singer, and songwriter born in Bayamón, Puerto Rico, in 2004. He grew up surrounded by urban music, partly influenced by his father's work in the music industry. He began participating in freestyle competitions as a teenager and released his first single, \"Suelo,\" in 2019. His music combines Latin trap, drill, dancehall, and reggaeton, gaining recognition through songs such as \"WYA,\" \"444,\" and \"Vacile.\"",
         Tracks: "20 tracks",
         streamUrl: "",
         born: "April 22, 2004",
@@ -430,7 +430,7 @@ const albumsdata = {
         streamUrl: "",
         born: "December 19, 1978",
         origin: "Cayey, Puerto Rico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/wisin/49252346"
     },
     "no-pasa-nada-hombre": {
@@ -439,12 +439,12 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/07/d7/cf/07d7cf31da582ec0d8f4cbf586336c89.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9d/f4/4e/9df44ed8-2e05-2da4-a4c4-e93be35104dc/1200220208883.jpg/592x592bb.webp",
-        description: "",
+        description: "Clarent, born Fabián Cartagena Torres in 2002, is a Puerto Rican Latin trap artist and music producer from Caparra Terrace, Puerto Rico. Before pursuing music professionally, he worked as a barber while developing his musical skills. He began his solo career in 2023 and gained considerable attention with songs such as \"Enzaciao,\" \"SRT,\" and \"IA,\" featuring Mora. His sound combines Latin trap, atmospheric reggaeton, and electronic influences, establishing him as one of the emerging voices in Puerto Rico's urban music scene.",
         Tracks: "17 tracks",
         streamUrl: "",
         born: "No information added yet",
         origin: "Caparra, Puerto Rico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/clarent/1674937423"
     },
     "napa-ep": {
@@ -453,12 +453,12 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/aa/7a/cf/aa7acf73a5a28f274964ce41f96e7820.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/4e/24/484e240a-f693-8055-b877-c85d522610b6/888193352874-copy-6b543b94.png/592x592bb.webp",
-        description: "",
+        description: "Elikai (Kaled Elikai Rivera Córdova) es un productor, cantante y rapero puertorriqueño nacido en 2002, reconocido por su trabajo con Bad Bunny, Mora, Eladio Carrión y otros artistas, y premiado en los BMI Latin Awards por éxitos como “Baile Inolvidable”.",
         Tracks: "6 tracks",
         streamUrl: "https://music.apple.com/do/album/%C3%B1apa-ep/6807332924",
         born: "No information added yet",
         origin: "No information added yet",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/elikai/1764453112"
     },
     "mas-bullshit": {
@@ -467,12 +467,12 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/1200x/d2/c2/2d/d2c22da952a13ab3ff69ee81dc82bad6.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2f/56/47/2f564714-7494-bc02-495d-cdea5eafb43e/885288859911.jpg/592x592bb.webp",
-        description: "",
+        description: "Topboy TGR, whose real name is José Luis Mosquera Valencia, is a Colombian rapper, singer, songwriter, and producer raised in Buenaventura, Colombia. His music draws inspiration from his personal experiences, his surroundings, and American hip-hop and trap. Through his lyrics, he portrays the realities of his environment and his personal perspective on life. He is also part of the TRAP SEASON collective, which contributes to the development of the urban music scene in Colombia's Pacific region.",
         Tracks: "11 tracks",
         streamUrl: "https://music.apple.com/do/album/b-t/6822874289",
         born: "No information added yet",
         origin: "Buenaventura, Colombia",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/topboy-tgr/1557784234"
     },
     "ubpts-2": {
@@ -481,12 +481,12 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/1200x/d2/c2/2d/d2c22da952a13ab3ff69ee81dc82bad6.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/31/ac/5f/31ac5f8a-65a1-765c-6f6b-11f90b3406e8/711641153832.jpg/592x592bb.webp",
-        description: "",
+        description: "Topboy TGR, whose real name is José Luis Mosquera Valencia, is a Colombian rapper, singer, songwriter, and producer raised in Buenaventura, Colombia. His music draws inspiration from his personal experiences, his surroundings, and American hip-hop and trap. Through his lyrics, he portrays the realities of his environment and his personal perspective on life. He is also part of the TRAP SEASON collective, which contributes to the development of the urban music scene in Colombia's Pacific region.",
         Tracks: "7 tracks",
         streamUrl: "",
         born: "No information added yet",
         origin: "Buenaventura, Colombia",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/topboy-tgr/1557784234"
     },
     "el-club-de-las-19-flores": {
@@ -495,12 +495,12 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/c8/08/ba/c808baf8615cc11f904c5e677f190fae.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8f/d6/4c/8fd64cc6-e58c-2edc-1615-238b433a1170/26UM1IM12670.rgb.jpg/592x592bb.webp",
-        description: "",
+        description: "Feid, whose real name is Salomón Villada Hoyos, is a Colombian singer, songwriter, and record producer born on August 19, 1992, in Medellín, Colombia. Also known as Ferxxo, he initially gained recognition as a songwriter, contributing to songs performed by established Latin artists before developing his own career as a recording artist. His music combines reggaeton, Latin pop, and R&B, with a distinctive melodic style. Albums such as \"19,\" \"Inter Shibuya - La Mafia,\" and \"Feliz Cumpleaños Ferxxo Te Pirateamos el Álbum\" helped establish him as one of the most recognizable artists in contemporary Latin urban music.",
         Tracks: "8 tracks",
         streamUrl: "",
         born: "August 19, 1992",
         origin: "Medellín, Colombia",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/feid/194502100"
     },
     "la-jangada": {
@@ -509,12 +509,12 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/5e/c4/60/5ec460fe15688d187b2ec2b51b5f4321.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/31/c6/9231c6ea-d822-7b2e-d894-f4af474d97c1/196874816622.jpg/592x592bb.webp",
-        description: "",
+        description: "Milo J, whose real name is Camilo Joaquín Villarruel, is an Argentine singer and songwriter born in 2006 in Morón, Buenos Aires Province, Argentina. He began exploring music during childhood, influenced by his family and musical styles such as Argentine folk, rock, punk, and hip-hop. He started sharing his music in 2021 and quickly attracted attention for his distinctive voice, emotional lyrics, and musical versatility. His work brings together contemporary urban sounds and traditional Latin American influences, with collaborations involving artists such as Nicki Nicole, Trueno, Mercedes Sosa, and Silvio Rodríguez.",
         Tracks: "8 tracks",
         streamUrl: "",
         born: "October 25, 2006",
         origin: "Morón, Buenos Aires, Argentina",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/milo-j/1597598951"
     },
     "turr4zo": {
@@ -523,12 +523,12 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/2a/bf/ec/2abfec96c8f36b855227979be66baded.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f3/8a/b9/f38ab982-c8d9-8123-71e6-5eabc9fb9d97/196874265529.jpg/592x592bb.webp",
-        description: "",
+        description: "Trueno, whose real name is Mateo Palacios Corazzina, is an Argentine rapper and songwriter born on March 25, 2002, in Buenos Aires, Argentina. He developed his musical career through freestyle competitions, becoming recognized in Argentina's hip-hop scene through events such as El Quinto Escalón and Red Bull Batalla. In 2019, he transitioned toward a professional recording career and gained international recognition with songs such as \"Mamichula,\" featuring Nicki Nicole and Bizarrap. His albums \"Atrevido,\" \"Bien o Mal,\" and \"El Último Baile\" showcase his combination of hip-hop, Latin rap, and other musical influences.",
         Tracks: "14 tracks",
         streamUrl: "https://music.apple.com/do/album/turr4zo/1889590760",
         born: "March 25, 2002",
         origin: "La Boca, Buenos Aires, Argentina",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/trueno/269919603"
     },
     "octane": {
@@ -537,12 +537,12 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/51/c4/aa/51c4aa14b7738785926933ac4d88cac4.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/40/8d/54/408d5431-2932-c4b1-9328-dd35770781f7/a3498bf4457b6a6459cf4d57f2864f05_Preview_Image_Intermediate_nonvideo_sdr_421701936_2536755511.png/592x592bb.webp",
-        description: "",
+        description: "Don Toliver, born Caleb Zackery Toliver on June 12, 1994, in Houston, Texas, is an American singer, rapper, and songwriter. He gained significant recognition after appearing on Travis Scott's song \"Can't Say,\" from the 2018 album \"Astroworld.\" Following this breakthrough, he signed with Cactus Jack Records and released his debut studio album, \"Heaven or Hell,\" in 2020. His musical style combines trap, melodic rap, and contemporary R&B, characterized by atmospheric production and distinctive vocal melodies. Other notable projects include \"Life of a DON,\" \"Love Sick,\" and \"Hardstone Psycho.\"",
         Tracks: "18 tracks",
         streamUrl: "https://music.apple.com/do/album/octane/1871258329",
         born: "June 12, 1994",
         origin: "Houston, Texas, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/don-toliver/1237012992"
     },
     "rodeo": {
@@ -556,7 +556,7 @@ const albumsdata = {
         streamUrl: "https://music.apple.com/do/album/rodeo/1456176981",
         born: "April 30, 1991",
         origin: "Houston, Texas, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/travis-scott/549236696"
     },
     "por-si-manana-no-estoy": {
@@ -565,12 +565,12 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/c2/92/f7/c292f70343528ade3f2147879b5afa05.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/13/d6/0b13d6d1-d5b9-03f4-a7b8-29f00faad00f/820200317964.jpg/592x592bb.webp",
-        description: "",
+        description: "Omar Courtz, whose real name is Joshua Omar Medina Cortés, is a Puerto Rican singer and songwriter born on October 11, 1997, in Carolina, Puerto Rico. He began writing songs at a young age and released some of his earliest music through SoundCloud in 2017. His musical style combines reggaeton, Latin trap, R&B, and electronic influences, helping him establish a distinctive sound within Puerto Rico's contemporary urban music scene. He gained recognition through songs such as \"En Tu Nota\" and collaborations with artists including Anuel AA, Rauw Alejandro, and Dei V. In September 2024, he released his debut studio album, \"Primera Musa.\"",
         Tracks: "18 tracks",
         streamUrl: "https://music.apple.com/do/album/por-si-ma%C3%B1ana-no-estoy/1877481995",
         born: "October 11, 1997",
         origin: "Carolina, Puerto Rico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/omar-courtz/1370744631"
     },
     "si-caminas-solo": {
@@ -584,7 +584,7 @@ const albumsdata = {
         streamUrl: "",
         born: "October 4, 1999",
         origin: "Argentina",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/lit-killah/1316716270"
     },
     "the-land-is-inhospitable-and-so-are-we": {
@@ -598,7 +598,7 @@ const albumsdata = {
         streamUrl: "https://music.apple.com/do/album/the-land-is-inhospitable-and-so-are-we/1697335341",
         born: "September 27, 1990",
         origin: "Mie Prefecture, Japan",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/mitski/497546276"
     },
     "real-hasta-la-muerte-2": {
@@ -612,7 +612,7 @@ const albumsdata = {
         streamUrl: "",
         born: "November 26, 1992",
         origin: "Carolina, Puerto Rico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/anuel-aa/996166916"
     },
     "madvillainy": {
@@ -626,7 +626,7 @@ const albumsdata = {
         streamUrl: "https://music.apple.com/us/album/madvillainy/887699504",
         born: "July 13, 1971",
         origin: "Hounslow, United Kingdom",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/mf-doom/3864756"
     },
     "artpop": {
@@ -640,7 +640,7 @@ const albumsdata = {
         streamUrl: "",
         born: "March 28, 1986",
         origin: "New York City, New York, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/lady-gaga/277293880"
     },
     "after-hours": {
@@ -654,7 +654,7 @@ const albumsdata = {
         streamUrl: "https://music.apple.com/es/album/after-hours/1499378108",
         born: "February 16, 1990",
         origin: "Toronto, Ontario, Canada",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/the-weeknd/479756766"
     },
     "hurry-up-tomorrow": {
@@ -668,7 +668,7 @@ const albumsdata = {
         streamUrl: "",
         born: "February 16, 1990",
         origin: "Toronto, Ontario, Canada",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/the-weeknd/479756766"
     },
     "x100pre": {
@@ -682,7 +682,7 @@ const albumsdata = {
         streamUrl: "",
         born: "March 10, 1994",
         origin: "Vega Baja, Puerto Rico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/bad-bunny/1126808565"
     },
     "real-hasta-la-muerte": {
@@ -696,7 +696,7 @@ const albumsdata = {
         streamUrl: "https://music.apple.com/do/album/real-hasta-la-muerte/1453888864",
         born: "November 26, 1992",
         origin: "Carolina, Puerto Rico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/anuel-aa/996166916"
     },
     "monarca": {
@@ -710,7 +710,7 @@ const albumsdata = {
         streamUrl: "https://music.apple.com/do/album/monarca/1545300465",
         born: "November 14, 1994",
         origin: "Kansas City, Kansas, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/eladio-carrión/1024801206"
     },
     "nitrous": {
@@ -719,12 +719,12 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/51/c4/aa/51c4aa14b7738785926933ac4d88cac4.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/592x592bb.webp",
-        description: "",
+        description: "Don Toliver, born Caleb Zackery Toliver on June 12, 1994, in Houston, Texas, is an American singer, rapper, and songwriter. He gained significant recognition after appearing on Travis Scott's song \"Can't Say,\" from the 2018 album \"Astroworld.\" Following this breakthrough, he signed with Cactus Jack Records and released his debut studio album, \"Heaven or Hell,\" in 2020. His musical style combines trap, melodic rap, and contemporary R&B, characterized by atmospheric production and distinctive vocal melodies. Other notable projects include \"Life of a DON,\" \"Love Sick,\" and \"Hardstone Psycho.\"",
         Tracks: "12 tracks",
         streamUrl: "",
         born: "June 12, 1994",
         origin: "Houston, Texas, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/don-toliver/1237012992"
     },
     "el-ultimo-tour-del-mundo": {
@@ -738,7 +738,7 @@ const albumsdata = {
         streamUrl: "https://music.apple.com/do/album/el-%C3%BAltimo-tour-del-mundo/1542317507",
         born: "March 10, 1994",
         origin: "Vega Baja, Puerto Rico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/bad-bunny/1126808565"
     },
     "femme-fatale": {
@@ -752,7 +752,7 @@ const albumsdata = {
         streamUrl: "",
         born: "May 2, 1983",
         origin: "Viña del Mar, Chile",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/mon-laferte/447436990"
     },
     "166-deluxe-retirada": {
@@ -761,12 +761,12 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/1200x/5e/23/ae/5e23aecc3b2dce0aaf78b642567729e7.jpg",
         Year: "2025",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/86/56/95/86569528-140b-f67b-9678-5451cd42226b/199066715604.jpg/592x592bb.webp",
-        description: "Camilo Joaquín Villarruel, known professionally as Milo j, is an Argentine rapper, singer, and songwriter from Morón, Buenos Aires. He gained international recognition in the Latin urban scene for his introspective lyrics and versatile blend of trap, R&B, and Argentine folklore.",
+        description: "Milo J, whose real name is Camilo Joaquín Villarruel, is an Argentine singer and songwriter born in 2006 in Morón, Buenos Aires Province, Argentina. He began exploring music during childhood, influenced by his family and musical styles such as Argentine folk, rock, punk, and hip-hop. He started sharing his music in 2021 and quickly attracted attention for his distinctive voice, emotional lyrics, and musical versatility. His work brings together contemporary urban sounds and traditional Latin American influences, with collaborations involving artists such as Nicki Nicole, Trueno, Mercedes Sosa, and Silvio Rodríguez.",
         Tracks: "20 tracks",
         streamUrl: "",
         born: "October 25, 2006",
         origin: "Morón, Buenos Aires, Argentina",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/milo-j/1597598951"
     },
     "la-vida-era-mas-corta": {
@@ -775,12 +775,12 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/1200x/5e/23/ae/5e23aecc3b2dce0aaf78b642567729e7.jpg",
         Year: "2025",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/24/c6/0e/24c60e1f-65a8-6e6c-0a88-51c9064f06aa/Jobefdf7879-164a-44d0-bf88-4480e413140f-206142371-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_402695848_2384124126-Time1760568159246.png/592x592bb.webp",
-        description: "Camilo Joaquín Villarruel, known professionally as Milo j, is an Argentine rapper, singer, and songwriter from Morón, Buenos Aires. He gained international recognition in the Latin urban scene for his introspective lyrics and versatile blend of trap, R&B, and Argentine folklore.",
+        description: "Milo J, whose real name is Camilo Joaquín Villarruel, is an Argentine singer and songwriter born in 2006 in Morón, Buenos Aires Province, Argentina. He began exploring music during childhood, influenced by his family and musical styles such as Argentine folk, rock, punk, and hip-hop. He started sharing his music in 2021 and quickly attracted attention for his distinctive voice, emotional lyrics, and musical versatility. His work brings together contemporary urban sounds and traditional Latin American influences, with collaborations involving artists such as Nicki Nicole, Trueno, Mercedes Sosa, and Silvio Rodríguez.",
         Tracks: "15 tracks",
         streamUrl: "",
         born: "October 25, 2006",
         origin: "Morón, Buenos Aires, Argentina",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/milo-j/1597598951"
     },
     "111": {
@@ -789,12 +789,12 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/1200x/5e/23/ae/5e23aecc3b2dce0aaf78b642567729e7.jpg",
         Year: "2023",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9b/e7/d3/9be7d3f5-b52b-bb88-331b-be62acf321d9/197190794755.jpg/592x592bb.webp",
-        description: "Camilo Joaquín Villarruel, known professionally as Milo j, is an Argentine rapper, singer, and songwriter from Morón, Buenos Aires. He gained international recognition in the Latin urban scene for his introspective lyrics and versatile blend of trap, R&B, and Argentine folklore.",
+        description: "Milo J, whose real name is Camilo Joaquín Villarruel, is an Argentine singer and songwriter born in 2006 in Morón, Buenos Aires Province, Argentina. He began exploring music during childhood, influenced by his family and musical styles such as Argentine folk, rock, punk, and hip-hop. He started sharing his music in 2021 and quickly attracted attention for his distinctive voice, emotional lyrics, and musical versatility. His work brings together contemporary urban sounds and traditional Latin American influences, with collaborations involving artists such as Nicki Nicole, Trueno, Mercedes Sosa, and Silvio Rodríguez.",
         Tracks: "9 tracks",
         streamUrl: "https://music.apple.com/do/album/111/1718563096",
         born: "October 25, 2006",
         origin: "Morón, Buenos Aires, Argentina",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/milo-j/1597598951"
     },
     "mi-carpe-diem": {
@@ -808,7 +808,7 @@ const albumsdata = {
         streamUrl: "",
         born: "September 18, 2001",
         origin: "Mayagüez, Puerto Rico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/de-la-rose/1561456005"
     },
     "lyke-miike": {
@@ -822,21 +822,21 @@ const albumsdata = {
         streamUrl: "",
         born: "January 15, 1994",
         origin: "Río Piedras, San Juan, Puerto Rico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/myke-towers/1210225867"
     },
     "amaterasu": {
         title: "AMATERASU",
         artist: "MIDNVGHT",
-        artistImg: "",
-        Year: "2025",
+        artistImg: "https://i.pinimg.com/736x/c6/26/3e/c6263ef9740e61988ca498a9835b566c.jpg",
+        Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/fa/cb/ccfacbf0-b8c5-9bb7-eff1-e2e7fa70617b/711641365013.jpg/592x592bb.webp",
-        description: "",
+        description: "MIDNVGHT es uno de esos artistas que desde que comenzaron en la música, su fama ascendió rápido y su talento llegó a sus propios referentes. El artista ha desarrollado su propuesta entre Miami y Puerto Rico, dos lugares que se dejan notar en su sonidos. Su estilo se mueve entre el trap, el hip hop y el urbano latino, y esto es algo que puede escucharse en temas como Falsas Promesas, Pirata, Traficando, Promethazine y Los Míos, entre otros.",
         Tracks: "14 tracks",
         streamUrl: "",
         born: "No information added yet",
         origin: "No information added yet",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/midnvght/1513219057"
     },
     "days-before-rodeo": {
@@ -850,7 +850,7 @@ const albumsdata = {
         streamUrl: "",
         born: "April 30, 1991",
         origin: "Houston, Texas, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/travis-scott/549236696"
     },
     "yeezus": {
@@ -864,7 +864,7 @@ const albumsdata = {
         streamUrl: "https://music.apple.com/do/album/yeezus/1440873068",
         born: "June 8, 1977",
         origin: "Atlanta, Georgia, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/kanye-west/2715720"
     },
     "ye": {
@@ -878,7 +878,7 @@ const albumsdata = {
         streamUrl: "https://music.apple.com/do/album/ye/1441456689",
         born: "June 8, 1977",
         origin: "Atlanta, Georgia, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/kanye-west/2715720"
     },
     "astroworld": {
@@ -892,7 +892,7 @@ const albumsdata = {
         streamUrl: "https://music.apple.com/do/album/astroworld/1421241217",
         born: "April 30, 1991",
         origin: "Houston, Texas, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/travis-scott/549236696"
     },
     "hardstone-psycho": {
@@ -901,12 +901,12 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/51/c4/aa/51c4aa14b7738785926933ac4d88cac4.jpg",
         Year: "2024",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/3c/5d/223c5d96-501e-040e-a34d-0608e6e5c4ff/075679638434.jpg/592x592bb.webp",
-        description: "",
+        description: "Don Toliver, born Caleb Zackery Toliver on June 12, 1994, in Houston, Texas, is an American singer, rapper, and songwriter. He gained significant recognition after appearing on Travis Scott's song \"Can't Say,\" from the 2018 album \"Astroworld.\" Following this breakthrough, he signed with Cactus Jack Records and released his debut studio album, \"Heaven or Hell,\" in 2020. His musical style combines trap, melodic rap, and contemporary R&B, characterized by atmospheric production and distinctive vocal melodies. Other notable projects include \"Life of a DON,\" \"Love Sick,\" and \"Hardstone Psycho.\"",
         Tracks: "16 tracks",
         streamUrl: "https://music.apple.com/do/album/hardstone-psycho/1751332824",
         born: "June 12, 1994",
         origin: "Houston, Texas, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/don-toliver/1237012992"
     },
     "sayonara": {
@@ -920,7 +920,7 @@ const albumsdata = {
         streamUrl: "https://music.apple.com/do/album/sayonara/1744465378",
         born: "July 25, 1995",
         origin: "San Juan, Puerto Rico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/%C3%A1lvaro-d%C3%ADaz/7044841"
     },
     "heroes-and-villains": {
@@ -934,7 +934,7 @@ const albumsdata = {
         streamUrl: "https://music.apple.com/do/album/heroes-villains/1657270671",
         born: "September 16, 1993",
         origin: "St. Louis, Missouri, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/metro-boomin/670534462"
     },
     "un-verano-sin-ti": {
@@ -943,12 +943,12 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/87/ff/b5/87ffb57a598143c40553136f0a25dfd4.jpg",
         Year: "2022",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/c9/e2/f8/c9e2f8ea-c2a2-49b9-eebf-66ea5f267790/Jobfc0d3061-1590-4be8-95f2-d8f3007a8605-131553921-PreviewImage_preview_image_nonvideo_sdr-Time1651765457160.png/592x592bb.webp",
-        description: "",
+        description: "Benito Antonio Martínez Ocasio, known professionally as Bad Bunny, is a Puerto Rican rapper, singer, and record producer. Dubbed the King of Latin Trap, he is widely credited with helping Spanish-language rap reach mainstream global popularity and is considered one of the greatest Latino rappers of all time. Music critics have also noted Bad Bunny's role in broadening the international appeal of Latin urban music by incorporating elements of salsa, rock, and other Latin genres into his recordings.",
         Tracks: "23 tracks",
         streamUrl: "https://music.apple.com/do/album/un-verano-sin-ti/1622045624",
         born: "March 10, 1994",
         origin: "Vega Baja, Puerto Rico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/bad-bunny/1126808565"
     },
     "bully-deluxe": {
@@ -962,7 +962,7 @@ const albumsdata = {
         streamUrl: "",
         born: "June 8, 1977",
         origin: "Atlanta, Georgia, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/kanye-west/2715720"
     },
     "the-life-of-pablo": {
@@ -976,7 +976,7 @@ const albumsdata = {
         streamUrl: "",
         born: "June 8, 1977",
         origin: "Atlanta, Georgia, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/kanye-west/2715720"
     },
     "late-registration": {
@@ -990,7 +990,7 @@ const albumsdata = {
         streamUrl: "",
         born: "June 8, 1977",
         origin: "Atlanta, Georgia, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/kanye-west/2715720"
     },
     "graduation": {
@@ -1004,7 +1004,7 @@ const albumsdata = {
         streamUrl: "",
         born: "June 8, 1977",
         origin: "Atlanta, Georgia, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/kanye-west/2715720"
     },
     "808s-and-heartbreak": {
@@ -1018,7 +1018,7 @@ const albumsdata = {
         streamUrl: "",
         born: "June 8, 1977",
         origin: "Atlanta, Georgia, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/kanye-west/2715720"
     },
     "vultures-1": {
@@ -1032,7 +1032,7 @@ const albumsdata = {
         streamUrl: "",
         born: "June 8, 1977",
         origin: "Atlanta, Georgia, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/kanye-west/2715720"
     },
     "love-sick": {
@@ -1041,12 +1041,12 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/51/c4/aa/51c4aa14b7738785926933ac4d88cac4.jpg",
         Year: "2023",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/f3/fc/41/f3fc41a6-f868-8f34-28a8-4cd87e91d079/Job414d49fd-93e2-4d5a-a204-76c53b06d8e0-146337752-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_272899140_1376620732-Time1678421957244.png/592x592bb.webp",
-        description: "",
+        description: "Don Toliver, born Caleb Zackery Toliver on June 12, 1994, in Houston, Texas, is an American singer, rapper, and songwriter. He gained significant recognition after appearing on Travis Scott's song \"Can't Say,\" from the 2018 album \"Astroworld.\" Following this breakthrough, he signed with Cactus Jack Records and released his debut studio album, \"Heaven or Hell,\" in 2020. His musical style combines trap, melodic rap, and contemporary R&B, characterized by atmospheric production and distinctive vocal melodies. Other notable projects include \"Life of a DON,\" \"Love Sick,\" and \"Hardstone Psycho.\"",
         Tracks: "16 tracks",
         streamUrl: "",
         born: "June 12, 1994",
         origin: "Houston, Texas, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/don-toliver/1237012992"
     },
     "life-of-a-don": {
@@ -1055,12 +1055,12 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/51/c4/aa/51c4aa14b7738785926933ac4d88cac4.jpg",
         Year: "2021",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/0f/ee/ac/0feeac4a-7b43-49ab-dce6-cfb90cb98557/Jobaad6102f-71d8-49a2-abbe-d2a5a406e7e8-125010937-PreviewImage_preview_image_nonvideo_sdr-Time1634595252596.png/592x592bb.webp",
-        description: "",
+        description: "Don Toliver, born Caleb Zackery Toliver on June 12, 1994, in Houston, Texas, is an American singer, rapper, and songwriter. He gained significant recognition after appearing on Travis Scott's song \"Can't Say,\" from the 2018 album \"Astroworld.\" Following this breakthrough, he signed with Cactus Jack Records and released his debut studio album, \"Heaven or Hell,\" in 2020. His musical style combines trap, melodic rap, and contemporary R&B, characterized by atmospheric production and distinctive vocal melodies. Other notable projects include \"Life of a DON,\" \"Love Sick,\" and \"Hardstone Psycho.\"",
         Tracks: "16 tracks",
         streamUrl: "",
         born: "June 12, 1994",
         origin: "Houston, Texas, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/don-toliver/1237012992"
     },
     "heaven-or-hell": {
@@ -1069,12 +1069,12 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/51/c4/aa/51c4aa14b7738785926933ac4d88cac4.jpg",
         Year: "2020",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a5/c2/a5/a5c2a541-9f56-7c98-eb01-3c3198267851/075679823908.jpg/592x592bb.webp",
-        description: "",
+        description: "Don Toliver, born Caleb Zackery Toliver on June 12, 1994, in Houston, Texas, is an American singer, rapper, and songwriter. He gained significant recognition after appearing on Travis Scott's song \"Can't Say,\" from the 2018 album \"Astroworld.\" Following this breakthrough, he signed with Cactus Jack Records and released his debut studio album, \"Heaven or Hell,\" in 2020. His musical style combines trap, melodic rap, and contemporary R&B, characterized by atmospheric production and distinctive vocal melodies. Other notable projects include \"Life of a DON,\" \"Love Sick,\" and \"Hardstone Psycho.\"",
         Tracks: "12 tracks",
         streamUrl: "",
         born: "June 12, 1994",
         origin: "Houston, Texas, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/don-toliver/1237012992"
     },
     "nadie-sabe-lo-que-va-a-pasar-manana": {
@@ -1088,7 +1088,7 @@ const albumsdata = {
         streamUrl: "",
         born: "March 10, 1994",
         origin: "Vega Baja, Puerto Rico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/bad-bunny/1126808565"
     },
     "el-nuevo-sonido": {
@@ -1102,7 +1102,7 @@ const albumsdata = {
         streamUrl: "",
         born: "January 15, 2002",
         origin: "Quilpué, Valparaíso, Chile",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/sinaka/1680662543"
     },
     "cosa-nuestra-capitulo-0": {
@@ -1116,7 +1116,7 @@ const albumsdata = {
         streamUrl: "",
         born: "January 10, 1993",
         origin: "San Juan, Puerto Rico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/rauw-alejandro/1107186883"
     },
     "cosa-nuestra": {
@@ -1130,7 +1130,7 @@ const albumsdata = {
         streamUrl: "",
         born: "January 10, 1993",
         origin: "San Juan, Puerto Rico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/rauw-alejandro/1107186883"
     },
     "playa-saturno": {
@@ -1144,7 +1144,7 @@ const albumsdata = {
         streamUrl: "",
         born: "January 10, 1993",
         origin: "San Juan, Puerto Rico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/rauw-alejandro/1107186883"
     },
     "saturno": {
@@ -1158,7 +1158,7 @@ const albumsdata = {
         streamUrl: "",
         born: "January 10, 1993",
         origin: "San Juan, Puerto Rico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/rauw-alejandro/1107186883"
     },
     "vice-versa": {
@@ -1172,7 +1172,7 @@ const albumsdata = {
         streamUrl: "",
         born: "January 10, 1993",
         origin: "San Juan, Puerto Rico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/rauw-alejandro/1107186883"
     },
     "afrodisiaco": {
@@ -1186,7 +1186,7 @@ const albumsdata = {
         streamUrl: "",
         born: "January 10, 1993",
         origin: "San Juan, Puerto Rico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/rauw-alejandro/1107186883"
     },
     "don-kbrn": {
@@ -1200,7 +1200,7 @@ const albumsdata = {
         streamUrl: "",
         born: "November 14, 1994",
         origin: "Kansas City, Kansas, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/eladio-carrión/1024801206"
     },
     "sol-maria": {
@@ -1214,7 +1214,7 @@ const albumsdata = {
         streamUrl: "",
         born: "November 14, 1994",
         origin: "Kansas City, Kansas, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/eladio-carrión/1024801206"
     },
     "3men2-kbrn": {
@@ -1228,7 +1228,7 @@ const albumsdata = {
         streamUrl: "",
         born: "November 14, 1994",
         origin: "Kansas City, Kansas, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/eladio-carrión/1024801206"
     },
     "birds-in-the-trap-sing-mcknight": {
@@ -1242,7 +1242,7 @@ const albumsdata = {
         streamUrl: "",
         born: "April 30, 1991",
         origin: "Houston, Texas, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/travis-scott/549236696"
     },
     "seis": {
@@ -1256,7 +1256,7 @@ const albumsdata = {
         streamUrl: "",
         born: "May 2, 1983",
         origin: "Viña del Mar, Chile",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/mon-laferte/447436990"
     },
     "lux": {
@@ -1270,7 +1270,7 @@ const albumsdata = {
         streamUrl: "",
         born: "September 25, 1992",
         origin: "Sant Cugat del Vallès, Catalonia, Spain",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/rosalía/313845115"
     },
     "planet-her": {
@@ -1284,7 +1284,7 @@ const albumsdata = {
         streamUrl: "",
         born: "October 21, 1995",
         origin: "Los Angeles, California, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/doja-cat/830588310"
     },
     "we-dont-trust-you": {
@@ -1298,7 +1298,7 @@ const albumsdata = {
         streamUrl: "",
         born: "September 16, 1993",
         origin: "St. Louis, Missouri, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/metro-boomin/670534462"
     },
     "we-still-dont-trust-you": {
@@ -1312,7 +1312,7 @@ const albumsdata = {
         streamUrl: "",
         born: "September 16, 1993",
         origin: "St. Louis, Missouri, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/metro-boomin/670534462"
     },
     "not-all-heroes-wear-capes": {
@@ -1326,7 +1326,7 @@ const albumsdata = {
         streamUrl: "",
         born: "September 16, 1993",
         origin: "St. Louis, Missouri, United States",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/metro-boomin/670534462"
     },
     "le-clique-vida-rockstar": {
@@ -1340,7 +1340,7 @@ const albumsdata = {
         streamUrl: "",
         born: "April 9, 1993",
         origin: "Río Piedras, San Juan, Puerto Rico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/jhayco/1275242928"
     },
     "famouz-reloaded": {
@@ -1354,7 +1354,7 @@ const albumsdata = {
         streamUrl: "",
         born: "April 9, 1993",
         origin: "Río Piedras, San Juan, Puerto Rico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/jhayco/1275242928"
     },
     "roy": {
@@ -1368,7 +1368,7 @@ const albumsdata = {
         streamUrl: "",
         born: "April 27, 1998",
         origin: "Monterrey, Mexico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/nsqk/1480741185"
     },
     "braille": {
@@ -1382,7 +1382,7 @@ const albumsdata = {
         streamUrl: "",
         born: "April 27, 1998",
         origin: "Monterrey, Mexico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/nsqk/1480741185"
     },
     "botanica-ep": {
@@ -1396,7 +1396,7 @@ const albumsdata = {
         streamUrl: "",
         born: "April 27, 1998",
         origin: "Monterrey, Mexico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/nsqk/1480741185"
     },
     "llnm2": {
@@ -1410,7 +1410,7 @@ const albumsdata = {
         streamUrl: "",
         born: "November 26, 1992",
         origin: "Carolina, Puerto Rico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/anuel-aa/996166916"
     },
     "emmanuel": {
@@ -1424,7 +1424,7 @@ const albumsdata = {
         streamUrl: "",
         born: "November 26, 1992",
         origin: "Carolina, Puerto Rico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/anuel-aa/996166916"
     },
     "gnx": {
@@ -1480,7 +1480,7 @@ const albumsdata = {
         streamUrl: "",
         born: "October 24, 1986",
         origin: "Toronto, Ontario, Canada",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/drake/271256"
     },
     "iceman": {
@@ -1494,7 +1494,7 @@ const albumsdata = {
         streamUrl: "",
         born: "October 24, 1986",
         origin: "Toronto, Ontario, Canada",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/drake/271256"
     },
     "dark-lane-demo-tapes": {
@@ -1508,7 +1508,7 @@ const albumsdata = {
         streamUrl: "",
         born: "October 24, 1986",
         origin: "Toronto, Ontario, Canada",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/drake/271256"
     },
     "scorpion": {
@@ -1522,7 +1522,7 @@ const albumsdata = {
         streamUrl: "",
         born: "October 24, 1986",
         origin: "Toronto, Ontario, Canada",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/drake/271256"
     },
     "primera-musa": {
@@ -1531,12 +1531,12 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/c2/92/f7/c292f70343528ade3f2147879b5afa05.jpg",
         Year: "2024",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/9e/a7/f2/9ea7f293-83a2-5c2f-b6a9-4abf9339ce66/Job71e126c4-34d4-45f7-bacf-dcc6fb811f8f-173522201-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_338253093_1859700723-Time1723446694789.png/592x592bb.webp",
-        description: "",
+        description: "Omar Courtz, whose real name is Joshua Omar Medina Cortés, is a Puerto Rican singer and songwriter born on October 11, 1997, in Carolina, Puerto Rico. He began writing songs at a young age and released some of his earliest music through SoundCloud in 2017. His musical style combines reggaeton, Latin trap, R&B, and electronic influences, helping him establish a distinctive sound within Puerto Rico's contemporary urban music scene. He gained recognition through songs such as \"En Tu Nota\" and collaborations with artists including Anuel AA, Rauw Alejandro, and Dei V. In September 2024, he released his debut studio album, \"Primera Musa.\"",
         Tracks: "17 tracks",
         streamUrl: "",
         born: "October 11, 1997",
         origin: "Carolina, Puerto Rico",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/omar-courtz/1370744631"
     },
     "el-ultimo-baile-deluxe": {
@@ -1545,12 +1545,12 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/2a/bf/ec/2abfec96c8f36b855227979be66baded.jpg",
         Year: "2025",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f6/5e/da/f65eda18-0b1b-1905-04fe-d85ca8df0926/196873151014.jpg/592x592bb.webp",
-        description: "",
+        description: "Trueno, whose real name is Mateo Palacios Corazzina, is an Argentine rapper and songwriter born on March 25, 2002, in Buenos Aires, Argentina. He developed his musical career through freestyle competitions, becoming recognized in Argentina's hip-hop scene through events such as El Quinto Escalón and Red Bull Batalla. In 2019, he transitioned toward a professional recording career and gained international recognition with songs such as \"Mamichula,\" featuring Nicki Nicole and Bizarrap. His albums \"Atrevido,\" \"Bien o Mal,\" and \"El Último Baile\" showcase his combination of hip-hop, Latin rap, and other musical influences.",
         Tracks: "20 tracks",
         streamUrl: "",
         born: "March 25, 2002",
         origin: "La Boca, Buenos Aires, Argentina",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/trueno/269919603"
     },
     "bien-o-mal": {
@@ -1559,12 +1559,12 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/2a/bf/ec/2abfec96c8f36b855227979be66baded.jpg",
         Year: "2022",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/84/91/51849141-960a-9f89-66cd-e2dc4988a69f/196626936974.jpg/592x592bb.webp",
-        description: "",
+        description: "Trueno, whose real name is Mateo Palacios Corazzina, is an Argentine rapper and songwriter born on March 25, 2002, in Buenos Aires, Argentina. He developed his musical career through freestyle competitions, becoming recognized in Argentina's hip-hop scene through events such as El Quinto Escalón and Red Bull Batalla. In 2019, he transitioned toward a professional recording career and gained international recognition with songs such as \"Mamichula,\" featuring Nicki Nicole and Bizarrap. His albums \"Atrevido,\" \"Bien o Mal,\" and \"El Último Baile\" showcase his combination of hip-hop, Latin rap, and other musical influences.",
         Tracks: "13 tracks",
         streamUrl: "",
         born: "March 25, 2002",
         origin: "La Boca, Buenos Aires, Argentina",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/trueno/269919603"
     },
     "atrevido": {
@@ -1573,12 +1573,12 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/2a/bf/ec/2abfec96c8f36b855227979be66baded.jpg",
         Year: "2020",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/fc/85/86/fc8586c8-bc00-130f-6f75-818797148ce2/195497279401.jpg/592x592bb.webp",
-        description: "",
+        description: "Trueno, whose real name is Mateo Palacios Corazzina, is an Argentine rapper and songwriter born on March 25, 2002, in Buenos Aires, Argentina. He developed his musical career through freestyle competitions, becoming recognized in Argentina's hip-hop scene through events such as El Quinto Escalón and Red Bull Batalla. In 2019, he transitioned toward a professional recording career and gained international recognition with songs such as \"Mamichula,\" featuring Nicki Nicole and Bizarrap. His albums \"Atrevido,\" \"Bien o Mal,\" and \"El Último Baile\" showcase his combination of hip-hop, Latin rap, and other musical influences.",
         Tracks: "10 tracks",
         streamUrl: "",
         born: "March 25, 2002",
         origin: "La Boca, Buenos Aires, Argentina",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/trueno/269919603"
     },
     "los-angelitos": {
@@ -1592,7 +1592,7 @@ const albumsdata = {
         streamUrl: "",
         born: "May 25, 2002",
         origin: "Armilla, Andalusia, Spain",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/saiko/105159875"
     },
     "natsukashii-yoru": {
@@ -1606,7 +1606,7 @@ const albumsdata = {
         streamUrl: "",
         born: "May 25, 2002",
         origin: "Armilla, Andalusia, Spain",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/saiko/105159875"
     },
     "sakura": {
@@ -1620,7 +1620,7 @@ const albumsdata = {
         streamUrl: "",
         born: "May 25, 2002",
         origin: "Armilla, Andalusia, Spain",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/saiko/105159875"
     },
     "dawn-fm": {
@@ -1634,7 +1634,7 @@ const albumsdata = {
         streamUrl: "",
         born: "February 16, 1990",
         origin: "Toronto, Ontario, Canada",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/the-weeknd/479756766"
     },
     "starboy": {
@@ -1648,7 +1648,7 @@ const albumsdata = {
         streamUrl: "",
         born: "February 16, 1990",
         origin: "Toronto, Ontario, Canada",
-        socials: "No information added yet",
+        socials: "/html/noFound.html",
         artistUrl: "https://music.apple.com/do/artist/the-weeknd/479756766"
     }
 };

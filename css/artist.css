@@ -173,8 +173,7 @@ padding: 0px;
     top: 250px;
    z-index: 999;
     left: 470px;
-    /* background-color: rgb(37, 36, 36); */
-    background-color: rgb(0, 0, 0);
+    background-color: rgb(25, 25, 25);
     height: 200px;
     width: 600px;
     border-radius: 5px;
@@ -193,9 +192,8 @@ padding: 0px;
     position: absolute;
     top: 200px;
      height: 50px;
-    /* background-color: rgb(37, 36, 36); */
-    background-color: rgb(0, 0, 0);
-    border-bottom: 1px solid gray;
+    background-color:rgb(25, 25, 25);
+    border-bottom: 1px solid rgba(128, 128, 128, 0.197);
     
 }
 
@@ -208,6 +206,7 @@ padding: 0px;
     padding-left: 15px;
     width: 570px;
     overflow-wrap:break-word;
+    margin-top: 0px;
 }
 
 #description-read-more{

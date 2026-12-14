@@ -120,3 +120,27 @@ padding-right: 8px;
     color: white;
 }
 
+.album-colum{
+    display: flex;
+    justify-content: space-between;
+}
+
+#back-button{
+    background-color: rgb(37, 36, 36);
+    border: none;
+    border-radius: 10px;
+    margin-top: 50px;
+    margin-right: 70px;
+    width: 150px;
+    height: 40px;
+    cursor: pointer;
+}
+
+#back-button:hover{
+    background-color: rgba(128, 128, 128, 0.3);
+}
+
+#back-button h3{
+    color: white;
+    font-size: 18px;
+}
