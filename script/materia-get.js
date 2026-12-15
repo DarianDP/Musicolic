@@ -21,6 +21,13 @@ if(document.getElementById("profile-panel") && reviewWindow){
         document.getElementById("artist-imagen").src = reviewAlbum.artistImg;
         document.getElementById("artist-nombre").textContent = reviewAlbum.artist;
     
+
+        //es lo que cambia la url de la resena al album cuando se clickea el side review button
+        const goToAlbum = document.getElementById("go-to-album");
+        if(goToAlbum){
+            goToAlbum.setAttribute("materia-id",reviewWindow.albumId)
+        }
+         
         if (document.getElementById("holder-imagen")) {
             document.getElementById("holder-imagen").src = reviewAlbum.artistImg;
             document.getElementById("his-name").textContent = reviewAlbum.artist;

@@ -43,3 +43,61 @@
     margin-left: 85px;
     padding-top: 30px;
 }
+
+.butonsito{
+    
+    display: block;
+    width: 350px;
+    height: 50px;
+    border: none;
+    border-radius: 5px;
+    border-bottom-style: groove;
+    border-bottom-color: rgba(128, 128, 128, 0.056);
+    cursor: pointer;
+    background-color: rgb(37, 36, 36);
+
+}
+
+.butonsito h3{
+   
+}
+
+.button-side{
+    margin-top: 50px;
+}
+
+.album-container{
+    display: flex;
+}
+
+#corajon-button{
+    
+    display: flex;
+    justify-content: center;
+}
+
+#corazon-roto{
+    margin-right: 5px;
+    color: white;
+    
+}
+
+#corazon-roto.activo{
+    color: red;
+}
+
+
+
+#like-counter{
+    display: flex;
+    justify-content: center;
+}
+
+#positive,
+#negative{
+    margin-right: 5px;
+}
+
+.h3-generic{
+    color: white;
+}

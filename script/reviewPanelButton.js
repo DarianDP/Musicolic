@@ -22,6 +22,8 @@ corazonButton.addEventListener("click",() =>{
     }
 })
 
+
+
 //this is to get get the id attribute,and to go to the album
 document.addEventListener("click",(t) =>{
     const card = t.target.closest("#go-to-album")

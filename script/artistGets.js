@@ -3,7 +3,7 @@ const currenID = send.get("id");//toma el valor de id del buscador
 const buttonBio = document.getElementById("read-more"); //boton readmore
 
 const artistAlbums = albumsdata[currenID]; //toma el valor del array de los albumes
-const information = artistData[currenID];//toma el valor del array de artistas
+ 
 
 if (artistAlbums){
     const artistAlbumes = Object.entries(albumsdata)
