@@ -1754,11 +1754,3 @@ const reviewdata = {
     
 };
 
-const artistData = {
-    "kendrick-lamar":{
-    born:"June 17, 1987",
-    origin:"Compton, California, United States",
-    socials:"https://www.instagram.com/kendricklamar/",
-    artistUrl:"https://music.apple.com/do/artist/kendrick-lamar/368183298"      
-    }
-};

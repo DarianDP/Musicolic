@@ -18,6 +18,8 @@
     <script src="/script/user-navigation-backup.js" defer></script>
       <script src="/script/releaseButton.js" defer></script>
       <script src="/script/reviewPanelButton.js" defer></script>
+      <script src="/script/reviewPanelSend.js" defer></script>
+
 
     <link rel="icon" href="/css/img/mini-logo.png" >
     <title>Reviews</title>
@@ -153,10 +155,12 @@
     <div class="division"></div>
 
     <div>
+
+        <div>
         <div class="review-section"> <!--contenedor ajustable de la resena-->
-            <img src="" alt="" id="profile-panel">
+            <img src="" alt="" id="profile-panel"><!--profile photo-->
             
-            <div class="pruebita">
+            <div class="pruebita"><!--informacion de la resena container-->
             <div class="nombresito">
                 <h4>Review by</h4>
                 <h4 id="username"></h4>
@@ -190,9 +194,28 @@
 
             </div>
 
-            
+            <div class="button-interactions"><!--apartado derecho de botones-->
+           
+            <button class="side-button" id="like-button">
+                <h3 id="corazon" class="corajon">&#9829</h3>
+                <h3>Like review</h3>
+            </button>
+
+            <button class="side-button"  id="likes">
+                <h3 id="0">0</h3>
+                <h3 hidden id="1">1</h3>
+                <h3>Likes</h3>
+            </button>
+
+            <button class="side-button" id="go-to-album"><h3>Go to album</h3></button>
+            </div
 
         </div>
+
+        
+
+        
+
     </div>
 
    <div class="cards-container">
