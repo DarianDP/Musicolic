@@ -27,9 +27,12 @@
 
 .data-container{
     display: flex;
+    
     margin-left: 110px;
     margin-top: 70px;
 }
+
+
 
 .user-information-img{
     margin-right: 30px;
@@ -58,9 +61,7 @@
 
 }
 
-.butonsito h3{
-   
-}
+
 
 .button-side{
     margin-top: 50px;
@@ -100,4 +101,34 @@
 
 .h3-generic{
     color: white;
+}
+
+#devuelvetePa{
+     background-color: rgb(37, 36, 36);
+    border: none;
+    border-radius: 10px;
+    margin-top: 0px;
+    margin-right: 70px;
+    width: 150px;
+    height: 40px;
+    cursor: pointer;
+    
+
+    
+}
+
+#devuelvetePa:hover{
+    background-color: rgba(128, 128, 128, 0.3);
+}
+
+#devuelvetePa h3{
+    color: white;
+    font-size: 18px;
+    margin: 0px;
+    
+}
+
+.button-margin{
+    margin-left:650px;
+    
 }

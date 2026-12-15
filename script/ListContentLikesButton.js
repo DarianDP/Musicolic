@@ -15,3 +15,11 @@ botonLike.addEventListener("click",() =>{
         apagaToJoan.style.display = "flex"
     }
 })
+
+//the back button system
+
+const backBro = document.getElementById("devuelvetePa");
+
+backBro.addEventListener("click",() =>{
+    history.back();
+})

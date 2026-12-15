@@ -1033,4 +1033,12 @@ color:darkgray;
     z-index: 1000;
 }
 
+/* about section */
+.line-to-divide{
+    /* background-color: white; */
+    height: 60px;
+    border-bottom-style:inset;
+    border-bottom-color: beige;
+    border-bottom-width: 1px;
+}
 
