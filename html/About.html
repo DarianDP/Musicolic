@@ -11,9 +11,63 @@
 <body>
     <nav>
         <div class="line-to-divide">
-
+            <img src="/css/img/Logo with letters.png" alt="" id="logaso"><!--header con el logo y la linea-->
         </div>
     </nav>
+
+
+
+    <main>
+        <div class="first-part"> <!--contenedor principal de la primera parte-->
+        <div class="logo-main">
+            <img src="/css/img/Orbiting_Music_Emblem-removebg-preview.png" alt="" id="mini-logo">
+        </div>
+
+        <div class="acerca-de"><!--descripcion-->
+            <h1>Acerca de Musicolic</h1>
+            <h4>Te damos la bienvenida a Musicolic, tu espacio digital dedicado a la crítica, el análisis y el descubrimiento musical para oyentes apasionados de todo el mundo.</h4>
+        </div>
+
+        </div>
+
+        <div class="first-part"> <!--apartado de vision(se reutiliza por vago)-->
+            <div class="acerca-de">
+                <h2>Visión</h2>
+                <h4>Convertirnos en la referencia imprescindible para los amantes de la música, impulsando una cultura de escucha crítica, auténtica y libre de algoritmos.</h4>
+            </div>
+        </div>
+
+         <div class="first-part"> <!--apartado de mision(se reutiliza por vago)-->
+            <div class="acerca-de">
+                <h2>Misión</h2>
+                <h4>La misión de Musicolic es sencilla: conectar a los oyentes con la música que realmente importa a través de reseñas honestas, análisis profundos y recomendaciones curadas que enriquezcan su experiencia sonora.</h4>
+            </div>
+        </div>
+
+         <div class="first-part"> <!--apartado de quienes somo aunque realmente es soy,nama soy uno =>(se reutiliza por vago)-->
+            <div class="acerca-de">
+                <h2>¿Quiénes somos?</h2>
+                <h4>Musicolic nació de la pasión por explorar cada detalle detrás de un álbum, desde la producción hasta las letras, con el objetivo de darle a cada lanzamiento el contexto que merece.
+
+Actualmente, Musicolic funciona como una plataforma independiente de contenido editorial y comunidad musical, ofreciendo reseñas de lanzamientos actuales, retrospectivas de discos clásicos y espacios de debate para quienes viven la música con intensidad.</h4>
+            </div>
+        </div>
+    </main>
+
+        <script> //make the logos come back to the main page
+        const imgRedirect = document.getElementById("logaso");
+        const miniLogo = document.getElementById("mini-logo");
+
+        imgRedirect.addEventListener("click",() =>{
+            window.location.href = `/html/home.html`
+        })
+
+        miniLogo.addEventListener("click",() =>{
+            window.location.href = `/html/home.html`
+        })
+
+        
+    </script>
     
 </body>
 </html>

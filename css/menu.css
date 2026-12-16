@@ -1040,5 +1040,73 @@ color:darkgray;
     border-bottom-style:inset;
     border-bottom-color: beige;
     border-bottom-width: 1px;
+
+    
+    overflow: hidden;
+}
+
+#logaso{
+    margin-left: 100px;
+    height: 60px;
+    width: 200px;
+    cursor: pointer;
+
+}
+
+#logaso:hover{
+   transform: scale(1.1);
+   filter:brightness(1.1);
+   
+}
+
+
+
+
+
+.first-part{
+    text-align: center;
+    margin-bottom: 120px;
+     
+}
+
+.logo-main{
+   margin-top: 20px;
+ 
+   
+}
+
+.acerca-de h1,
+.acerca-de h4,
+.acerca-de h2{
+    
+    font-weight: normal;
+   margin: auto;
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.acerca-de h4{
+    width: 700px;
+   margin-top: 20px;
+    height: auto;
+    
+}
+
+
+#mini-logo{
+    
+    margin: 0px;
+   height: 150px;
+    width: 150px;  
+    cursor: pointer;
+}
+
+#mini-logo:hover{
+     transform: scale(1.1);
+   filter:brightness(1.1);
+}
+
+.acerca-de h4{
+    white-space: pre-wrap;
 }
 
