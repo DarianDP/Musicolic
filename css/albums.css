@@ -502,3 +502,20 @@ background-color: rgba(255, 255, 46, 0.9);
     animation: backgroundkiller 0.2s ease forwards ;
 }
 
+.tracklist h2{
+color: white;
+}
+
+.tracks-background{
+    background-color: rgb(37, 36, 36);
+    width: 800px;
+    height: 100px;
+    /* height: auto; */
+    border-radius: 10px;
+}
+
+.tracklist{
+
+    margin-top: 30px;
+    margin-left: 150px;
+}

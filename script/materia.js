@@ -1,18 +1,18 @@
 const albumsdata = {
-    "corsa": {
-        title: "Corsa",
-        artist: "Eladio Carrion",
-        artistImg: "https://i.pinimg.com/1200x/45/49/16/45491688ae914003f17bc360b76008d3.jpg",
-        Year: "2026",
-        cover: "/css/img/corsa.jpeg",
-        description: "Eladio Carrión Morales[1] (born November 14, 1994) is an American rapper and songwriter of Latin trap and reggaeton. In 2023, he won the Latin Grammy for Best Rap/Hip Hop Song for Me Gustas Natural.",
-        Tracks: "15 tracks",
-        streamUrl: "https://music.apple.com/do/album/corsa/1895766650",
-        born: "November 14, 1994",
-        origin: "Kansas City, Kansas, United States",
-        socials: "/html/noFound.html",
-        artistUrl: "https://music.apple.com/do/artist/eladio-carrión/1024801206"
-    },
+        "corsa": {
+            title: "Corsa",
+            artist: "Eladio Carrion",
+            artistImg: "https://i.pinimg.com/1200x/45/49/16/45491688ae914003f17bc360b76008d3.jpg",
+            Year: "2026",
+            cover: "/css/img/corsa.jpeg",
+            description: "Eladio Carrión Morales[1] (born November 14, 1994) is an American rapper and songwriter of Latin trap and reggaeton. In 2023, he won the Latin Grammy for Best Rap/Hip Hop Song for Me Gustas Natural.",
+            Tracks: "15 tracks",
+            streamUrl: "https://music.apple.com/do/album/corsa/1895766650",
+            born: "November 14, 1994",
+            origin: "Kansas City, Kansas, United States",
+            socials: "/html/noFound.html",
+            artistUrl: "https://music.apple.com/do/artist/eladio-carrión/1024801206"
+        },
     "atp": {
         title: "ATP",
         artist: "NSQK",
@@ -118,12 +118,30 @@ const albumsdata = {
         Year: "2015",
         cover: "/css/img/to pinp.jpeg",
         description: "Kendrick Lamar Duckworth is an American rapper and songwriter. Rooted in West Coast hip-hop, his music features conscious, introspective lyrics, with political criticism and social commentary concerning African-American culture. Music journalists have listed Lamar among the greatest rappers of all time. In 2018, he became the first musician outside of the classical and jazz genres to receive the Pulitzer Prize for Music.A landmark album blending jazz, funk and hip-hop, dealing with race, fame and identity.",
-        Tracks: "16 tracks",
         streamUrl: "https://music.apple.com/do/album/to-pimp-a-butterfly/1440828886",
         born: "June 17, 1987",
         origin: "Compton, California, United States",
         socials: "https://www.instagram.com/kendricklamar/",
-        artistUrl: "https://music.apple.com/do/artist/kendrick-lamar/368183298"
+        artistUrl: "https://music.apple.com/do/artist/kendrick-lamar/368183298",
+        tracklist: [
+    { number: 1, title: "Wesley's Theory (feat. George Clinton & Thundercat)", duration: "4:47" },
+    { number: 2, title: "For Free? (Interlude)", duration: "2:10" },
+    { number: 3, title: "King Kunta", duration: "3:54" },
+    { number: 4, title: "Institutionalized (feat. Bilal, Anna Wise & Snoop Dogg)", duration: "4:31" },
+    { number: 5, title: "These Walls (feat. Bilal, Anna Wise & Thundercat)", duration: "5:00" },
+    { number: 6, title: "u", duration: "4:28" },
+    { number: 7, title: "Alright", duration: "3:39" },
+    { number: 8, title: "For Sale? (Interlude)", duration: "4:51" },
+    { number: 9, title: "Momma", duration: "4:43" },
+    { number: 10, title: "Hood Politics", duration: "4:52" },
+    { number: 11, title: "How Much a Dollar Cost (feat. James Fauntleroy & Ronald Isley)", duration: "4:21" },
+    { number: 12, title: "Complexion (A Zulu Love) [feat. Rapsody]", duration: "4:23" },
+    { number: 13, title: "The Blacker the Berry", duration: "5:28" },
+    { number: 14, title: "You Ain't Gotta Lie (Momma Said)", duration: "4:01" },
+    { number: 15, title: "i", duration: "5:36" },
+    { number: 16, title: "Mortal Man", duration: "12:07" }
+]
+        
     },
     "omakase": {
         title: "OMAKASE",
