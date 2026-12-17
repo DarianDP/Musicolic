@@ -17,7 +17,9 @@
     <script src="/script/user-navigation-backup.js" defer></script>
     <script src="/script/ratingsButton.js" defer></script>
     <script src="/script/patraButton.js" defer></script>
+    <script src="/script/artistGets.js" defer></script>
 
+    <link rel="icon" href="/css/img/mini-logo.png" >
     <title>Artist</title>
 </head>
 <body>
@@ -116,24 +118,40 @@
     
     </div>
     
-    <div class="album-data">
+    <div class="album-data"> <!--artist information container-->
         <div id="album-divisor"></div>
 
         <div class="album-data-header">
             <div class="album-information">
                
-                <img src="" id="holder-imagen" alt="">
+                <img src="" id="holder-imagen" alt=""> <!--imagen del artista-->
 
                
                 <div class="extra-album-information">
-                    <h1 id="album-name2"></h1>
+                    <h1 id="album-name2"></h1> <!--nombre del artista(si se que no tiene que ver con el nombre de la clase)-->
 
-                    <div class="flex-extra-row">
-                   
-                    <p id="tracks-cantidad2"></p>
+                    <div class="flex-extra-row"> <!--contenedor de bio-->
+                    <p id="tracks-cantidad2"></p> <!--BIO-->
                     </div>
-                    
-                    <div class="extra-roow-artist">
+                     <button id="read-more">Read more...</button> <!--button of read more-->
+                     
+                     <div id="shadow-background" hidden></div>
+                     <div class="read-more-container" hidden ><!--contenedor de cuadro morebio-->
+                        <div class="readmore" id="artist-read-more"><!--container of artist name-->
+                            <div></div><!--auxiliar para acomodar las cosas-->
+                            <h2 id="name-artist"></h2> <!--artist name-->
+                            <button id="eki">X</button>
+                             
+                        </div> 
+
+                        <div  class="readmore" id="description-read-more"><!--container of actual bio-->
+                            <p id="readmore-description"></p> <!--description-->
+                        </div> 
+                     </div>
+
+                 
+
+                    <div class="extra-roow-artist"> <!--en verdad no me acuerdo que hace esto-->
                         <!-- <img src="" id="artist-img" alt="">
                         <p id="artist-name"></p> -->
                     </div>
@@ -165,6 +183,49 @@
             </div>
         </div>
     </div>
+
+    <div class="discography"><!--el contenedor principal del apartado de discografia-->
+        <div id="discography-title"><!--dicography title-->
+            <h2>Discography</h2>
+        </div>
+
+        <div class="albums-container" id="actual-container"> <!--main container div(background)-->
+        </div>
+
+        <div class="colum-buttons"> <!--columna derecha de botones-->
+            
+            <a href="" id="artist-link" >
+            <button class="right-button">
+                <h3>Listen on streaming</h3>
+            </button>
+            </a>
+
+            <button class="right-button">
+                <h3>Add artist to a list</h3>
+            </button>
+        </div>
+
+        <div class="infromation-artist"> <!--columna de informacion-->
+            
+            <h2>information</h2> <!--titulo-->
+            <div  class="personal">
+                <h3>Born</h3>
+                <p id="born">No information added</p>
+            </div>
+            <div  class="personal">
+                <h3>Origin</h3>
+                <p id="origin">No information added</p>
+            </div>
+            <div id="separation" class="personal"> <!--id only of down space-->
+                <h3>Socials</h3>
+                <a id="socials">No information added</a>
+            </div>
+        </div>
+    </div>
+
+    
+
+            
 
 
      <div class="cards-container">

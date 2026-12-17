@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="icon" href="/css/img/mini-logo.png" >
+    <title>Coming soon</title>
+</head>
+<body>
+
+    <h1 id="mybad">Comming soon</h1>
+    <button  id="dalepatra">Go Back</button>
+    <audio src="/css/sound/Fahhh-SoundEffectPro.mp3" id="pra"></audio>
+
+    <style>
+        body{
+            margin-top: 200px;
+            text-align: center;
+        }
+        #mybad{
+            font-size: 50px;
+        }
+
+        #dalepatra{
+            border: none;
+            border-radius: 10px;
+            color: white;
+            background-color: gray;
+            font-size: 20px;
+            cursor: pointer;
+            width: 500px;
+            height: 50px;
+        }
+
+        #dalepatra:hover{
+            background-color: yellow;
+            color: black;
+        }
+    </style>
+
+    <script>
+        const peo = document.getElementById("dalepatra");
+        const pru = document.getElementById("pra");
+
+        peo.addEventListener("click",() =>{
+            pru.currentTime = 0;
+            pru.play();
+        })
+
+        pru.addEventListener("ended",() =>{
+            history.back();
+        })
+    </script>
+</body>
+</html>

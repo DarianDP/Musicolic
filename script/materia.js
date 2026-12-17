@@ -7,7 +7,11 @@ const albumsdata = {
         cover: "/css/img/corsa.jpeg",
         description: "Eladio Carrión Morales[1] (born November 14, 1994) is an American rapper and songwriter of Latin trap and reggaeton. In 2023, he won the Latin Grammy for Best Rap/Hip Hop Song for Me Gustas Natural.",
         Tracks: "15 tracks",
-        streamUrl: "https://music.apple.com/do/album/corsa/1895766650"
+        streamUrl: "https://music.apple.com/do/album/corsa/1895766650",
+        born: "November 14, 1994",
+        origin: "Kansas City, Kansas, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/eladio-carrión/1024801206"
     },
     "atp": {
         title: "ATP",
@@ -17,7 +21,11 @@ const albumsdata = {
         cover: "/css/img/atp.jpeg",
         description: "Nsqk (Rodrigo Torres de la Garza) is a Mexican rapper, singer‑songwriter, and producer born on 27 April 1998 in Monterrey, known for blending pop urbano, R&B, reggaeton, hip hop, and EDM.",
         Tracks: "17 tracks",
-        streamUrl: ""
+        streamUrl: "",
+        born: "April 27, 1998",
+        origin: "Monterrey, Mexico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/nsqk/1480741185"
     },
     "utopia": {
         title: "Utopia",
@@ -27,7 +35,11 @@ const albumsdata = {
         cover: "/css/img/utopia.jpeg",
         description: "Jacques Bermon Webster II, known professionally as Travis Scott, is an American rapper, singer-songwriter, and record producer. Scott has had five number-one hits on the U.S. Billboard Hot 100 chart, along with a total of over one hundred charting songs. In addition to ten Grammy Award nominations, he has won a Latin Grammy Award, Billboard Music Award, MTV Video Music Award, and several BET Hip Hop Awards. Scott is known for his dynamic live performances, eclectic musical style and fashion, while taking influences from artists including Kanye West and Kid Cudi.",
         Tracks: "19 tracks",
-        streamUrl: "https://music.apple.com/do/album/utopia/1699712635"
+        streamUrl: "https://music.apple.com/do/album/utopia/1699712635",
+        born: "April 30, 1991",
+        origin: "Houston, Texas, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/travis-scott/549236696"
     },
     "data": {
         title: "Data",
@@ -37,7 +49,11 @@ const albumsdata = {
         cover: "/css/img/data.jpeg",
         description: "Marco Efraín Masís Fernández, known professionally as Tainy, is a Puerto Rican record producer, songwriter and recording engineer. Born and raised in San Juan, Puerto Rico, he entered the world of reggaeton with his work on Mas Flow 2 by Luny Tunes. A repeated Grammy and BMI Award winner, Tainy has produced for artists including Wisin & Yandel, Janet Jackson, and Jennifer Lopez. His debut EP, Neon16 Tape: The Kids That Grew Up on Reggaeton (2020), consists of tracks with several other artists.",
         Tracks: "22 tracks",
-        streamUrl: "https://music.apple.com/do/album/data/1709197767"
+        streamUrl: "https://music.apple.com/do/album/data/1709197767",
+        born: "August 9, 1989",
+        origin: "San Juan, Puerto Rico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/tainy/193167653"
     },
     "mr-morale": {
         title: "Mr. Morale & The Big Steppers",
@@ -47,7 +63,11 @@ const albumsdata = {
         cover: "/css/img/mr moreale.jpeg",
         description: "Kendrick Lamar Duckworth is an American rapper and songwriter. Rooted in West Coast hip-hop, his music features conscious, introspective lyrics, with political criticism and social commentary concerning African-American culture. Music journalists have listed Lamar among the greatest rappers of all time. In 2018, he became the first musician outside of the classical and jazz genres to receive the Pulitzer Prize for Music.",
         Tracks: "18 tracks",
-        streamUrl: "https://music.apple.com/do/album/mr-morale-the-big-steppers/1626195790"
+        streamUrl: "https://music.apple.com/do/album/mr-morale-the-big-steppers/1626195790",
+        born: "June 17, 1987",
+        origin: "Compton, California, United States",
+        socials: "https://www.instagram.com/kendricklamar/",
+        artistUrl: "https://music.apple.com/do/artist/kendrick-lamar/368183298"
     },
     "life-of-a-showgirl-encore": {
         title: "The Life of a Showgirl: The Encore",
@@ -57,7 +77,11 @@ const albumsdata = {
         cover: "/css/img/taylor.jpeg",
         description: "aylor Alison Swift is an American singer-songwriter and video director. An influential figure in popular culture, Swift is known for her autobiographical songwriting and artistic reinventions. She is the highest-grossing live music artist, the wealthiest female musician, and one of the best-selling music artists of all time.",
         Tracks: "12 tracks",
-        streamUrl: ""
+        streamUrl: "",
+        born: "December 13, 1989",
+        origin: "West Reading, Pennsylvania, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/taylor-swift/159260351"
     },
     "debi-tirar-mas-fotos": {
         title: "DeBÍ TiRAR MáS FOToS",
@@ -67,7 +91,11 @@ const albumsdata = {
         cover: "/css/img/dbtm.jpeg",
         description: "Benito Antonio Martínez Ocasio, known professionally as Bad Bunny, is a Puerto Rican rapper, singer, and record producer. Dubbed the King of Latin Trap, he is widely credited with helping Spanish-language rap reach mainstream global popularity and is considered one of the greatest Latino rappers of all time. Music critics have also noted Bad Bunny's role in broadening the international appeal of Latin urban music by incorporating elements of salsa, rock, and other Latin genres into his recordings.A tribute to Puerto Rican culture, mixing reggaeton with plena, salsa and traditional island sounds.",
         Tracks: "17 tracks",
-        streamUrl: ""
+        streamUrl: "",
+        born: "March 10, 1994",
+        origin: "Vega Baja, Puerto Rico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/bad-bunny/1126808565"
     },
     "mosca": {
         title: "mosca",
@@ -77,7 +105,11 @@ const albumsdata = {
         cover: "/css/img/mosca.jpeg",
         description: "Nsqk (Rodrigo Torres de la Garza) is a Mexican rapper, singer‑songwriter, and producer born on 27 April 1998 in Monterrey, known for blending pop urbano, R&B, reggaeton, hip hop, and EDM.",
         Tracks: "18 tracks",
-        streamUrl: "https://music.apple.com/do/album/mosca/6813620396"
+        streamUrl: "https://music.apple.com/do/album/mosca/6813620396",
+        born: "April 27, 1998",
+        origin: "Monterrey, Mexico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/nsqk/1480741185"
     },
     "to-pimp-a-butterfly": {
         title: "To Pimp A Butterfly",
@@ -87,7 +119,11 @@ const albumsdata = {
         cover: "/css/img/to pinp.jpeg",
         description: "Kendrick Lamar Duckworth is an American rapper and songwriter. Rooted in West Coast hip-hop, his music features conscious, introspective lyrics, with political criticism and social commentary concerning African-American culture. Music journalists have listed Lamar among the greatest rappers of all time. In 2018, he became the first musician outside of the classical and jazz genres to receive the Pulitzer Prize for Music.A landmark album blending jazz, funk and hip-hop, dealing with race, fame and identity.",
         Tracks: "16 tracks",
-        streamUrl: "https://music.apple.com/do/album/to-pimp-a-butterfly/1440828886"
+        streamUrl: "https://music.apple.com/do/album/to-pimp-a-butterfly/1440828886",
+        born: "June 17, 1987",
+        origin: "Compton, California, United States",
+        socials: "https://www.instagram.com/kendricklamar/",
+        artistUrl: "https://music.apple.com/do/artist/kendrick-lamar/368183298"
     },
     "omakase": {
         title: "OMAKASE",
@@ -97,7 +133,11 @@ const albumsdata = {
         cover: "/css/img/omakase.jpeg",
         description: "Jorge Álvaro Díaz Rodríguez, known professionally as Álvaro Díaz, is a Puerto Rican rapper, singer, and songwriter blending Latin trap, reggaeton, and alternative influences. Emerging with Hato Rey (2015), he gained mainstream success with Felicilandia (2021) and the Latin Grammy-nominated Sayonara (2024). A Neon16 artist, he’s collaborated with Rauw Alejandro, Tainy, and Feid, earning accolades like Top New Artist (Male) at the 2022 Premios Tu Música Urbano.",
         Tracks: "16 tracks",
-        streamUrl: "https://music.apple.com/do/album/omakase/6771082594"
+        streamUrl: "https://music.apple.com/do/album/omakase/6771082594",
+        born: "July 25, 1995",
+        origin: "San Juan, Puerto Rico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/%C3%A1lvaro-d%C3%ADaz/7044841"
     },
     "las-leyendas-nunca-mueren": {
         title: "Las Leyendas Nunca Mueren",
@@ -107,7 +147,11 @@ const albumsdata = {
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/22/be/4c/22be4cc5-a7f2-eadc-359b-e338fbe3d7ee/196292821857.jpg/592x592bb.webp",
         description: "Anuel AA is a Puerto Rican rapper and singer known as a pioneer of Latin trap. His breakthrough album Real Hasta la Muerte was released in 2018 after his imprisonment and achieved major commercial success. He later released Emmanuel and collaborated on hits including “China.” He won the 2019 Billboard Latin Music Award for New Artist of the Year and has faced legal troubles and public feuds.",
         Tracks: "16 tracks",
-        streamUrl: ""
+        streamUrl: "",
+        born: "November 26, 1992",
+        origin: "Carolina, Puerto Rico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/anuel-aa/996166916"
     },
     "yhlqmdlg": {
         title: "YHLQMDLG",
@@ -117,7 +161,11 @@ const albumsdata = {
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/84/ed/02/84ed029b-6381-ccff-753e-12a125737f73/Job78daa6f5-9f28-4373-abbb-96eb4e16655c-108238557-PreviewImage_PreviewImageIntermediate_preview_image_nonvideo-Time1607901997890.png/592x592bb.webp",
         description: "Benito Antonio Martínez Ocasio, known professionally as Bad Bunny, is a Puerto Rican rapper, singer, and record producer. Dubbed the King of Latin Trap, he is widely credited with helping Spanish-language rap reach mainstream global popularity and is considered one of the greatest Latino rappers of all time. Music critics have also noted Bad Bunny's role in broadening the international appeal of Latin urban music by incorporating elements of salsa, rock, and other Latin genres into his recordings.",
         Tracks: "20 tracks",
-        streamUrl: "https://music.apple.com/do/album/yhlqmdlg/1500776322"
+        streamUrl: "https://music.apple.com/do/album/yhlqmdlg/1500776322",
+        born: "March 10, 1994",
+        origin: "Vega Baja, Puerto Rico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/bad-bunny/1126808565"
     },
     "timelezz": {
         title: "Timelezz",
@@ -127,7 +175,11 @@ const albumsdata = {
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/80/5b/07/805b070d-28f7-67ca-0c79-a91201a12737/21UMGIM70562.rgb.jpg/592x592bb.webp",
         description: "Jesús Nieves Cortés, mejor conocido como Jhay Cortez o JHAYCO, es un cantante, compositor y productor puertorriqueño, actualmente firmado por House Of Haze y N&E Entertainment en unión con Universal Music Latino.",
         Tracks: "17 tracks",
-        streamUrl: "https://music.apple.com/do/album/timelezz-apple-music-edition/1584218327"
+        streamUrl: "https://music.apple.com/do/album/timelezz-apple-music-edition/1584218327",
+        born: "April 9, 1993",
+        origin: "Río Piedras, San Juan, Puerto Rico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/jhayco/1275242928"
     },
     "sauce-boyz": {
         title: "Sauce Boyz",
@@ -137,7 +189,11 @@ const albumsdata = {
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f1/8e/86/f18e8699-3a9e-982f-3d89-56abda3c52f4/194491874995.jpg/592x592bb.webp",
         description: "Eladio Carrión Morales[1] (born November 14, 1994) is an American rapper and songwriter of Latin trap and reggaeton. In 2023, he won the Latin Grammy for Best Rap/Hip Hop Song for Me Gustas Natural.",
         Tracks: "16 tracks",
-        streamUrl: ""
+        streamUrl: "",
+        born: "November 14, 1994",
+        origin: "Kansas City, Kansas, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/eladio-carrión/1024801206"
     },
     "sen2-kbrn-vol-2": {
         title: "SEN2 KBRN, VOL. 2",
@@ -147,7 +203,11 @@ const albumsdata = {
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c8/0a/36/c80a3684-20c2-13e0-9b9c-c29e3ac0cebf/197187385300.jpg/592x592bb.webp",
         description: "Eladio Carrión Morales[1] (born November 14, 1994) is an American rapper and songwriter of Latin trap and reggaeton. In 2023, he won the Latin Grammy for Best Rap/Hip Hop Song for Me Gustas Natural.",
         Tracks: "10 tracks",
-        streamUrl: ""
+        streamUrl: "",
+        born: "November 14, 1994",
+        origin: "Kansas City, Kansas, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/eladio-carrión/1024801206"
     },
     "blonde": {
         title: "Blonde",
@@ -155,9 +215,13 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/1200x/88/a9/f4/88a9f4715d57628afb17d122372c1cf8.jpg",
         Year: "2016",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/45/68/bb4568f3-68cd-619d-fbcb-4e179916545d/BlondCover-Final.jpg/592x592bb.webp",
-        description: "An experimental R&B album about love, memory and identity.",
+        description: "Frank Ocean, born Christopher Edwin Breaux on October 28, 1987, in Long Beach, California, is an American singer, songwriter, and record producer. He initially gained recognition as a songwriter before becoming associated with the hip-hop collective Odd Future. His 2011 mixtape \"nostalgia, ULTRA\" introduced his distinctive approach to songwriting and alternative R&B. He received widespread critical acclaim with his debut studio album \"Channel Orange\" in 2012, followed by \"Blonde\" in 2016. His music is known for its introspective lyrics, unconventional song structures, and combination of R&B, soul, and experimental pop.",
         Tracks: "17 tracks",
-        streamUrl: ""
+        streamUrl: "",
+        born: "October 28, 1987",
+        origin: "Long Beach, California, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/frank-ocean/442122051"
     },
     "revolver": {
         title: "Revolver",
@@ -165,9 +229,13 @@ const albumsdata = {
         artistImg: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/The_Beatles_1963_Dezo_Hoffman_Capitol_Records_press_photo_2.jpg/960px-The_Beatles_1963_Dezo_Hoffman_Capitol_Records_press_photo_2.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
         Year: "1966",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Video122/v4/e3/9e/0e/e39e0e04-8559-81ae-d59d-fc6bb9abe6a9/Job4258ed0c-a972-408f-a84c-fb3d2151f054-138242655-PreviewImage_preview_image_nonvideo_sdr-Time1666967630606.png/592x592bb.webp",
-        description: "The Beatles were an English rock band formed in Liverpool in 1960. The band comprised John Lennon, Paul McCartney, George Harrison and Ringo Starr. They are regarded as the most influential band in popular music and were integral to the development of 1960s counterculture and the recognition of popular music as an art form",
+        description: "The Beatles were a British rock band formed in Liverpool, England, in 1960. The group consisted of John Lennon, Paul McCartney, George Harrison, and Ringo Starr. They became one of the most influential and commercially successful bands in music history, transforming popular music through their songwriting, musical experimentation, and cultural impact. Their discography includes internationally recognized albums such as \"Rubber Soul,\" \"Revolver,\" \"Sgt. Pepper's Lonely Hearts Club Band,\" and \"Abbey Road.\" Their influence extended beyond music, helping shape popular culture during the 1960s.",
         Tracks: "14 tracks",
-        streamUrl: ""
+        streamUrl: "",
+        born: "1960",
+        origin: "Liverpool, England",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/the-beatles/136975"
     },
     "thriller": {
         title: "Thriller",
@@ -177,7 +245,11 @@ const albumsdata = {
         cover: "https://upload.wikimedia.org/wikipedia/en/5/55/Michael_Jackson_-_Thriller.png",
         description: "Michael Joseph Jackson was an American singer, songwriter, dancer, and philanthropist. Dubbed the King of Pop, he is widely regarded as one of the most significant cultural figures of the 20th century. His musical achievements broke American racial barriers and made him a dominant figure worldwide. Through his songs, music videos, concerts, and fashion, he transformed visual performance in popular music, popularizing street dance moves such as the moonwalk, the robot, and the anti-gravity lean. Jackson is often deemed the greatest entertainer of all time.",
         Tracks: "9 tracks",
-        streamUrl: ""
+        streamUrl: "",
+        born: "August 29, 1958",
+        origin: "Gary, Indiana, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/michael-jackson/32940"
     },
     "ok-computer": {
         title: "OK Computer",
@@ -185,9 +257,13 @@ const albumsdata = {
         artistImg: "https://th.bing.com/th/id/OIP.atAtU2mhuwh8sL8yVm5gRwHaE2?w=294&h=193&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
         Year: "1997",
         cover: "https://upload.wikimedia.org/wikipedia/en/b/ba/Radioheadokcomputer.png",
-        description: "Radiohead are an English rock band formed in Abingdon, Oxfordshire, in 1985. The members are Thom Yorke (vocals, guitar, keyboards); brothers Jonny Greenwood (guitar, keyboards) and Colin Greenwood (bass); Ed O'Brien (guitar, backing vocals); and Philip Selway (drums). They have worked with the producer Nigel Godrich and the cover artist Stanley Donwood since 1994. Radiohead's experimental approach is credited with advancing the sound of alternative rock.",
+        description: "Radiohead are an English rock band formed in Abingdon, Oxfordshire, in 1985. The group consists of Thom Yorke, Jonny Greenwood, Colin Greenwood, Ed O'Brien, and Philip Selway. They first achieved international success with their 1992 single \"Creep\" and later developed a distinctive musical identity through experimentation with alternative rock, electronic music, and other genres. Their albums \"OK Computer,\" \"Kid A,\" and \"In Rainbows\" received widespread critical recognition and helped establish them as one of the most influential alternative rock bands of their generation.",
         Tracks: "12 tracks",
-        streamUrl: ""
+        streamUrl: "",
+        born: "1985",
+        origin: "Abingdon, Oxfordshire, England",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/radiohead/657515"
     },
     "good-kid-maad-city": {
         title: "good kid, m.A.A.d city",
@@ -197,7 +273,11 @@ const albumsdata = {
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ba/c3/c5/bac3c531-dc7e-d0da-d785-fe9f17219950/12UMGIM52990.rgb.jpg/592x592bb.webp",
         description: "Kendrick Lamar Duckworth is an American rapper and songwriter. Rooted in West Coast hip-hop, his music features conscious, introspective lyrics, with political criticism and social commentary concerning African-American culture. Music journalists have listed Lamar among the greatest rappers of all time. In 2018, he became the first musician outside of the classical and jazz genres to receive the Pulitzer Prize for Music.",
         Tracks: "12 tracks",
-        streamUrl: "https://music.apple.com/do/album/good-kid-m-a-a-d-city-deluxe/1440873524"
+        streamUrl: "https://music.apple.com/do/album/good-kid-m-a-a-d-city-deluxe/1440873524",
+        born: "June 17, 1987",
+        origin: "Compton, California, United States",
+        socials: "https://www.instagram.com/kendricklamar/",
+        artistUrl: "https://music.apple.com/do/artist/kendrick-lamar/368183298"
     },
     "my-beautiful-dark-twisted-fantasy": {
         title: "My Beautiful Dark Twisted Fantasy",
@@ -207,7 +287,11 @@ const albumsdata = {
         cover: "https://upload.wikimedia.org/wikipedia/en/f/f0/My_Beautiful_Dark_Twisted_Fantasy.jpg",
         description: "Kanye West, born June 8, 1977, in Atlanta and raised in Chicago, is a defining figure in modern music and culture. A rapper, producer, fashion designer, and entrepreneur, he first gained prominence producing for major artists like Jay-Z, most notably contributing to The Blueprint (2001), before stepping into the spotlight with his debut album The College Dropout in 2004.",
         Tracks: "13 tracks",
-        streamUrl: "https://music.apple.com/do/album/mr-morale-the-big-steppers/1626195790"
+        streamUrl: "https://music.apple.com/do/album/mr-morale-the-big-steppers/1626195790",
+        born: "June 8, 1977",
+        origin: "Atlanta, Georgia, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/kanye-west/2715720"
     },
     "dark-side-of-the-moon": {
         title: "The Dark Side of the Moon",
@@ -217,7 +301,11 @@ const albumsdata = {
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/20/54/81/20548113-2f45-d2a3-4642-05c9cf228923/OBJECT_PROXY6faf117b-eae5-42c5-85fd-771894503048_KEY_FRAME_OUTPUT_0_OBJECT_PROXY6faf117b-eae5-42c5-85fd-771894503048.png/592x592bb.webp",
         description: "Pink Floyd are an English rock band formed in London in 1965 by Syd Barrett (guitar, vocals), Nick Mason (drums), Roger Waters (bass guitar, vocals) and Richard Wright (keyboards, vocals). David Gilmour (guitar, vocals) joined in 1967. Gaining an early underground following as one of the first British psychedelic groups, Pink Floyd were distinguished by their extended compositions, sonic experiments, philosophical lyrics, and elaborate live performances, becoming a leading progressive rock band.",
         Tracks: "10 tracks",
-        streamUrl: ""
+        streamUrl: "",
+        born: "1965",
+        origin: "London, England",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/pink-floyd/487143"
     },
     "the-college-dropout": {
         title: "The College Dropout",
@@ -227,7 +315,11 @@ const albumsdata = {
         cover: "https://upload.wikimedia.org/wikipedia/en/a/a3/Kanyewest_collegedropout.jpg",
         description: "Kanye West, born June 8, 1977, in Atlanta and raised in Chicago, is a defining figure in modern music and culture. A rapper, producer, fashion designer, and entrepreneur, he first gained prominence producing for major artists like Jay-Z, most notably contributing to The Blueprint (2001), before stepping into the spotlight with his debut album The College Dropout in 2004.",
         Tracks: "21 tracks",
-        streamUrl: "https://music.apple.com/do/album/the-college-dropout/1412872568"
+        streamUrl: "https://music.apple.com/do/album/the-college-dropout/1412872568",
+        born: "June 8, 1977",
+        origin: "Atlanta, Georgia, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/kanye-west/2715720"
     },
     "trap-nema": {
         title: "Easter egg desbloqueado",
@@ -237,7 +329,11 @@ const albumsdata = {
         cover: "https://i.pinimg.com/originals/70/0a/37/700a375f4ccf6541331b8f435fafd314.gif",
         description: "Te tamo dando seguimiento",
         Tracks: "Proyectaso ",
-        streamUrl: ""
+        streamUrl: "",
+        born: "No information added yet",
+        origin: "No information added yet",
+        socials: "/html/noFound.html",
+        artistUrl: "No information added yet"
     },
     "flavorz-pack": {
         title: "Flavorz Pack",
@@ -245,9 +341,13 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/1200x/f2/1a/87/f21a8757a4bd949bce43ab53d531f500.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2f/07/88/2f078833-2f0e-9066-1414-074c6bd6a7d0/885288786965.jpg/592x592bb.webp",
-        description: "",
+        description: "Dei V, whose real name is David Gerardo Rivera Juarbe, is a Puerto Rican rapper, singer, and songwriter born in Carolina, Puerto Rico, in 1995. He began developing his musical career around 2020 and released his debut EP, \"Yin Yang,\" in 2021. He gained wider recognition in 2023 with the release of \"¿Quién es Dei V?\" and continued expanding his audience through collaborations with artists such as Anuel AA, Karol G, Bryant Myers, and Myke Towers. His musical style combines Latin trap and reggaeton, characterized by melodic vocals and contemporary urban influences.",
         Tracks: "17 tracks",
-        streamUrl: ""
+        streamUrl: "",
+        born: "December 27, 1995",
+        origin: "Carolina, Puerto Rico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/dei-v/1515317241"
     },
     "la-postal": {
         title: "LA POSTAL",
@@ -255,9 +355,13 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/4f/61/d8/4f61d840b892f74ce2cf966d00bad10f.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/2a/a4/242aa4a9-808f-419f-289c-e7e6a1517c08/4593106.jpg/592x592bb.webp",
-        description: "",
+        description: "Daddy Yankee, born Ramón Luis Ayala Rodríguez on February 3, 1976, in San Juan, Puerto Rico, is a rapper, singer, songwriter, and record producer widely recognized as one of the pioneers and most influential figures in reggaeton. He played a major role in bringing the genre to international audiences, particularly through his 2004 album \"Barrio Fino\" and its worldwide hit \"Gasolina.\" Throughout his career, he has released numerous successful songs, including \"Rompe,\" \"Lo Que Pasó, Pasó,\" and \"Despacito,\" featuring Luis Fonsi. His influence helped establish reggaeton as a major international music genre.",
         Tracks: "15 tracks",
-        streamUrl: ""
+        streamUrl: "",
+        born: "February 3, 1976",
+        origin: "San Juan, Puerto Rico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/daddy-yankee/25514958"
     },
     "soy-un-fatalista": {
         title: "Soy un fatalista",
@@ -267,7 +371,11 @@ const albumsdata = {
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/ae/d4/67aed434-196a-9e39-7b2e-a5f2e5cd6e3b/823375530558_Cover.jpg/592x592bb.webp",
         description: "",
         Tracks: "8 tracks",
-        streamUrl: ""
+        streamUrl: "",
+        born: "August 16, 1995",
+        origin: "Antofagasta, Chile",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/easykid/1259120125"
     },
     "a-veces-solo-me-divierto": {
         title: "A Veces Solo Me divierto",
@@ -275,9 +383,13 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/89/92/c6/8992c6599cd526efa74df4f7013331be.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cc/bf/6e/ccbf6ea0-00c9-462c-c091-81c844a6f9aa/711641152781.jpg/592x592bb.webp",
-        description: "",
+        description: "Duki, whose real name is Mauro Ezequiel Lombardo Quiroga, is an Argentine rapper and songwriter born on June 24, 1996, in Buenos Aires, Argentina. He began gaining recognition through freestyle battles, particularly in the underground competition El Quinto Escalón, which played an important role in the development of Argentina's urban music scene. He became widely recognized with songs such as \"She Don't Give a FO\" and \"Rockstar,\" helping popularize Latin trap across Latin America. His discography includes albums such as \"Súper Sangre Joven,\" \"Desde el Fin del Mundo,\" and \"Antes de Ameri.\"",
         Tracks: "12 tracks",
-        streamUrl: "https://music.apple.com/do/album/a-veces-solo-me-divierto/6830187889"
+        streamUrl: "https://music.apple.com/do/album/a-veces-solo-me-divierto/6830187889",
+        born: "June 24, 1996",
+        origin: "Almagro, Buenos Aires, Argentina",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/duki/408527217"
     },
     "kobe-brray-8": {
         title: "Kobe Brray 8",
@@ -287,7 +399,11 @@ const albumsdata = {
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3f/49/fa/3f49faa7-a786-972e-c1cf-dd4c8b9ef8eb/26UM1IM28204.rgb.jpg/592x592bb.webp",
         description: "",
         Tracks: "12 tracks",
-        streamUrl: ""
+        streamUrl: "",
+        born: "September 19, 1992",
+        origin: "San Juan, Puerto Rico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/brray/1103506647"
     },
     "individual": {
         title: "INDIVIDUAL",
@@ -295,9 +411,13 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/d1/da/0e/d1da0e329563ebddf6c5cbca461b0f51.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/51/06/385106df-3b74-8fe1-8c74-91aa223747a9/711641083092.jpg/592x592bb.webp",
-        description: "",
+        description: "Yan Block, whose real name is Carlos Yandre Martín Marrero, is a Puerto Rican rapper, singer, and songwriter born in Bayamón, Puerto Rico, in 2004. He grew up surrounded by urban music, partly influenced by his father's work in the music industry. He began participating in freestyle competitions as a teenager and released his first single, \"Suelo,\" in 2019. His music combines Latin trap, drill, dancehall, and reggaeton, gaining recognition through songs such as \"WYA,\" \"444,\" and \"Vacile.\"",
         Tracks: "20 tracks",
-        streamUrl: ""
+        streamUrl: "",
+        born: "April 22, 2004",
+        origin: "Puerto Rico",
+        socials: "https://www.instagram.com/yanblockpr/",
+        artistUrl: "https://music.apple.com/do/artist/yan-block/1760781049"
     },
     "la-universidad-del-perreo": {
         title: "La Universidad del perreo",
@@ -307,7 +427,11 @@ const albumsdata = {
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/84/16/14841629-3864-f3f2-5d43-58f11a71573c/196874932766.jpg/592x592bb.webp",
         description: "",
         Tracks: "12 tracks",
-        streamUrl: ""
+        streamUrl: "",
+        born: "December 19, 1978",
+        origin: "Cayey, Puerto Rico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/wisin/49252346"
     },
     "no-pasa-nada-hombre": {
         title: "No pasa nada hombre",
@@ -315,9 +439,13 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/07/d7/cf/07d7cf31da582ec0d8f4cbf586336c89.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9d/f4/4e/9df44ed8-2e05-2da4-a4c4-e93be35104dc/1200220208883.jpg/592x592bb.webp",
-        description: "",
+        description: "Clarent, born Fabián Cartagena Torres in 2002, is a Puerto Rican Latin trap artist and music producer from Caparra Terrace, Puerto Rico. Before pursuing music professionally, he worked as a barber while developing his musical skills. He began his solo career in 2023 and gained considerable attention with songs such as \"Enzaciao,\" \"SRT,\" and \"IA,\" featuring Mora. His sound combines Latin trap, atmospheric reggaeton, and electronic influences, establishing him as one of the emerging voices in Puerto Rico's urban music scene.",
         Tracks: "17 tracks",
-        streamUrl: ""
+        streamUrl: "",
+        born: "No information added yet",
+        origin: "Caparra, Puerto Rico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/clarent/1674937423"
     },
     "napa-ep": {
         title: "ñapa - EP",
@@ -325,9 +453,13 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/aa/7a/cf/aa7acf73a5a28f274964ce41f96e7820.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/4e/24/484e240a-f693-8055-b877-c85d522610b6/888193352874-copy-6b543b94.png/592x592bb.webp",
-        description: "",
+        description: "Elikai (Kaled Elikai Rivera Córdova) es un productor, cantante y rapero puertorriqueño nacido en 2002, reconocido por su trabajo con Bad Bunny, Mora, Eladio Carrión y otros artistas, y premiado en los BMI Latin Awards por éxitos como “Baile Inolvidable”.",
         Tracks: "6 tracks",
-        streamUrl: "https://music.apple.com/do/album/%C3%B1apa-ep/6807332924"
+        streamUrl: "https://music.apple.com/do/album/%C3%B1apa-ep/6807332924",
+        born: "No information added yet",
+        origin: "No information added yet",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/elikai/1764453112"
     },
     "mas-bullshit": {
         title: "+ B******T",
@@ -335,9 +467,13 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/1200x/d2/c2/2d/d2c22da952a13ab3ff69ee81dc82bad6.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2f/56/47/2f564714-7494-bc02-495d-cdea5eafb43e/885288859911.jpg/592x592bb.webp",
-        description: "",
+        description: "Topboy TGR, whose real name is José Luis Mosquera Valencia, is a Colombian rapper, singer, songwriter, and producer raised in Buenaventura, Colombia. His music draws inspiration from his personal experiences, his surroundings, and American hip-hop and trap. Through his lyrics, he portrays the realities of his environment and his personal perspective on life. He is also part of the TRAP SEASON collective, which contributes to the development of the urban music scene in Colombia's Pacific region.",
         Tracks: "11 tracks",
-        streamUrl: "https://music.apple.com/do/album/b-t/6822874289"
+        streamUrl: "https://music.apple.com/do/album/b-t/6822874289",
+        born: "No information added yet",
+        origin: "Buenaventura, Colombia",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/topboy-tgr/1557784234"
     },
     "ubpts-2": {
         title: "UBPTS 2.0",
@@ -345,9 +481,13 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/1200x/d2/c2/2d/d2c22da952a13ab3ff69ee81dc82bad6.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/31/ac/5f/31ac5f8a-65a1-765c-6f6b-11f90b3406e8/711641153832.jpg/592x592bb.webp",
-        description: "",
+        description: "Topboy TGR, whose real name is José Luis Mosquera Valencia, is a Colombian rapper, singer, songwriter, and producer raised in Buenaventura, Colombia. His music draws inspiration from his personal experiences, his surroundings, and American hip-hop and trap. Through his lyrics, he portrays the realities of his environment and his personal perspective on life. He is also part of the TRAP SEASON collective, which contributes to the development of the urban music scene in Colombia's Pacific region.",
         Tracks: "7 tracks",
-        streamUrl: ""
+        streamUrl: "",
+        born: "No information added yet",
+        origin: "Buenaventura, Colombia",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/topboy-tgr/1557784234"
     },
     "el-club-de-las-19-flores": {
         title: "EL CLUB DE LAS 19 flores",
@@ -355,9 +495,13 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/c8/08/ba/c808baf8615cc11f904c5e677f190fae.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8f/d6/4c/8fd64cc6-e58c-2edc-1615-238b433a1170/26UM1IM12670.rgb.jpg/592x592bb.webp",
-        description: "",
+        description: "Feid, whose real name is Salomón Villada Hoyos, is a Colombian singer, songwriter, and record producer born on August 19, 1992, in Medellín, Colombia. Also known as Ferxxo, he initially gained recognition as a songwriter, contributing to songs performed by established Latin artists before developing his own career as a recording artist. His music combines reggaeton, Latin pop, and R&B, with a distinctive melodic style. Albums such as \"19,\" \"Inter Shibuya - La Mafia,\" and \"Feliz Cumpleaños Ferxxo Te Pirateamos el Álbum\" helped establish him as one of the most recognizable artists in contemporary Latin urban music.",
         Tracks: "8 tracks",
-        streamUrl: ""
+        streamUrl: "",
+        born: "August 19, 1992",
+        origin: "Medellín, Colombia",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/feid/194502100"
     },
     "la-jangada": {
         title: "La Jangada",
@@ -365,9 +509,13 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/5e/c4/60/5ec460fe15688d187b2ec2b51b5f4321.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/31/c6/9231c6ea-d822-7b2e-d894-f4af474d97c1/196874816622.jpg/592x592bb.webp",
-        description: "",
+        description: "Milo J, whose real name is Camilo Joaquín Villarruel, is an Argentine singer and songwriter born in 2006 in Morón, Buenos Aires Province, Argentina. He began exploring music during childhood, influenced by his family and musical styles such as Argentine folk, rock, punk, and hip-hop. He started sharing his music in 2021 and quickly attracted attention for his distinctive voice, emotional lyrics, and musical versatility. His work brings together contemporary urban sounds and traditional Latin American influences, with collaborations involving artists such as Nicki Nicole, Trueno, Mercedes Sosa, and Silvio Rodríguez.",
         Tracks: "8 tracks",
-        streamUrl: ""
+        streamUrl: "",
+        born: "October 25, 2006",
+        origin: "Morón, Buenos Aires, Argentina",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/milo-j/1597598951"
     },
     "turr4zo": {
         title: "TURR4ZO",
@@ -375,9 +523,13 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/2a/bf/ec/2abfec96c8f36b855227979be66baded.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f3/8a/b9/f38ab982-c8d9-8123-71e6-5eabc9fb9d97/196874265529.jpg/592x592bb.webp",
-        description: "",
+        description: "Trueno, whose real name is Mateo Palacios Corazzina, is an Argentine rapper and songwriter born on March 25, 2002, in Buenos Aires, Argentina. He developed his musical career through freestyle competitions, becoming recognized in Argentina's hip-hop scene through events such as El Quinto Escalón and Red Bull Batalla. In 2019, he transitioned toward a professional recording career and gained international recognition with songs such as \"Mamichula,\" featuring Nicki Nicole and Bizarrap. His albums \"Atrevido,\" \"Bien o Mal,\" and \"El Último Baile\" showcase his combination of hip-hop, Latin rap, and other musical influences.",
         Tracks: "14 tracks",
-        streamUrl: "https://music.apple.com/do/album/turr4zo/1889590760"
+        streamUrl: "https://music.apple.com/do/album/turr4zo/1889590760",
+        born: "March 25, 2002",
+        origin: "La Boca, Buenos Aires, Argentina",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/trueno/269919603"
     },
     "octane": {
         title: "Octane",
@@ -385,9 +537,13 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/51/c4/aa/51c4aa14b7738785926933ac4d88cac4.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/40/8d/54/408d5431-2932-c4b1-9328-dd35770781f7/a3498bf4457b6a6459cf4d57f2864f05_Preview_Image_Intermediate_nonvideo_sdr_421701936_2536755511.png/592x592bb.webp",
-        description: "",
+        description: "Don Toliver, born Caleb Zackery Toliver on June 12, 1994, in Houston, Texas, is an American singer, rapper, and songwriter. He gained significant recognition after appearing on Travis Scott's song \"Can't Say,\" from the 2018 album \"Astroworld.\" Following this breakthrough, he signed with Cactus Jack Records and released his debut studio album, \"Heaven or Hell,\" in 2020. His musical style combines trap, melodic rap, and contemporary R&B, characterized by atmospheric production and distinctive vocal melodies. Other notable projects include \"Life of a DON,\" \"Love Sick,\" and \"Hardstone Psycho.\"",
         Tracks: "18 tracks",
-        streamUrl: "https://music.apple.com/do/album/octane/1871258329"
+        streamUrl: "https://music.apple.com/do/album/octane/1871258329",
+        born: "June 12, 1994",
+        origin: "Houston, Texas, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/don-toliver/1237012992"
     },
     "rodeo": {
         title: "Rodeo",
@@ -397,7 +553,11 @@ const albumsdata = {
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/71/87/78/7187786f-70af-fd36-fc7f-a4ba61b65d98/886445454987.jpg/592x592bb.webp",
         description: "Jacques Bermon Webster II, known professionally as Travis Scott, is an American rapper, singer-songwriter, and record producer. Scott has had five number-one hits on the U.S. Billboard Hot 100 chart, along with a total of over one hundred charting songs. In addition to ten Grammy Award nominations, he has won a Latin Grammy Award, Billboard Music Award, MTV Video Music Award, and several BET Hip Hop Awards. Scott is known for his dynamic live performances, eclectic musical style and fashion, while taking influences from artists including Kanye West and Kid Cudi.",
         Tracks: "14 tracks",
-        streamUrl: "https://music.apple.com/do/album/rodeo/1456176981"
+        streamUrl: "https://music.apple.com/do/album/rodeo/1456176981",
+        born: "April 30, 1991",
+        origin: "Houston, Texas, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/travis-scott/549236696"
     },
     "por-si-manana-no-estoy": {
         title: "POR SI MAÑANA NO ESTOY",
@@ -405,9 +565,13 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/c2/92/f7/c292f70343528ade3f2147879b5afa05.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/13/d6/0b13d6d1-d5b9-03f4-a7b8-29f00faad00f/820200317964.jpg/592x592bb.webp",
-        description: "",
+        description: "Omar Courtz, whose real name is Joshua Omar Medina Cortés, is a Puerto Rican singer and songwriter born on October 11, 1997, in Carolina, Puerto Rico. He began writing songs at a young age and released some of his earliest music through SoundCloud in 2017. His musical style combines reggaeton, Latin trap, R&B, and electronic influences, helping him establish a distinctive sound within Puerto Rico's contemporary urban music scene. He gained recognition through songs such as \"En Tu Nota\" and collaborations with artists including Anuel AA, Rauw Alejandro, and Dei V. In September 2024, he released his debut studio album, \"Primera Musa.\"",
         Tracks: "18 tracks",
-        streamUrl: "https://music.apple.com/do/album/por-si-ma%C3%B1ana-no-estoy/1877481995"
+        streamUrl: "https://music.apple.com/do/album/por-si-ma%C3%B1ana-no-estoy/1877481995",
+        born: "October 11, 1997",
+        origin: "Carolina, Puerto Rico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/omar-courtz/1370744631"
     },
     "si-caminas-solo": {
         title: "Si Caminas Solo..",
@@ -417,9 +581,13 @@ const albumsdata = {
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/72/64/83/7264831d-f9bf-5314-ad8a-21830a085ed2/1200220344062.jpg/592x592bb.webp",
         description: "",
         Tracks: "10 tracks",
-        streamUrl: ""
+        streamUrl: "",
+        born: "October 4, 1999",
+        origin: "Argentina",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/lit-killah/1316716270"
     },
-   "the-land-is-inhospitable-and-so-are-we": {
+    "the-land-is-inhospitable-and-so-are-we": {
         title: "The Land Is Inhospitable and So Are We",
         artist: "Mitski",
         artistImg: "https://i.pinimg.com/1200x/bb/ea/f1/bbeaf125f9f8fffbccb1f01ef7bfd754.jpg",
@@ -427,7 +595,11 @@ const albumsdata = {
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/07/cc/94/07cc9402-a8b3-8a88-149f-6218e1f848d1/Job7a798f36-074e-45f7-aaa2-2e707e33a695-153320601-PreviewImage_preview_image_nonvideo_sdr-Time1690308806681.png/592x592bb.webp",
         description: "Mitsuki Laycock, known professionally as Mitski, is an American singer-songwriter born in Mie Prefecture, Japan. Known for her introspective lyricism and emotional vocal delivery across indie rock, art pop, and folk, she gained widespread acclaim with albums like Puberty 2, Be the Cowboy, and The Land Is Inhospitable and So Are We, which featured her breakout global hit 'My Love Mine All Mine'.",
         Tracks: "11 tracks",
-        streamUrl: "https://music.apple.com/do/album/the-land-is-inhospitable-and-so-are-we/1697335341"
+        streamUrl: "https://music.apple.com/do/album/the-land-is-inhospitable-and-so-are-we/1697335341",
+        born: "September 27, 1990",
+        origin: "Mie Prefecture, Japan",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/mitski/497546276"
     },
     "real-hasta-la-muerte-2": {
         title: "Real Hasta la Muerte 2",
@@ -437,7 +609,11 @@ const albumsdata = {
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/b9/53/05b9530f-a9b2-37a4-3f91-fdbbac74f231/711641426653.jpg/592x592bb.webp",
         description: "Anuel AA is a Puerto Rican rapper and singer known as a pioneer of Latin trap. His breakthrough album Real Hasta la Muerte was released in 2018 after his imprisonment and achieved major commercial success. He later released Emmanuel and collaborated on hits including “China.” He won the 2019 Billboard Latin Music Award for New Artist of the Year and has faced legal troubles and public feuds.",
         Tracks: "23 tracks",
-        streamUrl: ""
+        streamUrl: "",
+        born: "November 26, 1992",
+        origin: "Carolina, Puerto Rico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/anuel-aa/996166916"
     },
     "madvillainy": {
         title: "Madvillainy",
@@ -447,7 +623,11 @@ const albumsdata = {
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/33/99/2d33992f-4550-269a-bab2-a2558996e5c3/816.jpg/592x592bb.webp",
         description: "Madvillain was an American hip-hop duo formed by British-American rapper MF DOOM and American record producer Madlib. Released in 2004 through Stones Throw Records, their sole studio album Madvillainy is widely acclaimed as a landmark in underground and alternative hip-hop, celebrated for Madlib's sample-heavy production and MF DOOM's intricate rhyme schemes.",
         Tracks: "22 tracks",
-        streamUrl: "https://music.apple.com/us/album/madvillainy/887699504"
+        streamUrl: "https://music.apple.com/us/album/madvillainy/887699504",
+        born: "July 13, 1971",
+        origin: "Hounslow, United Kingdom",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/mf-doom/3864756"
     },
     "artpop": {
         title: "ARTPOP",
@@ -457,7 +637,11 @@ const albumsdata = {
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0c/33/64/0c336478-aaa9-95dc-d373-f6fb8510b170/13UAAIM69752.rgb.jpg/592x592bb.webp",
         description: "Stefani Joanne Angelina Germanotta, known professionally as Lady Gaga, is an American singer, songwriter, and actress. Renowned for her image reinventions, theatrical performances, and versatility across pop, dance, electronic, and jazz, she achieved global fame with The Fame (2008) and has won numerous Grammy Awards as well as an Academy Award.",
         Tracks: "14 tracks",
-        streamUrl: ""
+        streamUrl: "",
+        born: "March 28, 1986",
+        origin: "New York City, New York, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/lady-gaga/277293880"
     },
     "after-hours": {
         title: "After Hours",
@@ -467,7 +651,11 @@ const albumsdata = {
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/f3/38/fa/f338fa6e-e347-bdf3-2ac3-6ed3401bfa25/Job299f5cf8-54d0-4d72-874c-3b5d5ee7d593-114961634-PreviewImage_preview_image_nonvideo_sdr-Time1623163436305.png/592x592bb.webp",
         description: "Abel Makkonen Tesfaye, known professionally as The Weeknd, is a Canadian singer, songwriter, and record producer. Known for his distinctive falsetto and dark, synth-driven R&B and pop sound, he rose to prominence with his 2011 mixtapes and became one of the world's best-selling music artists with chart-topping albums such as Beauty Behind the Madness, Starboy, and After Hours.",
         Tracks: "14 tracks",
-        streamUrl: "https://music.apple.com/es/album/after-hours/1499378108"
+        streamUrl: "https://music.apple.com/es/album/after-hours/1499378108",
+        born: "February 16, 1990",
+        origin: "Toronto, Ontario, Canada",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/the-weeknd/479756766"
     },
     "hurry-up-tomorrow": {
         title: "Hurry Up Tomorrow",
@@ -477,7 +665,11 @@ const albumsdata = {
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ae/38/4e/ae384e45-faaf-ff61-c8b1-33987d6d9887/Jobfbf1de36-a3e7-4c06-a6b2-b00e2ca38cdf-198307793-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_388181999_2264306302-Time1753333827191.png/592x592bb.webp",
         description: "Abel Makkonen Tesfaye, known professionally as The Weeknd, is a Canadian singer, songwriter, and record producer. Known for his distinctive falsetto and dark, synth-driven R&B and pop sound, he rose to prominence with his 2011 mixtapes and became one of the world's best-selling music artists with chart-topping albums such as Beauty Behind the Madness, Starboy, and After Hours.",
         Tracks: "22 tracks",
-        streamUrl: ""
+        streamUrl: "",
+        born: "February 16, 1990",
+        origin: "Toronto, Ontario, Canada",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/the-weeknd/479756766"
     },
     "x100pre": {
         title: "X 100PRE",
@@ -487,7 +679,11 @@ const albumsdata = {
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cf/3a/db/cf3adbe6-8ea1-f60f-60fd-713eefda3962/193483317984.jpg/592x592bb.webp",
         description: "Benito Antonio Martínez Ocasio, known professionally as Bad Bunny, is a Puerto Rican rapper, singer, and record producer. Dubbed the King of Latin Trap, he is widely credited with helping Spanish-language rap reach mainstream global popularity and is considered one of the greatest Latino rappers of all time. Music critics have also noted Bad Bunny's role in broadening the international appeal of Latin urban music by incorporating elements of salsa, rock, and other Latin genres into his recordings.",
         Tracks: "15 tracks",
-        streamUrl: ""
+        streamUrl: "",
+        born: "March 10, 1994",
+        origin: "Vega Baja, Puerto Rico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/bad-bunny/1126808565"
     },
     "real-hasta-la-muerte": {
         title: "Real Hasta la Muerte",
@@ -497,7 +693,11 @@ const albumsdata = {
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ac/be/a9/acbea99c-c9ac-475b-774e-2fbfaa2aadea/193483488967.jpg/592x592bb.webp",
         description: "Anuel AA is a Puerto Rican rapper and singer known as a pioneer of Latin trap. His breakthrough album Real Hasta la Muerte was released in 2018 after his imprisonment and achieved major commercial success. He later released Emmanuel and collaborated on hits including “China.” He won the 2019 Billboard Latin Music Award for New Artist of the Year and has faced legal troubles and public feuds.",
         Tracks: "12 tracks",
-        streamUrl: "https://music.apple.com/do/album/real-hasta-la-muerte/1453888864"
+        streamUrl: "https://music.apple.com/do/album/real-hasta-la-muerte/1453888864",
+        born: "November 26, 1992",
+        origin: "Carolina, Puerto Rico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/anuel-aa/996166916"
     },
     "monarca": {
         title: "Monarca",
@@ -507,7 +707,11 @@ const albumsdata = {
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/58/a4/82/58a482ec-68da-2690-8278-8d5eb533f20e/195497671281.jpg/592x592bb.webp",
         description: "Eladio Carrión Morales[1] (born November 14, 1994) is an American rapper and songwriter of Latin trap and reggaeton. In 2023, he won the Latin Grammy for Best Rap/Hip Hop Song for Me Gustas Natural.",
         Tracks: "14 tracks",
-        streamUrl: "https://music.apple.com/do/album/monarca/1545300465"
+        streamUrl: "https://music.apple.com/do/album/monarca/1545300465",
+        born: "November 14, 1994",
+        origin: "Kansas City, Kansas, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/eladio-carrión/1024801206"
     },
     "nitrous": {
         title: "Nitrous",
@@ -515,9 +719,13 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/51/c4/aa/51c4aa14b7738785926933ac4d88cac4.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/592x592bb.webp",
-        description: "",
+        description: "Don Toliver, born Caleb Zackery Toliver on June 12, 1994, in Houston, Texas, is an American singer, rapper, and songwriter. He gained significant recognition after appearing on Travis Scott's song \"Can't Say,\" from the 2018 album \"Astroworld.\" Following this breakthrough, he signed with Cactus Jack Records and released his debut studio album, \"Heaven or Hell,\" in 2020. His musical style combines trap, melodic rap, and contemporary R&B, characterized by atmospheric production and distinctive vocal melodies. Other notable projects include \"Life of a DON,\" \"Love Sick,\" and \"Hardstone Psycho.\"",
         Tracks: "12 tracks",
-        streamUrl: ""
+        streamUrl: "",
+        born: "June 12, 1994",
+        origin: "Houston, Texas, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/don-toliver/1237012992"
     },
     "el-ultimo-tour-del-mundo": {
         title: "EL ÚLTIMO TOUR DEL MUNDO",
@@ -527,7 +735,11 @@ const albumsdata = {
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/64/70/1c/64701cff-71ed-912f-ce62-71d409f5e6ad/195497640560.jpg/592x592bb.webp",
         description: "Benito Antonio Martínez Ocasio, known professionally as Bad Bunny, is a Puerto Rican rapper, singer, and record producer. Dubbed the King of Latin Trap, he is widely credited with helping Spanish-language rap reach mainstream global popularity and is considered one of the greatest Latino rappers of all time. Music critics have also noted Bad Bunny's role in broadening the international appeal of Latin urban music by incorporating elements of salsa, rock, and other Latin genres into his recordings.",
         Tracks: "16 tracks",
-        streamUrl: "https://music.apple.com/do/album/el-%C3%BAltimo-tour-del-mundo/1542317507"
+        streamUrl: "https://music.apple.com/do/album/el-%C3%BAltimo-tour-del-mundo/1542317507",
+        born: "March 10, 1994",
+        origin: "Vega Baja, Puerto Rico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/bad-bunny/1126808565"
     },
     "femme-fatale": {
         title: "FEMME FATALE",
@@ -537,7 +749,11 @@ const albumsdata = {
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2c/05/6f/2c056fde-c12f-7bd3-b93d-174980bb7793/196873398372.jpg/592x592bb.webp",
         description: "Norma Monserrat Bustamante Laferte, known professionally as Mon Laferte, is a Chilean-Mexican singer-songwriter and visual artist. Celebrated for her powerful vocal range and theatrical songwriting blending indie rock, bolero, pop, and Latin alternative music, she has won multiple Latin Grammy Awards.",
         Tracks: "14 tracks",
-        streamUrl: ""
+        streamUrl: "",
+        born: "May 2, 1983",
+        origin: "Viña del Mar, Chile",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/mon-laferte/447436990"
     },
     "166-deluxe-retirada": {
         title: "166 (DELUXE) retirada",
@@ -545,9 +761,13 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/1200x/5e/23/ae/5e23aecc3b2dce0aaf78b642567729e7.jpg",
         Year: "2025",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/86/56/95/86569528-140b-f67b-9678-5451cd42226b/199066715604.jpg/592x592bb.webp",
-        description: "Camilo Joaquín Villarruel, known professionally as Milo j, is an Argentine rapper, singer, and songwriter from Morón, Buenos Aires. He gained international recognition in the Latin urban scene for his introspective lyrics and versatile blend of trap, R&B, and Argentine folklore.",
+        description: "Milo J, whose real name is Camilo Joaquín Villarruel, is an Argentine singer and songwriter born in 2006 in Morón, Buenos Aires Province, Argentina. He began exploring music during childhood, influenced by his family and musical styles such as Argentine folk, rock, punk, and hip-hop. He started sharing his music in 2021 and quickly attracted attention for his distinctive voice, emotional lyrics, and musical versatility. His work brings together contemporary urban sounds and traditional Latin American influences, with collaborations involving artists such as Nicki Nicole, Trueno, Mercedes Sosa, and Silvio Rodríguez.",
         Tracks: "20 tracks",
-        streamUrl: ""
+        streamUrl: "",
+        born: "October 25, 2006",
+        origin: "Morón, Buenos Aires, Argentina",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/milo-j/1597598951"
     },
     "la-vida-era-mas-corta": {
         title: "La Vida Era Más Corta",
@@ -555,9 +775,13 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/1200x/5e/23/ae/5e23aecc3b2dce0aaf78b642567729e7.jpg",
         Year: "2025",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/24/c6/0e/24c60e1f-65a8-6e6c-0a88-51c9064f06aa/Jobefdf7879-164a-44d0-bf88-4480e413140f-206142371-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_402695848_2384124126-Time1760568159246.png/592x592bb.webp",
-        description: "Camilo Joaquín Villarruel, known professionally as Milo j, is an Argentine rapper, singer, and songwriter from Morón, Buenos Aires. He gained international recognition in the Latin urban scene for his introspective lyrics and versatile blend of trap, R&B, and Argentine folklore.",
+        description: "Milo J, whose real name is Camilo Joaquín Villarruel, is an Argentine singer and songwriter born in 2006 in Morón, Buenos Aires Province, Argentina. He began exploring music during childhood, influenced by his family and musical styles such as Argentine folk, rock, punk, and hip-hop. He started sharing his music in 2021 and quickly attracted attention for his distinctive voice, emotional lyrics, and musical versatility. His work brings together contemporary urban sounds and traditional Latin American influences, with collaborations involving artists such as Nicki Nicole, Trueno, Mercedes Sosa, and Silvio Rodríguez.",
         Tracks: "15 tracks",
-        streamUrl: ""
+        streamUrl: "",
+        born: "October 25, 2006",
+        origin: "Morón, Buenos Aires, Argentina",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/milo-j/1597598951"
     },
     "111": {
         title: "111",
@@ -565,19 +789,27 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/1200x/5e/23/ae/5e23aecc3b2dce0aaf78b642567729e7.jpg",
         Year: "2023",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9b/e7/d3/9be7d3f5-b52b-bb88-331b-be62acf321d9/197190794755.jpg/592x592bb.webp",
-        description: "Camilo Joaquín Villarruel, known professionally as Milo j, is an Argentine rapper, singer, and songwriter from Morón, Buenos Aires. He gained international recognition in the Latin urban scene for his introspective lyrics and versatile blend of trap, R&B, and Argentine folklore.",
+        description: "Milo J, whose real name is Camilo Joaquín Villarruel, is an Argentine singer and songwriter born in 2006 in Morón, Buenos Aires Province, Argentina. He began exploring music during childhood, influenced by his family and musical styles such as Argentine folk, rock, punk, and hip-hop. He started sharing his music in 2021 and quickly attracted attention for his distinctive voice, emotional lyrics, and musical versatility. His work brings together contemporary urban sounds and traditional Latin American influences, with collaborations involving artists such as Nicki Nicole, Trueno, Mercedes Sosa, and Silvio Rodríguez.",
         Tracks: "9 tracks",
-        streamUrl: "https://music.apple.com/do/album/111/1718563096"
+        streamUrl: "https://music.apple.com/do/album/111/1718563096",
+        born: "October 25, 2006",
+        origin: "Morón, Buenos Aires, Argentina",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/milo-j/1597598951"
     },
     "mi-carpe-diem": {
         title: "Mi Carpe Diem",
         artist: "De La Rose",
-        artistImg: "",
+        artistImg: "https://i.pinimg.com/736x/9f/b5/c1/9fb5c11a356a2d5c2af2cd97136753df.jpg",
         Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/56/12/ae/5612ae6e-34a4-786e-4a66-c3555e88eb72/1200214480226.jpg/592x592bb.webp",
         description: "Yailenys De La Rosa, known professionally as De La Rose, is a Puerto Rican singer and songwriter who rose to prominence in the Latin urban and R&B scene with her melodic vocal style and collaborations across reggaeton and Latin trap.",
         Tracks: "13 tracks",
-        streamUrl: ""
+        streamUrl: "",
+        born: "September 18, 2001",
+        origin: "Mayagüez, Puerto Rico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/de-la-rose/1561456005"
     },
     "lyke-miike": {
         title: "LYKE MIIKE",
@@ -587,17 +819,25 @@ const albumsdata = {
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7a/63/86/7a63868c-95d0-9989-85ac-0a6f63567f40/5021732590794.jpg/592x592bb.webp",
         description: "Michael Anthony Torres Monge, known professionally as Myke Towers, is a Puerto Rican rapper and singer recognized for his versatility across street rap, Latin trap, and commercial reggaeton.",
         Tracks: "23 tracks",
-        streamUrl: ""
+        streamUrl: "",
+        born: "January 15, 1994",
+        origin: "Río Piedras, San Juan, Puerto Rico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/myke-towers/1210225867"
     },
     "amaterasu": {
         title: "AMATERASU",
         artist: "MIDNVGHT",
-        artistImg: "",
-        Year: "2025",
+        artistImg: "https://i.pinimg.com/736x/c6/26/3e/c6263ef9740e61988ca498a9835b566c.jpg",
+        Year: "2026",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/fa/cb/ccfacbf0-b8c5-9bb7-eff1-e2e7fa70617b/711641365013.jpg/592x592bb.webp",
-        description: "",
+        description: "MIDNVGHT es uno de esos artistas que desde que comenzaron en la música, su fama ascendió rápido y su talento llegó a sus propios referentes. El artista ha desarrollado su propuesta entre Miami y Puerto Rico, dos lugares que se dejan notar en su sonidos. Su estilo se mueve entre el trap, el hip hop y el urbano latino, y esto es algo que puede escucharse en temas como Falsas Promesas, Pirata, Traficando, Promethazine y Los Míos, entre otros.",
         Tracks: "14 tracks",
-        streamUrl: ""
+        streamUrl: "",
+        born: "No information added yet",
+        origin: "No information added yet",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/midnvght/1513219057"
     },
     "days-before-rodeo": {
         title: "DAYS BEFORE RODEO",
@@ -607,7 +847,11 @@ const albumsdata = {
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/30/98/ed/3098ed0e-537d-4230-d893-2e7218a3bdf1/196871381420.jpg/592x592bb.webp",
         description: "Jacques Bermon Webster II, known professionally as Travis Scott, is an American rapper, singer-songwriter, and record producer. Scott has had five number-one hits on the U.S. Billboard Hot 100 chart, along with a total of over one hundred charting songs. In addition to ten Grammy Award nominations, he has won a Latin Grammy Award, Billboard Music Award, MTV Video Music Award, and several BET Hip Hop Awards. Scott is known for his dynamic live performances, eclectic musical style and fashion, while taking influences from artists including Kanye West and Kid Cudi.",
         Tracks: "12 tracks",
-        streamUrl: ""
+        streamUrl: "",
+        born: "April 30, 1991",
+        origin: "Houston, Texas, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/travis-scott/549236696"
     },
     "yeezus": {
         title: "Yeezus",
@@ -617,7 +861,11 @@ const albumsdata = {
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3c/56/e7/3c56e717-06a0-b67d-e694-9b6e6e43a5a8/13UAAIM08444.rgb.jpg/592x592bb.webp",
         description: "Kanye West, born June 8, 1977, in Atlanta and raised in Chicago, is a defining figure in modern music and culture. A rapper, producer, fashion designer, and entrepreneur, he first gained prominence producing for major artists like Jay-Z, most notably contributing to The Blueprint (2001), before stepping into the spotlight with his debut album The College Dropout in 2004.",
         Tracks: "10 tracks",
-        streamUrl: "https://music.apple.com/do/album/yeezus/1440873068"
+        streamUrl: "https://music.apple.com/do/album/yeezus/1440873068",
+        born: "June 8, 1977",
+        origin: "Atlanta, Georgia, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/kanye-west/2715720"
     },
     "ye": {
         title: "ye",
@@ -627,7 +875,11 @@ const albumsdata = {
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/76/1b/36/761b368d-a267-4a99-9689-f5daf9bb1325/18UMGIM26291.rgb.jpg/592x592bb.webp",
         description: "Kanye West, born June 8, 1977, in Atlanta and raised in Chicago, is a defining figure in modern music and culture. A rapper, producer, fashion designer, and entrepreneur, he first gained prominence producing for major artists like Jay-Z, most notably contributing to The Blueprint (2001), before stepping into the spotlight with his debut album The College Dropout in 2004.",
         Tracks: "7 tracks",
-        streamUrl: "https://music.apple.com/do/album/ye/1441456689"
+        streamUrl: "https://music.apple.com/do/album/ye/1441456689",
+        born: "June 8, 1977",
+        origin: "Atlanta, Georgia, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/kanye-west/2715720"
     },
     "astroworld": {
         title: "ASTROWORLD",
@@ -637,7 +889,11 @@ const albumsdata = {
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/30/66/90/306690d4-2a29-402e-e406-6b319ce7731a/886447227169.jpg/592x592bb.webp",
         description: "Jacques Bermon Webster II, known professionally as Travis Scott, is an American rapper, singer-songwriter, and record producer. Scott has had five number-one hits on the U.S. Billboard Hot 100 chart, along with a total of over one hundred charting songs. In addition to ten Grammy Award nominations, he has won a Latin Grammy Award, Billboard Music Award, MTV Video Music Award, and several BET Hip Hop Awards. Scott is known for his dynamic live performances, eclectic musical style and fashion, while taking influences from artists including Kanye West and Kid Cudi.",
         Tracks: "17 tracks",
-        streamUrl: "https://music.apple.com/do/album/astroworld/1421241217"
+        streamUrl: "https://music.apple.com/do/album/astroworld/1421241217",
+        born: "April 30, 1991",
+        origin: "Houston, Texas, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/travis-scott/549236696"
     },
     "hardstone-psycho": {
         title: "HARDSTONE PSYCHO",
@@ -645,9 +901,13 @@ const albumsdata = {
         artistImg: "https://i.pinimg.com/736x/51/c4/aa/51c4aa14b7738785926933ac4d88cac4.jpg",
         Year: "2024",
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/3c/5d/223c5d96-501e-040e-a34d-0608e6e5c4ff/075679638434.jpg/592x592bb.webp",
-        description: "",
+        description: "Don Toliver, born Caleb Zackery Toliver on June 12, 1994, in Houston, Texas, is an American singer, rapper, and songwriter. He gained significant recognition after appearing on Travis Scott's song \"Can't Say,\" from the 2018 album \"Astroworld.\" Following this breakthrough, he signed with Cactus Jack Records and released his debut studio album, \"Heaven or Hell,\" in 2020. His musical style combines trap, melodic rap, and contemporary R&B, characterized by atmospheric production and distinctive vocal melodies. Other notable projects include \"Life of a DON,\" \"Love Sick,\" and \"Hardstone Psycho.\"",
         Tracks: "16 tracks",
-        streamUrl: "https://music.apple.com/do/album/hardstone-psycho/1751332824"
+        streamUrl: "https://music.apple.com/do/album/hardstone-psycho/1751332824",
+        born: "June 12, 1994",
+        origin: "Houston, Texas, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/don-toliver/1237012992"
     },
     "sayonara": {
         title: "SAYONARA",
@@ -657,7 +917,11 @@ const albumsdata = {
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/54/81/3a/54813a72-f4c9-a182-f392-03817d669fa1/Job84173ea9-e66e-4f35-90dc-4564ec6414b2-168117367-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_327032970_1769853616-Time1715833723327.png/592x592bb.webp",
         description: "Jorge Álvaro Díaz Rodríguez, known professionally as Álvaro Díaz, is a Puerto Rican rapper, singer, and songwriter blending Latin trap, reggaeton, and alternative influences. Emerging with Hato Rey (2015), he gained mainstream success with Felicilandia (2021) and the Latin Grammy-nominated Sayonara (2024). A Neon16 artist, he’s collaborated with Rauw Alejandro, Tainy, and Feid, earning accolades like Top New Artist (Male) at the 2022 Premios Tu Música Urbano.",
         Tracks: "20 tracks",
-        streamUrl: "https://music.apple.com/do/album/sayonara/1744465378"
+        streamUrl: "https://music.apple.com/do/album/sayonara/1744465378",
+        born: "July 25, 1995",
+        origin: "San Juan, Puerto Rico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/%C3%A1lvaro-d%C3%ADaz/7044841"
     },
     "heroes-and-villains": {
         title: "HEROES & VILLAINS",
@@ -667,7 +931,725 @@ const albumsdata = {
         cover: "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/78/54/7d/78547d0d-9e2e-5837-9df8-dcb3b55163b2/Job012659d4-f2ab-4391-8949-1f77f6458af4-151388436-PreviewImage_preview_image_nonvideo_sdr-Time1686671312023.png/592x592bb.webp",
         description: "Leland Tyler Wayne, known professionally as Metro Boomin, is an American record producer and songwriter. Widely regarded as one of the most influential producers in modern trap and hip-hop, he has crafted hit albums and singles for Future, 21 Savage, Travis Scott, and The Weeknd.",
         Tracks: "15 tracks",
-        streamUrl: "https://music.apple.com/do/album/heroes-villains/1657270671"
+        streamUrl: "https://music.apple.com/do/album/heroes-villains/1657270671",
+        born: "September 16, 1993",
+        origin: "St. Louis, Missouri, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/metro-boomin/670534462"
+    },
+    "un-verano-sin-ti": {
+        title: "Un Verano Sin Ti",
+        artist: "Bad Bunny",
+        artistImg: "https://i.pinimg.com/736x/87/ff/b5/87ffb57a598143c40553136f0a25dfd4.jpg",
+        Year: "2022",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/c9/e2/f8/c9e2f8ea-c2a2-49b9-eebf-66ea5f267790/Jobfc0d3061-1590-4be8-95f2-d8f3007a8605-131553921-PreviewImage_preview_image_nonvideo_sdr-Time1651765457160.png/592x592bb.webp",
+        description: "Benito Antonio Martínez Ocasio, known professionally as Bad Bunny, is a Puerto Rican rapper, singer, and record producer. Dubbed the King of Latin Trap, he is widely credited with helping Spanish-language rap reach mainstream global popularity and is considered one of the greatest Latino rappers of all time. Music critics have also noted Bad Bunny's role in broadening the international appeal of Latin urban music by incorporating elements of salsa, rock, and other Latin genres into his recordings.",
+        Tracks: "23 tracks",
+        streamUrl: "https://music.apple.com/do/album/un-verano-sin-ti/1622045624",
+        born: "March 10, 1994",
+        origin: "Vega Baja, Puerto Rico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/bad-bunny/1126808565"
+    },
+    "bully-deluxe": {
+        title: "BULLY - DELUXE",
+        artist: "Kanye West",
+        artistImg: "https://i.pinimg.com/736x/9d/4a/10/9d4a10d7335d5ac09dcc1a74f7ef1acb.jpg",
+        Year: "2026",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a4/ef/33/a4ef3370-c56d-97bc-efbf-34f3684b0884/712132042055_cover.jpg/592x592bb.webp",
+        description: "Kanye West, born June 8, 1977, in Atlanta and raised in Chicago, is a defining figure in modern music and culture. A rapper, producer, fashion designer, and entrepreneur, he first gained prominence producing for major artists like Jay-Z, most notably contributing to The Blueprint (2001), before stepping into the spotlight with his debut album The College Dropout in 2004.",
+        Tracks: "20 tracks",
+        streamUrl: "",
+        born: "June 8, 1977",
+        origin: "Atlanta, Georgia, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/kanye-west/2715720"
+    },
+    "the-life-of-pablo": {
+        title: "The Life of Pablo",
+        artist: "Kanye West",
+        artistImg: "https://i.pinimg.com/736x/9d/4a/10/9d4a10d7335d5ac09dcc1a74f7ef1acb.jpg",
+        Year: "2016",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ab/74/4a/ab744ae9-235f-0a2f-9f8a-74ddee3c339e/16UMGIM37046.rgb.jpg/592x592bb.webp",
+        description: "Kanye West, born June 8, 1977, in Atlanta and raised in Chicago, is a defining figure in modern music and culture. A rapper, producer, fashion designer, and entrepreneur, he first gained prominence producing for major artists like Jay-Z, most notably contributing to The Blueprint (2001), before stepping into the spotlight with his debut album The College Dropout in 2004.",
+        Tracks: "20 tracks",
+        streamUrl: "",
+        born: "June 8, 1977",
+        origin: "Atlanta, Georgia, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/kanye-west/2715720"
+    },
+    "late-registration": {
+        title: "Late Registration",
+        artist: "Kanye West",
+        artistImg: "https://i.pinimg.com/736x/9d/4a/10/9d4a10d7335d5ac09dcc1a74f7ef1acb.jpg",
+        Year: "2005",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/00/68/13/006813b3-9ca1-2e6f-98df-4ef78cd6cb49/06UMGIM20452.rgb.jpg/592x592bf.webp",
+        description: "Kanye West, born June 8, 1977, in Atlanta and raised in Chicago, is a defining figure in modern music and culture. A rapper, producer, fashion designer, and entrepreneur, he first gained prominence producing for major artists like Jay-Z, most notably contributing to The Blueprint (2001), before stepping into the spotlight with his debut album The College Dropout in 2004.",
+        Tracks: "21 tracks",
+        streamUrl: "",
+        born: "June 8, 1977",
+        origin: "Atlanta, Georgia, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/kanye-west/2715720"
+    },
+    "graduation": {
+        title: "Graduation",
+        artist: "Kanye West",
+        artistImg: "https://i.pinimg.com/736x/9d/4a/10/9d4a10d7335d5ac09dcc1a74f7ef1acb.jpg",
+        Year: "2007",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video122/v4/27/7a/7d/277a7d16-af71-6411-31bb-40ddb5e0861b/Job906cdf5f-ec5f-4124-bdf1-fcd49e211a9d-136664272-PreviewImage_preview_image_nonvideo_sdr-Time1663689458985.png/592x592bb.webp",
+        description: "Kanye West, born June 8, 1977, in Atlanta and raised in Chicago, is a defining figure in modern music and culture. A rapper, producer, fashion designer, and entrepreneur, he first gained prominence producing for major artists like Jay-Z, most notably contributing to The Blueprint (2001), before stepping into the spotlight with his debut album The College Dropout in 2004.",
+        Tracks: "14 tracks",
+        streamUrl: "",
+        born: "June 8, 1977",
+        origin: "Atlanta, Georgia, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/kanye-west/2715720"
+    },
+    "808s-and-heartbreak": {
+        title: "808s & Heartbreak",
+        artist: "Kanye West",
+        artistImg: "https://i.pinimg.com/736x/9d/4a/10/9d4a10d7335d5ac09dcc1a74f7ef1acb.jpg",
+        Year: "2008",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f3/61/19/f36119b9-4d88-05eb-4306-2ae0e7decf88/08UMGIM26559.rgb.jpg/592x592bb.webp",
+        description: "Kanye West, born June 8, 1977, in Atlanta and raised in Chicago, is a defining figure in modern music and culture. A rapper, producer, fashion designer, and entrepreneur, he first gained prominence producing for major artists like Jay-Z, most notably contributing to The Blueprint (2001), before stepping into the spotlight with his debut album The College Dropout in 2004.",
+        Tracks: "12 tracks",
+        streamUrl: "",
+        born: "June 8, 1977",
+        origin: "Atlanta, Georgia, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/kanye-west/2715720"
+    },
+    "vultures-1": {
+        title: "VULTURES 1",
+        artist: "Kanye West",
+        artistImg: "https://i.pinimg.com/736x/9d/4a/10/9d4a10d7335d5ac09dcc1a74f7ef1acb.jpg",
+        Year: "2024",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c2/0c/a5/c20ca53d-ae1e-31eb-af1d-faffc0b1b286/354766.jpg/592x592bb.webp",
+        description: "Kanye West, born June 8, 1977, in Atlanta and raised in Chicago, is a defining figure in modern music and culture. A rapper, producer, fashion designer, and entrepreneur, he first gained prominence producing for major artists like Jay-Z, most notably contributing to The Blueprint (2001), before stepping into the spotlight with his debut album The College Dropout in 2004.",
+        Tracks: "16 tracks",
+        streamUrl: "",
+        born: "June 8, 1977",
+        origin: "Atlanta, Georgia, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/kanye-west/2715720"
+    },
+    "love-sick": {
+        title: "Love Sick",
+        artist: "Don Toliver",
+        artistImg: "https://i.pinimg.com/736x/51/c4/aa/51c4aa14b7738785926933ac4d88cac4.jpg",
+        Year: "2023",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/f3/fc/41/f3fc41a6-f868-8f34-28a8-4cd87e91d079/Job414d49fd-93e2-4d5a-a204-76c53b06d8e0-146337752-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_272899140_1376620732-Time1678421957244.png/592x592bb.webp",
+        description: "Don Toliver, born Caleb Zackery Toliver on June 12, 1994, in Houston, Texas, is an American singer, rapper, and songwriter. He gained significant recognition after appearing on Travis Scott's song \"Can't Say,\" from the 2018 album \"Astroworld.\" Following this breakthrough, he signed with Cactus Jack Records and released his debut studio album, \"Heaven or Hell,\" in 2020. His musical style combines trap, melodic rap, and contemporary R&B, characterized by atmospheric production and distinctive vocal melodies. Other notable projects include \"Life of a DON,\" \"Love Sick,\" and \"Hardstone Psycho.\"",
+        Tracks: "16 tracks",
+        streamUrl: "",
+        born: "June 12, 1994",
+        origin: "Houston, Texas, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/don-toliver/1237012992"
+    },
+    "life-of-a-don": {
+        title: "Life of a DON",
+        artist: "Don Toliver",
+        artistImg: "https://i.pinimg.com/736x/51/c4/aa/51c4aa14b7738785926933ac4d88cac4.jpg",
+        Year: "2021",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/0f/ee/ac/0feeac4a-7b43-49ab-dce6-cfb90cb98557/Jobaad6102f-71d8-49a2-abbe-d2a5a406e7e8-125010937-PreviewImage_preview_image_nonvideo_sdr-Time1634595252596.png/592x592bb.webp",
+        description: "Don Toliver, born Caleb Zackery Toliver on June 12, 1994, in Houston, Texas, is an American singer, rapper, and songwriter. He gained significant recognition after appearing on Travis Scott's song \"Can't Say,\" from the 2018 album \"Astroworld.\" Following this breakthrough, he signed with Cactus Jack Records and released his debut studio album, \"Heaven or Hell,\" in 2020. His musical style combines trap, melodic rap, and contemporary R&B, characterized by atmospheric production and distinctive vocal melodies. Other notable projects include \"Life of a DON,\" \"Love Sick,\" and \"Hardstone Psycho.\"",
+        Tracks: "16 tracks",
+        streamUrl: "",
+        born: "June 12, 1994",
+        origin: "Houston, Texas, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/don-toliver/1237012992"
+    },
+    "heaven-or-hell": {
+        title: "Heaven Or Hell",
+        artist: "Don Toliver",
+        artistImg: "https://i.pinimg.com/736x/51/c4/aa/51c4aa14b7738785926933ac4d88cac4.jpg",
+        Year: "2020",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a5/c2/a5/a5c2a541-9f56-7c98-eb01-3c3198267851/075679823908.jpg/592x592bb.webp",
+        description: "Don Toliver, born Caleb Zackery Toliver on June 12, 1994, in Houston, Texas, is an American singer, rapper, and songwriter. He gained significant recognition after appearing on Travis Scott's song \"Can't Say,\" from the 2018 album \"Astroworld.\" Following this breakthrough, he signed with Cactus Jack Records and released his debut studio album, \"Heaven or Hell,\" in 2020. His musical style combines trap, melodic rap, and contemporary R&B, characterized by atmospheric production and distinctive vocal melodies. Other notable projects include \"Life of a DON,\" \"Love Sick,\" and \"Hardstone Psycho.\"",
+        Tracks: "12 tracks",
+        streamUrl: "",
+        born: "June 12, 1994",
+        origin: "Houston, Texas, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/don-toliver/1237012992"
+    },
+    "nadie-sabe-lo-que-va-a-pasar-manana": {
+        title: "nadie sabe lo que va a pasar mañana",
+        artist: "Bad Bunny",
+        artistImg: "https://i.pinimg.com/736x/87/ff/b5/87ffb57a598143c40553136f0a25dfd4.jpg",
+        Year: "2023",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/a3/87/a1/a387a1e7-ec57-a97b-5161-6a29180fbcdb/Job9319765c-f2fa-4be5-8a9c-2f26ff99627e-157945606-PreviewImage_preview_image_nonvideo_sdr-Time1698718820409.png/592x592bb.webp",
+        description: "Benito Antonio Martínez Ocasio, known professionally as Bad Bunny, is a Puerto Rican rapper, singer, and record producer. Dubbed the King of Latin Trap, he is widely credited with helping Spanish-language rap reach mainstream global popularity and is considered one of the greatest Latino rappers of all time. Music critics have also noted Bad Bunny's role in broadening the international appeal of Latin urban music by incorporating elements of salsa, rock, and other Latin genres into his recordings.",
+        Tracks: "22 tracks",
+        streamUrl: "",
+        born: "March 10, 1994",
+        origin: "Vega Baja, Puerto Rico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/bad-bunny/1126808565"
+    },
+    "el-nuevo-sonido": {
+        title: "EL NUEVO SONIDO",
+        artist: "Sinaka",
+        artistImg: "https://i.pinimg.com/736x/de/c4/d6/dec4d6e1d875876f364ebe9f8c6091c0.jpg",
+        Year: "2025",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/da/7c/2b/da7c2b83-b364-17f9-ddd5-98e1e796f974/199538459074.jpg/592x592bb.webp",
+        description: "Matías Ignacio Muñoz Alvarado (born January 15, 2002), known professionally as Sinaka, is a Chilean singer-songwriter and urban music producer recognized for his Y2K aesthetic and style that revives early-2000s reggaeton.",
+        Tracks: "13 tracks",
+        streamUrl: "",
+        born: "January 15, 2002",
+        origin: "Quilpué, Valparaíso, Chile",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/sinaka/1680662543"
+    },
+    "cosa-nuestra-capitulo-0": {
+        title: "Cosa Nuestra: Capítulo 0",
+        artist: "Rauw Alejandro",
+        artistImg: "https://i.pinimg.com/736x/a9/e2/e8/a9e2e88b87447100de568fb206fc5b87.jpg",
+        Year: "2025",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/2a/0f/9e/2a0f9e86-c60b-7b97-0fd9-2f85d5258890/Jobf4d67c65-75d3-4f7c-abd1-3aaec50df4a2-204275835-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_399276086_2356012462-Time1758903953986.png/592x592bb.webp",
+        description: "Raúl Alejandro Ocasio Ruiz (born January 10, 1993), known professionally as Rauw Alejandro, is a Puerto Rican singer, songwriter, and dancer. Part of the new generation of Puerto Rican urban musicians, he is known for blending reggaeton, Latin R&B, and dance-pop, and has won two Latin Grammy Awards.",
+        Tracks: "14 tracks",
+        streamUrl: "",
+        born: "January 10, 1993",
+        origin: "San Juan, Puerto Rico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/rauw-alejandro/1107186883"
+    },
+    "cosa-nuestra": {
+        title: "Cosa Nuestra",
+        artist: "Rauw Alejandro",
+        artistImg: "https://i.pinimg.com/736x/a9/e2/e8/a9e2e88b87447100de568fb206fc5b87.jpg",
+        Year: "2024",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/c4/1c/73/c41c736c-741d-ed8a-ca62-7a279284bad0/Job71781987-daa6-4f26-a988-b17ba6f17e00-180095073-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_351911174_1965594652-Time1732113172855.png/592x592bb.webp",
+        description: "Raúl Alejandro Ocasio Ruiz (born January 10, 1993), known professionally as Rauw Alejandro, is a Puerto Rican singer, songwriter, and dancer. Part of the new generation of Puerto Rican urban musicians, he is known for blending reggaeton, Latin R&B, and dance-pop, and has won two Latin Grammy Awards.",
+        Tracks: "18 tracks",
+        streamUrl: "",
+        born: "January 10, 1993",
+        origin: "San Juan, Puerto Rico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/rauw-alejandro/1107186883"
+    },
+    "playa-saturno": {
+        title: "PLAYA SATURNO",
+        artist: "Rauw Alejandro",
+        artistImg: "https://i.pinimg.com/736x/a9/e2/e8/a9e2e88b87447100de568fb206fc5b87.jpg",
+        Year: "2023",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/cc/77/1a/cc771a55-bec3-40a7-d47c-1c2eba55e44e/Job8f5222dd-04f4-4566-a770-100e396c434b-157422467-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_302385518_1586706060-Time1697732802143.png/592x592bb.webp",
+        description: "Raúl Alejandro Ocasio Ruiz (born January 10, 1993), known professionally as Rauw Alejandro, is a Puerto Rican singer, songwriter, and dancer. Part of the new generation of Puerto Rican urban musicians, he is known for blending reggaeton, Latin R&B, and dance-pop, and has won two Latin Grammy Awards.",
+        Tracks: "14 tracks",
+        streamUrl: "",
+        born: "January 10, 1993",
+        origin: "San Juan, Puerto Rico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/rauw-alejandro/1107186883"
+    },
+    "saturno": {
+        title: "SATURNO",
+        artist: "Rauw Alejandro",
+        artistImg: "https://i.pinimg.com/736x/a9/e2/e8/a9e2e88b87447100de568fb206fc5b87.jpg",
+        Year: "2022",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/99/0f/ef/990fefcb-db12-0cf0-90f9-44115c095c73/196589764720.jpg/592x592bb.webp",
+        description: "Raúl Alejandro Ocasio Ruiz (born January 10, 1993), known professionally as Rauw Alejandro, is a Puerto Rican singer, songwriter, and dancer. Part of the new generation of Puerto Rican urban musicians, he is known for blending reggaeton, Latin R&B, and dance-pop, and has won two Latin Grammy Awards.",
+        Tracks: "18 tracks",
+        streamUrl: "",
+        born: "January 10, 1993",
+        origin: "San Juan, Puerto Rico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/rauw-alejandro/1107186883"
+    },
+    "vice-versa": {
+        title: "VICE VERSA",
+        artist: "Rauw Alejandro",
+        artistImg: "https://i.pinimg.com/736x/a9/e2/e8/a9e2e88b87447100de568fb206fc5b87.jpg",
+        Year: "2021",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/58/13/c3/5813c326-a7fa-f792-77e1-8310d9c80742/886449738724.jpg/592x592bb.webp",
+        description: "Raúl Alejandro Ocasio Ruiz (born January 10, 1993), known professionally as Rauw Alejandro, is a Puerto Rican singer, songwriter, and dancer. Part of the new generation of Puerto Rican urban musicians, he is known for blending reggaeton, Latin R&B, and dance-pop, and has won two Latin Grammy Awards.",
+        Tracks: "14 tracks",
+        streamUrl: "",
+        born: "January 10, 1993",
+        origin: "San Juan, Puerto Rico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/rauw-alejandro/1107186883"
+    },
+    "afrodisiaco": {
+        title: "Afrodisíaco",
+        artist: "Rauw Alejandro",
+        artistImg: "https://i.pinimg.com/736x/a9/e2/e8/a9e2e88b87447100de568fb206fc5b87.jpg",
+        Year: "2020",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/44/1b/04/441b0463-3bf4-45b3-43b8-b04e8eaca6d7/886448841388.jpg/592x592bb.webp",
+        description: "Raúl Alejandro Ocasio Ruiz (born January 10, 1993), known professionally as Rauw Alejandro, is a Puerto Rican singer, songwriter, and dancer. Part of the new generation of Puerto Rican urban musicians, he is known for blending reggaeton, Latin R&B, and dance-pop, and has won two Latin Grammy Awards.",
+        Tracks: "16 tracks",
+        streamUrl: "",
+        born: "January 10, 1993",
+        origin: "San Juan, Puerto Rico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/rauw-alejandro/1107186883"
+    },
+    "don-kbrn": {
+        title: "DON KBRN",
+        artist: "Eladio Carrion",
+        artistImg: "https://i.pinimg.com/1200x/45/49/16/45491688ae914003f17bc360b76008d3.jpg",
+        Year: "2025",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/85/16/9685167b-62a2-ef69-a139-72ae0b9b5d43/dj.uluxnuza.jpg/592x592bb.webp",
+        description: "Eladio Carrión Morales[1] (born November 14, 1994) is an American rapper and songwriter of Latin trap and reggaeton. In 2023, he won the Latin Grammy for Best Rap/Hip Hop Song for Me Gustas Natural.",
+        Tracks: "22 tracks",
+        streamUrl: "",
+        born: "November 14, 1994",
+        origin: "Kansas City, Kansas, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/eladio-carrión/1024801206"
+    },
+    "sol-maria": {
+        title: "Sol María",
+        artist: "Eladio Carrion",
+        artistImg: "https://i.pinimg.com/1200x/45/49/16/45491688ae914003f17bc360b76008d3.jpg",
+        Year: "2024",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/bf/84/40/bf84403c-6978-f1ae-201f-7c20139b54e7/Jobb8ea7de4-c65d-470e-a1f0-7c726256fbd3-161746551-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_312690806_1664643024-Time1705821380470.png/592x592bb.webp",
+        description: "Eladio Carrión Morales[1] (born November 14, 1994) is an American rapper and songwriter of Latin trap and reggaeton. In 2023, he won the Latin Grammy for Best Rap/Hip Hop Song for Me Gustas Natural.",
+        Tracks: "17 tracks",
+        streamUrl: "",
+        born: "November 14, 1994",
+        origin: "Kansas City, Kansas, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/eladio-carrión/1024801206"
+    },
+    "3men2-kbrn": {
+        title: "3MEN2 KBRN",
+        artist: "Eladio Carrion",
+        artistImg: "https://i.pinimg.com/1200x/45/49/16/45491688ae914003f17bc360b76008d3.jpg",
+        Year: "2023",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/89/93/39/89933969-4314-7dd2-c598-54f957401fa9/Job5f4a523f-3b7d-45f1-9b3f-55bd735c8326-146747720-PreviewImage_Preview_Image_Intermediate_nonvideo_273697798_1382940895-Time1679075281294.png/592x592bb.webp",
+        description: "Eladio Carrión Morales[1] (born November 14, 1994) is an American rapper and songwriter of Latin trap and reggaeton. In 2023, he won the Latin Grammy for Best Rap/Hip Hop Song for Me Gustas Natural.",
+        Tracks: "18 tracks",
+        streamUrl: "",
+        born: "November 14, 1994",
+        origin: "Kansas City, Kansas, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/eladio-carrión/1024801206"
+    },
+    "birds-in-the-trap-sing-mcknight": {
+        title: "Birds In The Trap Sing McKnight",
+        artist: "Travis Scott",
+        artistImg: "https://i.pinimg.com/1200x/c8/06/ec/c806ecc752f724191688ce0a0c74390d.jpg",
+        Year: "2016",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/50/f7/a3/50f7a39d-3bd5-28e9-0264-532f08b5b810/886446074726.jpg/592x592bb.webp",
+        description: "Jacques Bermon Webster II, known professionally as Travis Scott, is an American rapper, singer-songwriter, and record producer. Scott has had five number-one hits on the U.S. Billboard Hot 100 chart, along with a total of over one hundred charting songs. In addition to ten Grammy Award nominations, he has won a Latin Grammy Award, Billboard Music Award, MTV Video Music Award, and several BET Hip Hop Awards. Scott is known for his dynamic live performances, eclectic musical style and fashion, while taking influences from artists including Kanye West and Kid Cudi.",
+        Tracks: "14 tracks",
+        streamUrl: "",
+        born: "April 30, 1991",
+        origin: "Houston, Texas, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/travis-scott/549236696"
+    },
+    "seis": {
+        title: "SEIS",
+        artist: "Mon Laferte",
+        artistImg: "",
+        Year: "2021",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video115/v4/8a/e3/14/8ae314ab-2416-9fa6-3590-d32d07fafa85/Job5d46e802-cc5c-4666-8a52-bf0437998e43-110937107-PreviewImage_PreviewImageIntermediate_preview_image_nonvideo_vfcs119781599-Time1617916727334.png/592x592bb.webp",
+        description: "Norma Monserrat Bustamante Laferte, known professionally as Mon Laferte, is a Chilean-Mexican singer-songwriter and visual artist. Celebrated for her powerful vocal range and theatrical songwriting blending indie rock, bolero, pop, and Latin alternative music, she has won multiple Latin Grammy Awards.",
+        Tracks: "14 tracks",
+        streamUrl: "",
+        born: "May 2, 1983",
+        origin: "Viña del Mar, Chile",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/mon-laferte/447436990"
+    },
+    "lux": {
+        title: "LUX",
+        artist: "Rosalía",
+        artistImg: "https://i.pinimg.com/736x/ed/09/79/ed097951b6b9765730af46dfdbd32c53.jpg",
+        Year: "2025",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/56/aa/b3/56aab351-4067-0344-6394-8e0918d10608/Job9ec0c9d0-4c2e-4b56-aeb4-609abcaf2253-207743633-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_405932372_2409212547-Time1762203291789.png/592x592bb.webp",
+        description: "Rosalía Vila Tobella (born September 25, 1992), known mononymously as Rosalía, is a Spanish singer, songwriter, and producer from Catalonia. Acclaimed for her genre-bending fusion of flamenco with pop, urban, and experimental music, she has won multiple Grammy and Latin Grammy Awards.",
+        Tracks: "15 tracks",
+        streamUrl: "",
+        born: "September 25, 1992",
+        origin: "Sant Cugat del Vallès, Catalonia, Spain",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/rosalía/313845115"
+    },
+    "planet-her": {
+        title: "Planet Her",
+        artist: "Doja Cat",
+        artistImg: "https://i.pinimg.com/736x/69/11/ff/6911ff2a333f0982be9c535af444606b.jpg",
+        Year: "2021",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/8e/3c/0b/8e3c0b1e-9d8d-a2b0-de9b-0d8b1829165e/Jobd5e8c98e-4dc8-4578-9f27-21097ebaa991-156966599-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_301258582_1578486645-Time1696965856367.png/592x592bb.webp",
+        description: "Amala Ratna Zandile Dlamini (born October 21, 1995), known professionally as Doja Cat, is an American rapper, singer, songwriter, and record producer from Los Angeles. Known for her versatility across pop, hip-hop, and R&B, she has earned a Grammy Award and multiple Billboard Hot 100 number-one hits.",
+        Tracks: "14 tracks",
+        streamUrl: "",
+        born: "October 21, 1995",
+        origin: "Los Angeles, California, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/doja-cat/830588310"
+    },
+    "we-dont-trust-you": {
+        title: "WE DON'T TRUST YOU",
+        artist: "Metro Boomin",
+        artistImg: "https://i.pinimg.com/1200x/73/b7/34/73b7347efc61a9dc72d423388df63e8a.jpg",
+        Year: "2024",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4e/9f/7b/4e9f7b71-28ad-a8dc-9b34-da532feb82f6/196871937382.jpg/592x592bb.webp",
+        description: "Leland Tyler Wayne, known professionally as Metro Boomin, is an American record producer and songwriter. Widely regarded as one of the most influential producers in modern trap and hip-hop, he has crafted hit albums and singles for Future, 21 Savage, Travis Scott, and The Weeknd.",
+        Tracks: "17 tracks",
+        streamUrl: "",
+        born: "September 16, 1993",
+        origin: "St. Louis, Missouri, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/metro-boomin/670534462"
+    },
+    "we-still-dont-trust-you": {
+        title: "WE STILL DON'T TRUST YOU",
+        artist: "Metro Boomin",
+        artistImg: "https://i.pinimg.com/1200x/73/b7/34/73b7347efc61a9dc72d423388df63e8a.jpg",
+        Year: "2024",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/55/f3/4855f346-fd74-fe8c-d75d-890b52213884/196871990844.jpg/592x592bb.webp",
+        description: "Leland Tyler Wayne, known professionally as Metro Boomin, is an American record producer and songwriter. Widely regarded as one of the most influential producers in modern trap and hip-hop, he has crafted hit albums and singles for Future, 21 Savage, Travis Scott, and The Weeknd.",
+        Tracks: "25 tracks",
+        streamUrl: "",
+        born: "September 16, 1993",
+        origin: "St. Louis, Missouri, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/metro-boomin/670534462"
+    },
+    "not-all-heroes-wear-capes": {
+        title: "NOT ALL HEROES WEAR CAPES",
+        artist: "Metro Boomin",
+        artistImg: "https://i.pinimg.com/1200x/73/b7/34/73b7347efc61a9dc72d423388df63e8a.jpg",
+        Year: "2018",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0a/ba/f7/0abaf78a-42ac-aaa5-a1d8-2b2890a16f97/18UMGIM75545.rgb.jpg/592x592bb.webp",
+        description: "Leland Tyler Wayne, known professionally as Metro Boomin, is an American record producer and songwriter. Widely regarded as one of the most influential producers in modern trap and hip-hop, he has crafted hit albums and singles for Future, 21 Savage, Travis Scott, and The Weeknd.",
+        Tracks: "13 tracks",
+        streamUrl: "",
+        born: "September 16, 1993",
+        origin: "St. Louis, Missouri, United States",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/metro-boomin/670534462"
+    },
+    "le-clique-vida-rockstar": {
+        title: "Le Clique: Vida Rockstar",
+        artist: "Jhayco",
+        artistImg: "https://i.pinimg.com/736x/ec/b7/12/ecb7121e83f7c30886f6cdd195eedcfd.jpg",
+        Year: "2024",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/71/52/c2/7152c2be-c671-0e16-9afd-79a26669ea87/Job43dec4f7-8fe0-45f5-b1e9-76dc2625cd89-173362366-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_337953301_1857361895-Time1723157979535.png/592x592bb.webp",
+        description: "Jesús Nieves Cortés, mejor conocido como Jhay Cortez o JHAYCO, es un cantante, compositor y productor puertorriqueño, actualmente firmado por House Of Haze y N&E Entertainment en unión con Universal Music Latino.",
+        Tracks: "29 tracks",
+        streamUrl: "",
+        born: "April 9, 1993",
+        origin: "Río Piedras, San Juan, Puerto Rico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/jhayco/1275242928"
+    },
+    "famouz-reloaded": {
+        title: "Famouz Reloaded",
+        artist: "Jhayco",
+        artistImg: "https://i.pinimg.com/736x/ec/b7/12/ecb7121e83f7c30886f6cdd195eedcfd.jpg",
+        Year: "2020",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b5/d0/46/b5d046cd-aea0-723f-1556-feb241301860/20UMGIM00589.rgb.jpg/592x592bb.webp",
+        description: "Jesús Nieves Cortés, mejor conocido como Jhay Cortez o JHAYCO, es un cantante, compositor y productor puertorriqueño, actualmente firmado por House Of Haze y N&E Entertainment en unión con Universal Music Latino.",
+        Tracks: "18 tracks",
+        streamUrl: "",
+        born: "April 9, 1993",
+        origin: "Río Piedras, San Juan, Puerto Rico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/jhayco/1275242928"
+    },
+    "roy": {
+        title: "ROY",
+        artist: "NSQK",
+        artistImg: "https://i.pinimg.com/736x/62/d8/b3/62d8b3c9e24bff60ab48046da8586851.jpg",
+        Year: "2022",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/49/b6/08/49b60819-8c38-57e3-3042-a7acf8f0da2a/190296021039_Cover.jpg/592x592bb.webp",
+        description: "Nsqk (Rodrigo Torres de la Garza) is a Mexican rapper, singer‑songwriter, and producer born on 27 April 1998 in Monterrey, known for blending pop urbano, R&B, reggaeton, hip hop, and EDM.",
+        Tracks: "12 tracks",
+        streamUrl: "",
+        born: "April 27, 1998",
+        origin: "Monterrey, Mexico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/nsqk/1480741185"
+    },
+    "braille": {
+        title: "Braille",
+        artist: "NSQK",
+        artistImg: "https://i.pinimg.com/736x/62/d8/b3/62d8b3c9e24bff60ab48046da8586851.jpg",
+        Year: "2021",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/48/3c/90483c55-538d-5ff0-3a6e-59af668aa1d5/190296538568_Cover.jpg/592x592bb.webp",
+        description: "Nsqk (Rodrigo Torres de la Garza) is a Mexican rapper, singer‑songwriter, and producer born on 27 April 1998 in Monterrey, known for blending pop urbano, R&B, reggaeton, hip hop, and EDM.",
+        Tracks: "7 tracks",
+        streamUrl: "",
+        born: "April 27, 1998",
+        origin: "Monterrey, Mexico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/nsqk/1480741185"
+    },
+    "botanica-ep": {
+        title: "Botánica - EP",
+        artist: "NSQK",
+        artistImg: "https://i.pinimg.com/736x/62/d8/b3/62d8b3c9e24bff60ab48046da8586851.jpg",
+        Year: "2020",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/da/dc/f3/dadcf3ea-2d72-1bc9-d73c-fd68a7bacee7/artwork.jpg/592x592bb.webp",
+        description: "Nsqk (Rodrigo Torres de la Garza) is a Mexican rapper, singer‑songwriter, and producer born on 27 April 1998 in Monterrey, known for blending pop urbano, R&B, reggaeton, hip hop, and EDM.",
+        Tracks: "5 tracks",
+        streamUrl: "",
+        born: "April 27, 1998",
+        origin: "Monterrey, Mexico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/nsqk/1480741185"
+    },
+    "llnm2": {
+        title: "LLNM2",
+        artist: "Anuel AA",
+        artistImg: "https://i.pinimg.com/736x/0c/30/39/0c3039bd7f0c5218cc5f6f2d22150fcf.jpg",
+        Year: "2022",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1d/2e/11/1d2e11eb-8ce0-55b5-4fdc-40d1a100b295/197187477456.jpg/592x592bb.webp",
+        description: "Anuel AA is a Puerto Rican rapper and singer known as a pioneer of Latin trap. His breakthrough album Real Hasta la Muerte was released in 2018 after his imprisonment and achieved major commercial success. He later released Emmanuel and collaborated on hits including “China.” He won the 2019 Billboard Latin Music Award for New Artist of the Year and has faced legal troubles and public feuds.",
+        Tracks: "33 tracks",
+        streamUrl: "",
+        born: "November 26, 1992",
+        origin: "Carolina, Puerto Rico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/anuel-aa/996166916"
+    },
+    "emmanuel": {
+        title: "Emmanuel",
+        artist: "Anuel AA",
+        artistImg: "https://i.pinimg.com/736x/0c/30/39/0c3039bd7f0c5218cc5f6f2d22150fcf.jpg",
+        Year: "2020",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/50/95/c7/5095c702-2159-c3ac-be67-9a1c16cc0ed9/195081694399.jpg/592x592bb.webp",
+        description: "Anuel AA is a Puerto Rican rapper and singer known as a pioneer of Latin trap. His breakthrough album Real Hasta la Muerte was released in 2018 after his imprisonment and achieved major commercial success. He later released Emmanuel and collaborated on hits including “China.” He won the 2019 Billboard Latin Music Award for New Artist of the Year and has faced legal troubles and public feuds.",
+        Tracks: "22 tracks",
+        streamUrl: "",
+        born: "November 26, 1992",
+        origin: "Carolina, Puerto Rico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/anuel-aa/996166916"
+    },
+    "gnx": {
+        title: "GNX",
+        artist: "Kendrick Lamar",
+        artistImg: "https://i.pinimg.com/736x/53/fa/1a/53fa1a3f5b48ee3789f3587b24595b20.jpg",
+        Year: "2024",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/c2/cc/50c2cc95-3658-9417-0d4b-831abde44ba1/24UM1IM28978.rgb.jpg/592x592bb.webp",
+        description: "Kendrick Lamar Duckworth is an American rapper and songwriter. Rooted in West Coast hip-hop, his music features conscious, introspective lyrics, with political criticism and social commentary concerning African-American culture. Music journalists have listed Lamar among the greatest rappers of all time. In 2018, he became the first musician outside of the classical and jazz genres to receive the Pulitzer Prize for Music.",
+        Tracks: "12 tracks",
+        streamUrl: "",
+        born: "June 17, 1987",
+        origin: "Compton, California, United States",
+        socials: "https://www.instagram.com/kendricklamar/",
+        artistUrl: "https://music.apple.com/do/artist/kendrick-lamar/368183298"
+    },
+    "damn": {
+        title: "DAMN.",
+        artist: "Kendrick Lamar",
+        artistImg: "https://i.pinimg.com/736x/53/fa/1a/53fa1a3f5b48ee3789f3587b24595b20.jpg",
+        Year: "2017",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/86/c9/bb/86c9bb30-fe3d-442e-33c1-c106c4d23705/17UMGIM88776.rgb.jpg/592x592bb.webp",
+        description: "Kendrick Lamar Duckworth is an American rapper and songwriter. Rooted in West Coast hip-hop, his music features conscious, introspective lyrics, with political criticism and social commentary concerning African-American culture. Music journalists have listed Lamar among the greatest rappers of all time. In 2018, he became the first musician outside of the classical and jazz genres to receive the Pulitzer Prize for Music.",
+        Tracks: "14 tracks",
+        streamUrl: "",
+        born: "June 17, 1987",
+        origin: "Compton, California, United States",
+        socials: "https://www.instagram.com/kendricklamar/",
+        artistUrl: "https://music.apple.com/do/artist/kendrick-lamar/368183298"
+    },
+    "section-80": {
+        title: "Section.80",
+        artist: "Kendrick Lamar",
+        artistImg: "https://i.pinimg.com/736x/53/fa/1a/53fa1a3f5b48ee3789f3587b24595b20.jpg",
+        Year: "2011",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d7/d3/37/d7d33750-6d28-6e73-4913-7139ebd80906/888915968772_cover.jpg/592x592bb.webp",
+        description: "Kendrick Lamar Duckworth is an American rapper and songwriter. Rooted in West Coast hip-hop, his music features conscious, introspective lyrics, with political criticism and social commentary concerning African-American culture. Music journalists have listed Lamar among the greatest rappers of all time. In 2018, he became the first musician outside of the classical and jazz genres to receive the Pulitzer Prize for Music.",
+        Tracks: "15 tracks",
+        streamUrl: "",
+        born: "June 17, 1987",
+        origin: "Compton, California, United States",
+        socials: "https://www.instagram.com/kendricklamar/",
+        artistUrl: "https://music.apple.com/do/artist/kendrick-lamar/368183298"
+    },
+    "habibti-fomo": {
+        title: "HABIBTI (FOMO)",
+        artist: "Drake",
+        artistImg: "https://i.pinimg.com/1200x/5b/34/5b/5b345b2449b39a47264a1a20ac55c8ff.jpg",
+        Year: "2026",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/45/62/bb4562a3-45a2-539c-b557-a18ea060a476/26UMGIM63616.rgb.jpg/592x592bb.webp",
+        description: "Aubrey Drake Graham (born October 24, 1986), known mononymously as Drake, is a Canadian rapper, singer, songwriter, and entrepreneur. Rising to fame after the teen drama Degrassi: The Next Generation, he became one of the best-selling artists in history with a record-tying run of Billboard 200 number-one albums and Hot 100 hits.",
+        Tracks: "15 tracks",
+        streamUrl: "",
+        born: "October 24, 1986",
+        origin: "Toronto, Ontario, Canada",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/drake/271256"
+    },
+    "iceman": {
+        title: "ICEMAN",
+        artist: "Drake",
+        artistImg: "https://i.pinimg.com/1200x/5b/34/5b/5b345b2449b39a47264a1a20ac55c8ff.jpg",
+        Year: "2026",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b9/06/35b90629-a873-14f8-4789-ffc324960038/26UMGIM63614.rgb.jpg/592x592bb.webp",
+        description: "Aubrey Drake Graham (born October 24, 1986), known mononymously as Drake, is a Canadian rapper, singer, songwriter, and entrepreneur. Rising to fame after the teen drama Degrassi: The Next Generation, he became one of the best-selling artists in history with a record-tying run of Billboard 200 number-one albums and Hot 100 hits.",
+        Tracks: "18 tracks",
+        streamUrl: "",
+        born: "October 24, 1986",
+        origin: "Toronto, Ontario, Canada",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/drake/271256"
+    },
+    "dark-lane-demo-tapes": {
+        title: "Dark Lane Demo Tapes",
+        artist: "Drake",
+        artistImg: "https://i.pinimg.com/1200x/5b/34/5b/5b345b2449b39a47264a1a20ac55c8ff.jpg",
+        Year: "2020",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/b1/7e/08/b17e0871-be2c-10a3-5d76-9bc06ebed29d/Job96fb075f-1573-4d96-b5fe-12fef7905f56-108298015-PreviewImage_PreviewImageIntermediate_preview_image_nonvideo-Time1608348884364.png/592x592bb.webp",
+        description: "Aubrey Drake Graham (born October 24, 1986), known mononymously as Drake, is a Canadian rapper, singer, songwriter, and entrepreneur. Rising to fame after the teen drama Degrassi: The Next Generation, he became one of the best-selling artists in history with a record-tying run of Billboard 200 number-one albums and Hot 100 hits.",
+        Tracks: "14 tracks",
+        streamUrl: "",
+        born: "October 24, 1986",
+        origin: "Toronto, Ontario, Canada",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/drake/271256"
+    },
+    "scorpion": {
+        title: "Scorpion",
+        artist: "Drake",
+        artistImg: "https://i.pinimg.com/1200x/5b/34/5b/5b345b2449b39a47264a1a20ac55c8ff.jpg",
+        Year: "2018",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1f/37/43/1f374304-2e04-2be3-53ea-41dd6f0b6fb8/00602567892410.rgb.jpg/592x592bb.webp",
+        description: "Aubrey Drake Graham (born October 24, 1986), known mononymously as Drake, is a Canadian rapper, singer, songwriter, and entrepreneur. Rising to fame after the teen drama Degrassi: The Next Generation, he became one of the best-selling artists in history with a record-tying run of Billboard 200 number-one albums and Hot 100 hits.",
+        Tracks: "25 tracks",
+        streamUrl: "",
+        born: "October 24, 1986",
+        origin: "Toronto, Ontario, Canada",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/drake/271256"
+    },
+    "primera-musa": {
+        title: "PRIMERA MUSA",
+        artist: "Omar Courtz",
+        artistImg: "https://i.pinimg.com/736x/c2/92/f7/c292f70343528ade3f2147879b5afa05.jpg",
+        Year: "2024",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/9e/a7/f2/9ea7f293-83a2-5c2f-b6a9-4abf9339ce66/Job71e126c4-34d4-45f7-bacf-dcc6fb811f8f-173522201-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_338253093_1859700723-Time1723446694789.png/592x592bb.webp",
+        description: "Omar Courtz, whose real name is Joshua Omar Medina Cortés, is a Puerto Rican singer and songwriter born on October 11, 1997, in Carolina, Puerto Rico. He began writing songs at a young age and released some of his earliest music through SoundCloud in 2017. His musical style combines reggaeton, Latin trap, R&B, and electronic influences, helping him establish a distinctive sound within Puerto Rico's contemporary urban music scene. He gained recognition through songs such as \"En Tu Nota\" and collaborations with artists including Anuel AA, Rauw Alejandro, and Dei V. In September 2024, he released his debut studio album, \"Primera Musa.\"",
+        Tracks: "17 tracks",
+        streamUrl: "",
+        born: "October 11, 1997",
+        origin: "Carolina, Puerto Rico",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/omar-courtz/1370744631"
+    },
+    "el-ultimo-baile-deluxe": {
+        title: "EL ÚLTIMO BAILE (DELUXE)",
+        artist: "Trueno",
+        artistImg: "https://i.pinimg.com/736x/2a/bf/ec/2abfec96c8f36b855227979be66baded.jpg",
+        Year: "2025",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f6/5e/da/f65eda18-0b1b-1905-04fe-d85ca8df0926/196873151014.jpg/592x592bb.webp",
+        description: "Trueno, whose real name is Mateo Palacios Corazzina, is an Argentine rapper and songwriter born on March 25, 2002, in Buenos Aires, Argentina. He developed his musical career through freestyle competitions, becoming recognized in Argentina's hip-hop scene through events such as El Quinto Escalón and Red Bull Batalla. In 2019, he transitioned toward a professional recording career and gained international recognition with songs such as \"Mamichula,\" featuring Nicki Nicole and Bizarrap. His albums \"Atrevido,\" \"Bien o Mal,\" and \"El Último Baile\" showcase his combination of hip-hop, Latin rap, and other musical influences.",
+        Tracks: "20 tracks",
+        streamUrl: "",
+        born: "March 25, 2002",
+        origin: "La Boca, Buenos Aires, Argentina",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/trueno/269919603"
+    },
+    "bien-o-mal": {
+        title: "BIEN O MAL",
+        artist: "Trueno",
+        artistImg: "https://i.pinimg.com/736x/2a/bf/ec/2abfec96c8f36b855227979be66baded.jpg",
+        Year: "2022",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/84/91/51849141-960a-9f89-66cd-e2dc4988a69f/196626936974.jpg/592x592bb.webp",
+        description: "Trueno, whose real name is Mateo Palacios Corazzina, is an Argentine rapper and songwriter born on March 25, 2002, in Buenos Aires, Argentina. He developed his musical career through freestyle competitions, becoming recognized in Argentina's hip-hop scene through events such as El Quinto Escalón and Red Bull Batalla. In 2019, he transitioned toward a professional recording career and gained international recognition with songs such as \"Mamichula,\" featuring Nicki Nicole and Bizarrap. His albums \"Atrevido,\" \"Bien o Mal,\" and \"El Último Baile\" showcase his combination of hip-hop, Latin rap, and other musical influences.",
+        Tracks: "13 tracks",
+        streamUrl: "",
+        born: "March 25, 2002",
+        origin: "La Boca, Buenos Aires, Argentina",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/trueno/269919603"
+    },
+    "atrevido": {
+        title: "Atrevido",
+        artist: "Trueno",
+        artistImg: "https://i.pinimg.com/736x/2a/bf/ec/2abfec96c8f36b855227979be66baded.jpg",
+        Year: "2020",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/fc/85/86/fc8586c8-bc00-130f-6f75-818797148ce2/195497279401.jpg/592x592bb.webp",
+        description: "Trueno, whose real name is Mateo Palacios Corazzina, is an Argentine rapper and songwriter born on March 25, 2002, in Buenos Aires, Argentina. He developed his musical career through freestyle competitions, becoming recognized in Argentina's hip-hop scene through events such as El Quinto Escalón and Red Bull Batalla. In 2019, he transitioned toward a professional recording career and gained international recognition with songs such as \"Mamichula,\" featuring Nicki Nicole and Bizarrap. His albums \"Atrevido,\" \"Bien o Mal,\" and \"El Último Baile\" showcase his combination of hip-hop, Latin rap, and other musical influences.",
+        Tracks: "10 tracks",
+        streamUrl: "",
+        born: "March 25, 2002",
+        origin: "La Boca, Buenos Aires, Argentina",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/trueno/269919603"
+    },
+    "los-angelitos": {
+        title: "LOS ANGELITOS",
+        artist: "Saiko",
+        artistImg: "https://i.pinimg.com/736x/0d/2b/d9/0d2bd95dbeea3a4dcead31307ea3b826.jpg",
+        Year: "2026",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/d0/f5/fcd0f5fc-040f-6f57-5a20-3c82b49d4d72/196874513590.jpg/592x592bb.webp",
+        description: "Miguel Cantos Gómez (born May 25, 2002), known professionally as Saiko, is a Spanish singer and songwriter from Granada specializing in reggaeton, pop, and Latin trap.",
+        Tracks: "13 tracks",
+        streamUrl: "",
+        born: "May 25, 2002",
+        origin: "Armilla, Andalusia, Spain",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/saiko/105159875"
+    },
+    "natsukashii-yoru": {
+        title: "NATSUKASHII YORU",
+        artist: "Saiko",
+        artistImg: "https://i.pinimg.com/736x/0d/2b/d9/0d2bd95dbeea3a4dcead31307ea3b826.jpg",
+        Year: "2025",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/08/7f/42/087f42a6-c5f4-692b-15f5-de6b59163c9a/Job763d55a1-13c7-4e43-a62b-a189588b40da-195146247-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_382388385_2211569408-Time1750267291199.png/592x592bb.webp",
+        description: "Miguel Cantos Gómez (born May 25, 2002), known professionally as Saiko, is a Spanish singer and songwriter from Granada specializing in reggaeton, pop, and Latin trap.",
+        Tracks: "13 tracks",
+        streamUrl: "",
+        born: "May 25, 2002",
+        origin: "Armilla, Andalusia, Spain",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/saiko/105159875"
+    },
+    "sakura": {
+        title: "SAKURA",
+        artist: "Saiko",
+        artistImg: "https://i.pinimg.com/736x/0d/2b/d9/0d2bd95dbeea3a4dcead31307ea3b826.jpg",
+        Year: "2024",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/0b/11/33/0b1133c8-78a4-0ac6-4a3f-89a84cfc8f62/Job702bc83a-e2d0-4d43-bf53-4e68c613e269-166786168-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_324293669_1749176919-Time1713910030913.png/592x592bb.webp",
+        description: "Miguel Cantos Gómez (born May 25, 2002), known professionally as Saiko, is a Spanish singer and songwriter from Granada specializing in reggaeton, pop, and Latin trap.",
+        Tracks: "16 tracks",
+        streamUrl: "",
+        born: "May 25, 2002",
+        origin: "Armilla, Andalusia, Spain",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/saiko/105159875"
+    },
+    "dawn-fm": {
+        title: "Dawn FM",
+        artist: "The Weeknd",
+        artistImg: "https://i.pinimg.com/1200x/2b/b8/f3/2bb8f3750077d472cfa1466b7f6ed7a4.jpg",
+        Year: "2022",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Video126/v4/bd/47/c8/bd47c8df-88aa-e56b-da25-f3eca7eb9e7f/Jobd24bacb4-0d6b-4de7-bea7-737e0c071112-131636306-PreviewImage_preview_image_nonvideo_sdr-Time1652031518583.png/592x592bb.webp",
+        description: "Abel Makkonen Tesfaye, known professionally as The Weeknd, is a Canadian singer, songwriter, and record producer. Known for his distinctive falsetto and dark, synth-driven R&B and pop sound, he rose to prominence with his 2011 mixtapes and became one of the world's best-selling music artists with chart-topping albums such as Beauty Behind the Madness, Starboy, and After Hours.",
+        Tracks: "16 tracks",
+        streamUrl: "",
+        born: "February 16, 1990",
+        origin: "Toronto, Ontario, Canada",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/the-weeknd/479756766"
+    },
+    "starboy": {
+        title: "Starboy",
+        artist: "The Weeknd",
+        artistImg: "https://i.pinimg.com/1200x/2b/b8/f3/2bb8f3750077d472cfa1466b7f6ed7a4.jpg",
+        Year: "2016",
+        cover: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e2/61/f8/e261f8c1-73db-9a7a-c89e-1068f19970e0/16UMGIM67863.rgb.jpg/592x592bb.webp",
+        description: "Abel Makkonen Tesfaye, known professionally as The Weeknd, is a Canadian singer, songwriter, and record producer. Known for his distinctive falsetto and dark, synth-driven R&B and pop sound, he rose to prominence with his 2011 mixtapes and became one of the world's best-selling music artists with chart-topping albums such as Beauty Behind the Madness, Starboy, and After Hours.",
+        Tracks: "18 tracks",
+        streamUrl: "",
+        born: "February 16, 1990",
+        origin: "Toronto, Ontario, Canada",
+        socials: "/html/noFound.html",
+        artistUrl: "https://music.apple.com/do/artist/the-weeknd/479756766"
     }
 };
 
@@ -771,3 +1753,4 @@ const reviewdata = {
     },
     
 };
+

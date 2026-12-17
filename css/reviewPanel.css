@@ -73,6 +73,7 @@
 
 .review-section{
     display:flex;
+    
     margin-left: 60px;
     margin-top: 60px;
 }
@@ -120,3 +121,74 @@ padding-right: 8px;
     color: white;
 }
 
+.album-colum{
+    display: flex;
+    justify-content: space-between;
+}
+
+#back-button{
+    background-color: rgb(37, 36, 36);
+    border: none;
+    border-radius: 10px;
+    margin-top: 50px;
+    margin-right: 70px;
+    width: 150px;
+    height: 40px;
+    cursor: pointer;
+}
+
+#back-button:hover{
+    background-color: rgba(128, 128, 128, 0.3);
+}
+
+#back-button h3{
+    color: white;
+    font-size: 18px;
+}
+
+.side-button{
+    display: block;
+    width: 400px;
+    height: 50px;
+    background-color: rgb(37, 36, 36);
+    border: none;
+    border-radius: 5px;
+    border-bottom-style: groove;
+    border-bottom-color: rgba(128, 128, 128, 0.058);
+    cursor: pointer;
+}
+
+.side-button:hover{
+background-color: rgba(128, 128, 128, 0.203);
+}
+
+.button-interactions{
+   margin-top: 20px;
+   margin-left: 40px;
+}
+
+.side-button h3{
+    color: white;
+   
+}
+
+#like-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#likes{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.corajon.activo{
+    color: red;
+}
+
+
+#like-button:active .corajon{
+ transform: scale(1.5);
+}
