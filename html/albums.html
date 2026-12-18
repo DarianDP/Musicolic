@@ -14,6 +14,7 @@
     <script src="/script/ratingsButton.js" defer></script>
     <script src="/script/patraButton.js" defer></script>
     <script src="/script/timeRestric.js" defer></script>
+    <script src="/script/tracklist-populate.js" defer></script>
     <!-- <script src="/script/user-navigarion.js" defer></script> -->
 
 
@@ -253,9 +254,13 @@
     <div class="tracklist-container"><!--where the tracklist main is going to be-->
         <div class="tracklist">
             <h2>Tracklist</h2>
-            <div class="tracks-background">
-
+            <div class="tracks-background show" id="tracks-background">
+                <div id="tracks-here"></div><!--where the tracks are display-->
+                
             </div>
+            <button class="button-show" id="expand"><!--button to expand the tracklist-->
+                <h3>Show full tracklist </h3>
+            </button>
 
         </div>
 

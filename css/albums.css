@@ -156,6 +156,7 @@ flex-direction: row;
     color: black;
 }
 .buttons{
+    
     margin-top: 35px;
     margin-left: 420px;
 }
@@ -169,11 +170,17 @@ flex-direction: row;
     width: 300px;
     margin-left: 20px;
     cursor: pointer;
+    display: block;
+    border-bottom;
 
 }
 
 .listen-on:hover{
     background-color:  rgba(121, 117, 117, 0.66);
+}
+
+#listen-on-stream{
+    padding: 0px;
 }
 
 #create-review{
@@ -452,6 +459,7 @@ background-color: rgba(255, 255, 46, 0.9);
 }
 
 .green-background{
+
     display: flex;
     flex-direction: row;
     justify-content: space-between;
@@ -460,7 +468,7 @@ background-color: rgba(255, 255, 46, 0.9);
     border-radius: 10px;
     width: 500px;
     background-color: rgb(13, 219, 13);
-    position: absolute;
+    position: fixed;
     top: 80px;
     right: 20px;
 }
@@ -502,20 +510,114 @@ background-color: rgba(255, 255, 46, 0.9);
     animation: backgroundkiller 0.2s ease forwards ;
 }
 
+/* tracklist section */
+
 .tracklist h2{
 color: white;
 }
 
-.tracks-background{
+.tracks-background.show{
     background-color: rgb(37, 36, 36);
     width: 800px;
-    height: 100px;
-    /* height: auto; */
+    height: 410px;
     border-radius: 10px;
+
+    -webkit-mask-image: linear-gradient(to bottom, black 45%, transparent 100%);
+    mask-image: linear-gradient(to bottom, black 45%, transparent 100%);
+    overflow: hidden;
+}
+
+.tracks-background.Noshow{
+    background-color: rgb(37, 36, 36);
+    width: 800px;
+    border-radius: 10px;
+    height: auto;
+    
 }
 
 .tracklist{
 
     margin-top: 30px;
     margin-left: 150px;
+}
+
+
+
+#tracks-here{
+    padding-top: 20px;
+    padding-bottom: 20px;
+
+}
+
+
+.track-row{
+    margin: 2px;
+    margin-top: 0px;
+    align-items: center;
+     border-radius: 5px;
+    list-style: none;
+    margin-left: 10px;
+    display: flex;
+    cursor: pointer;
+    height: 50px;
+    
+    
+    
+}
+
+.help-boki{
+    width: 700px;
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+ 
+
+.track-row:hover{
+    background-color: rgba(128, 128, 128, 0.081);
+}
+
+.track-num{
+    text-align: right;
+    margin-right: 20px;
+    color: rgb(187, 181, 181);
+    font-size: 18px;
+    width: 28px;
+}
+
+.track-title{
+    color: white;
+    font-size: 18px;
+    
+    
+}
+
+.track-duration{
+   display: grid;
+   color: rgb(187, 181, 181);
+}
+
+#soon-bro{
+    font-size: 18px;
+    color: white;
+}
+
+.button-show{
+    left: 470px;
+    top: 1000px;
+    position: absolute;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    
+}
+
+.button-show h3{
+    color:rgb(187, 181, 181) ;
+}
+
+.button-show:hover{
+    transform: scale(1.1);
+    filter: brightness(1.2);
 }
