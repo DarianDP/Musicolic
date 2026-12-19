@@ -1,6 +1,8 @@
 const backgroundColor = document.getElementById("tracks-background")//background of tracks
 const showPa = document.getElementById("expand")//buton of show more
-
+const cambiar = document.getElementById("showHide")
+const abajo = document.getElementById("abajo")
+const arriba = document.getElementById("arriba")
 
 const tracksHome = document.getElementById("tracks-here");//this is to make the tracklist appear 
 if(tracksHome){
@@ -26,7 +28,29 @@ if(tracksHome){
 showPa.addEventListener("click",() =>{
     backgroundColor.classList.replace('show','Noshow');
     showPa.style.display = "none"
+     abajo.style.display = "none"
+    arriba.style.display = "flex"
 })
+
+let verify = false;
+
+cambiar.addEventListener("click",() =>{
+    if(!verify){
+    abajo.style.display = "none"
+    arriba.style.display = "flex"
+  backgroundColor.classList.replace('show','Noshow');
+    showPa.style.display = "none"
+    verify = true;
+    }else{
+    abajo.style.display = "flex"
+    arriba.style.display = "none"
+  backgroundColor.classList.replace('Noshow','show');
+    showPa.style.display = "flex"
+    verify = false;
+}
+
+})
+
 
 //these part is to count the number of tracks and display it
 const trackPopulate = document.getElementById("tracks-cantidad") 

@@ -633,3 +633,20 @@ color: white;
     transform: scale(1.1);
     filter: brightness(1.2);
 }
+
+.track-header{
+    cursor: pointer;
+    display: flex;
+    justify-content:space-between ;
+}
+
+.show-tracklist.default,
+.show-tracklist.hide{
+    margin-right: 5px;
+    font-size: 18px;
+}
+
+.track-header:hover h2{
+    transform: scale(1.05);
+    color: yellow;
+}
